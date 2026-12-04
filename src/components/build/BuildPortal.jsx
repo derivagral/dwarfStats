@@ -87,7 +87,7 @@ export default function BuildPortal() {
     const request = revision.current;
     setShare({ url: '', message: 'Creating link…' });
     try {
-      const hash = view.shared ? window.location.hash : await buildHash(view.build);
+      const hash = await buildHash(view.build);
       if (request !== revision.current) return;
       const url = new URL(hash, window.location.href).href;
       try {

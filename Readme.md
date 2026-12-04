@@ -20,6 +20,8 @@ selections alongside the equipped gear.
    on Windows.
 2. Review the build and select **Copy build link**.
 
+**Copy build link** uses the compact format when opened from an older link too.
+
 The importer reads saves in the browser. The link stores the character name,
 level, race, equipped weapon type, its oath and sigil picks, and an equipment
 snapshot in a compressed URL fragment. The recipient only needs the link. Character IDs,

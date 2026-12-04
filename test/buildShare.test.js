@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { gzipSync } from 'node:zlib';
 import { createBuild } from '../src/models/build.js';
 import { fossilProgress } from '../src/models/fossil.js';
 import { deepRuneEffects } from '../src/models/runeEffects.js';
@@ -154,7 +155,7 @@ describe('current character build sharing', () => {
       sockets: ['Rune_Iron', ''],
     });
     const hash = await buildHash(build);
-    expect(hash).toMatch(/^#build=[A-Za-z0-9_-]+$/);
+    expect(hash).toMatch(/^#build=2\.[A-Za-z0-9_-]+$/);
     const decoded = await buildFromHash(hash);
     expect(decoded).toEqual(build);
     expect(JSON.stringify(decoded)).not.toContain('Private_Inventory_Item');
@@ -207,6 +208,25 @@ describe('current character build sharing', () => {
     delete build.cards;
     delete build.wildCard;
     delete build.gear.find(({ slot }) => slot === 'fossil').fossilXp;
+    const oldLink = '#build=' + gzipSync(JSON.stringify(build)).toString('base64url');
+    const decoded = await buildFromHash(oldLink);
+    expect(decoded).toEqual(build);
+    const shorter = await buildHash(decoded);
+    expect(shorter.length).toBeLessThan(oldLink.length);
+    await expect(buildFromHash(shorter)).resolves.toEqual(build);
+  });
+
+  it('round-trips exact rolls and unmapped item identifiers in compact links', async () => {
+    const build = createBuild(readCurrentSave(fixture()));
+    const item = build.gear[0];
+    item.slot = 'unmapped-slot';
+    item.rolls = [
+      ['Attributes.DamageSystem.Damage.Example%', Math.fround(0.3712345678)],
+      ['Attributes.Abilities.Example.DamageMultiplier', Math.fround(-0.438211)],
+      ['3:unknown', 1 / 7],
+      ['!unknown', -0],
+    ];
+    item.forged = { stat: 'New Stat', level: 4, amount: Math.fround(0.009) };
     await expect(buildFromHash(await buildHash(build))).resolves.toEqual(build);
   });
 

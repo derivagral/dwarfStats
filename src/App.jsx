@@ -21,6 +21,10 @@ const TABS = [
   { id: 'stats', label: 'Stats', icon: '📊' },
 ];
 
+function clearShareHash() {
+  window.history.replaceState(null, '', window.location.pathname + window.location.search);
+}
+
 export default function App() {
   const [activeTab, setActiveTab] = useState('upload');
   const [status, setStatus] = useState('Loading...');
@@ -114,8 +118,6 @@ export default function App() {
       loadCharacterShareCode(parsed.data);
     }
 
-    // Clean the hash from the URL
-    history.replaceState(null, '', window.location.pathname + window.location.search);
   }, [log]);
 
   const handleSharedFilterConsumed = useCallback(() => {
@@ -132,6 +134,7 @@ export default function App() {
   }, []);
 
   const handleFileLoaded = useCallback((data) => {
+    clearShareHash();
     setSaveData(data);
     // Load items into central store from parsed save data. What-if overrides
     // are keyed by slot, so a different character's gear must not inherit them.
@@ -142,6 +145,7 @@ export default function App() {
   }, [log, itemStore, itemOverrides]);
 
   const handleClearSave = useCallback(() => {
+    clearShareHash();
     setSaveData(null);
     itemStore.clear();
     itemOverrides.clearAll();
@@ -159,6 +163,7 @@ export default function App() {
   return (
     <div className="app">
       <h1>[ALPHA] Dwarf Stats</h1>
+      <a href="./">Open the current build sharer</a>
 
       <StatusBar status={status} statusType={statusType} platform={platform} />
 

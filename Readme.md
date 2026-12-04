@@ -1,79 +1,70 @@
-# DwarfStats - UE Save File Analyzer
+# Dwarf Stats
 
-A browser-based tool for converting Unreal Engine .sav files to JSON and filtering game inventory items by attributes.
+Dwarf Stats is a build sharer for Dwarven Realms. Open a current character save
+to see race, weapon, oath, both selected sigils and their modifiers, equipped
+gear, affixes, anvil gains, and socketed runes. **Copy build link** gives you
+a URL that opens the same build on the static site.
 
-**Live Tool:** https://derivagral.github.io/dwarfStats/
+Equipped fossils show their total level, each leveled stat's bonus, and progress
+toward the next level. The link carries the fossil's saved XP by stat.
 
-## Quick Start
+Rupture Cards shows learned cards and marks, copy counts, completion bonuses,
+the held Lords, and the Rare selected by Wild Card. The link carries these
+selections alongside the equipped gear.
 
-### Processing Files
+[Dwarf Stats on GitHub Pages](https://derivagral.github.io/dwarfStats/)
 
-**Drag & Drop** - Simply drag .sav files onto the drop zone
-- Processes files immediately
-- Multiple files can be dropped at once
-- Results accumulate (previous results are kept)
-- Each file downloads as JSON automatically
+## Open a build
 
-**Folder Selection** (Chrome/Edge only)
-- Click "Pick Folder" to select a directory
-- Use "Scan Now" to process all .sav files
-- "Start Watching" polls the folder every 10 seconds for changes
+1. Choose a character .sav file from %LOCALAPPDATA%\ProjectAlpha\Saved\SaveGames
+   on Windows.
+2. Review the build and select **Copy build link**.
 
-### Managing Results
+The importer reads saves in the browser. The link stores the character name,
+level, race, equipped weapon type, its oath and sigil picks, and an equipment
+snapshot in a compressed URL fragment. The recipient only needs the link. Character IDs,
+inventory, stash contents, and world data are excluded. The importer targets
+the reworked Dwarven Realms save format. Reimport the save to add sigils to
+an older build link. Deep-only socket setups show the marked upgrade on the
+main sigil and Hearth's contribution to the chosen modifier.
 
-**Clear Results** - Removes all processed results and file history
-- Clears the display
-- Resets the file cache
-- Empties the processed file list
+## Run locally
 
-**Re-run Last** - Reprocesses the most recent files
-- Forces refresh even if files haven't changed
-- Useful after changing filters
-- Maintains file accumulation
+Use Node.js 20 or newer.
 
-### Filter Configuration
+~~~sh
+npm ci
+npm run dev
+npm run test:run
+npm run build
+~~~
 
-Click **Configure Filters** to customize which attributes you're searching for.
+The production site builds to dist/ and works at the GitHub Pages project
+path. Existing character and filter links open the legacy analyzer within
+that path and keep their share data when refreshed.
 
-**Default Filters:**
-```
-Fiery*Totem*Damage, Wisdom, MageryCriticalDamage, LifeStealChance, LifeStealAmount, CriticalChance
-```
+Pull requests targeting main run the tests and production build in GitHub
+Actions. The Pages workflow builds and publishes dist/ after changes reach main.
 
-**Filter Syntax:**
-- Comma-separated list of attributes
-- Use `*` as wildcards (e.g., `Fiery*Totem*Damage`)
-- Case-insensitive matching
-- Applied to all 3 attribute pools
+## Refresh game labels
 
-**Actions:**
-- **Apply & Re-scan** - Updates filters and reprocesses loaded files
-- **Reset to Defaults** - Restores original filter set
+The catalog uses the English localization and attribute table in the game
+archive, plus the Deep Rune lookup in the Windows game executable. Give repak
+these paths within ProjectAlpha-Windows.pak to extract just the catalog inputs.
 
-### Understanding Results
+~~~text
+ProjectAlpha/Content/Localization/Game/en/Game.locres
+ProjectAlpha/Content/DwarvenRealms/Data/LocalizedDataTables/DT_Attributes.uasset
+ProjectAlpha/Content/DwarvenRealms/Data/LocalizedDataTables/DT_Attributes.uexp
+ProjectAlpha/Content/DwarvenRealms/UI/Data/DT_RuptureCards.uasset
+~~~
 
-Items are scored based on how many of your filtered attributes appear in each pool:
+Run the generator with Python 3.9 or newer. Pass the extracted
+ProjectAlpha/Content directory and the matching shipping executable.
 
-- **Matches (✅)** - Items with at least 1 match in all 3 pools
-- **Near Misses (⚡)** - Items with 2+ total matches but missing a pool
-- **Pool Scores** - Shows matches per pool (0, 1, or 2+)
+~~~sh
+python extraction/generate-build-catalog.py "path/to/extracted/ProjectAlpha/Content" "path/to/ProjectAlpha/Binaries/Win64/ProjectAlpha-Win64-Shipping.exe"
+~~~
 
-Each item card displays:
-- Item name and type
-- Score breakdown by pool
-- Grouped attributes showing which pool they belong to
-- Green highlighting for matching attributes
-- Blue styling for inherent attributes
-
-### Platform Support
-
-- **Chrome/Edge/Brave** - Full support including folder watching
-- **Firefox/Safari** - Drag & drop and file selection only
-- All platforms support downloading JSON conversions
-
-## Notes
-
-- JSON files download automatically after conversion
-- Sound notification plays when matches are found
-- Results persist until cleared or page refresh
-- Files are only reprocessed if they've changed (unless forced)
+Commit the generated src/data/buildCatalog.generated.json. Keep raw saves and
+extracted game packages outside the repository.

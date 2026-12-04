@@ -1,0 +1,3182 @@
+{
+  "attributes": {
+    "Attributes.Abilities.ArcaneApocalypse.AdditionalDamageMultiplier": [
+      "Arcane Apocalypse Damage Bonus"
+    ],
+    "Attributes.Abilities.ArcaneApocalypse.DamageMultiplier": [
+      "Arcane Apocalypse Damage"
+    ],
+    "Attributes.Abilities.ArcaneApocalypse.ProcChance": [
+      "Arcane Apocalypse Chance"
+    ],
+    "Attributes.Abilities.ArcaneCircleAura.ProcChance": [
+      "Arcane Insurgence Chance"
+    ],
+    "Attributes.Abilities.ArcaneCrackedSeed.AdditionalDamageMultiplier": [
+      "Kraken Seed Damage Bonus"
+    ],
+    "Attributes.Abilities.ArcaneCrackedSeed.DamageMultiplier": [
+      "Kraken Seed Damage"
+    ],
+    "Attributes.Abilities.ArcaneCrackedSeed.ProcChance": [
+      "Kraken Seed Chance"
+    ],
+    "Attributes.Abilities.ArcaneOrb.AdditionalDamageMultiplier": [
+      "Arcane Orb Damage Bonus"
+    ],
+    "Attributes.Abilities.ArcaneOrb.DamageMultiplier": [
+      "Arcane Orb Damage"
+    ],
+    "Attributes.Abilities.ArcaneOrb.ProcChance": [
+      "Arcane Orb Chance"
+    ],
+    "Attributes.Abilities.ArcaneStrike.ProcChance": [
+      "Arcane Jump End"
+    ],
+    "Attributes.Abilities.ArcaneTotem.AdditionalDamageMultiplier": [
+      "Arcane Totem Damage Bonus"
+    ],
+    "Attributes.Abilities.ArcaneTotem.DamageMultiplier": [
+      "Arcane Totem Damage"
+    ],
+    "Attributes.Abilities.ArcaneTotem.Modifier.AdditionalFlames": [
+      "Arcane Totem More Flames"
+    ],
+    "Attributes.Abilities.ArcaneTotem.Modifier.ExtraTotem": [
+      "Arcane Totem Extra Totem Mod"
+    ],
+    "Attributes.Abilities.ArcaneTotem.ProcChance": [
+      "Arcane Totem Chance"
+    ],
+    "Attributes.Abilities.BloodDragons.AdditionalDamageMultiplier": [
+      "Blood Dragons Damage Bonus"
+    ],
+    "Attributes.Abilities.BloodDragons.DamageMultiplier": [
+      "Blood Dragons Damage"
+    ],
+    "Attributes.Abilities.BloodDragons.ProcChance": [
+      "Blood Dragons Chance"
+    ],
+    "Attributes.Abilities.BurningShield.AdditionalDamageMultiplier": [
+      "Burning Shield Damage Bonus"
+    ],
+    "Attributes.Abilities.BurningShield.DamageMultiplier": [
+      "Burning Shield Damage"
+    ],
+    "Attributes.Abilities.BurningShield.ProcChance": [
+      "Burning Shield Chance"
+    ],
+    "Attributes.Abilities.CarnageOfFire.AdditionalDamageMultiplier": [
+      "Carnage Of Fire damage Bonus"
+    ],
+    "Attributes.Abilities.CarnageOfFire.DamageMultiplier": [
+      "Carnage Of Fire damage"
+    ],
+    "Attributes.Abilities.CarnageOfFire.ProcChance": [
+      "Carnage Of Fire Chance"
+    ],
+    "Attributes.Abilities.ChainLightning.AdditionalDamageMultiplier": [
+      "Chain Lightning Damage Bonus"
+    ],
+    "Attributes.Abilities.ChainLightning.DamageMultiplier": [
+      "Chain Lightning Damage"
+    ],
+    "Attributes.Abilities.ChainLightning.Modifier.AdditionalJumps": [
+      "chain lightning additional jumps"
+    ],
+    "Attributes.Abilities.ChainLightning.Modifier.BonusDamage": [
+      "chain lightning bonus damage"
+    ],
+    "Attributes.Abilities.ChainLightning.Modifier.Overload": [
+      "chain lightning ticks a damage"
+    ],
+    "Attributes.Abilities.ChainLightning.ProcChance": [
+      "Chain Lightning Chance"
+    ],
+    "Attributes.Abilities.DelusionOfZelkors.AdditionalDamageMultiplier": [
+      "Delusion of Zelkors Damage Bonus"
+    ],
+    "Attributes.Abilities.DelusionOfZelkors.DamageMultiplier": [
+      "Delusion of Zelkors Damage"
+    ],
+    "Attributes.Abilities.DelusionOfZelkors.ProcChance": [
+      "Delusion of Zelkors Chance"
+    ],
+    "Attributes.Abilities.DragonFlame.AdditionalDamageMultiplier": [
+      "Dragon Flame Damage Bonus"
+    ],
+    "Attributes.Abilities.DragonFlame.DamageMultiplier": [
+      "Dragon Flame Damage"
+    ],
+    "Attributes.Abilities.DragonFlame.ProcChance": [
+      "Dragon Flame Chance"
+    ],
+    "Attributes.Abilities.ElectricDragons.AdditionalDamageMultiplier": [
+      "Electric Dragons Damage Bonus"
+    ],
+    "Attributes.Abilities.ElectricDragons.DamageMultiplier": [
+      "Electric Dragons Damage"
+    ],
+    "Attributes.Abilities.ElectricDragons.ProcChance": [
+      "Electric Dragons Chance"
+    ],
+    "Attributes.Abilities.EnemyDeath.DamageMultiplier": [
+      "Death Blade Damage"
+    ],
+    "Attributes.Abilities.EnemyDeath.ProcChance": [
+      "Death Blade Chance"
+    ],
+    "Attributes.Abilities.EnergyCircleAura.ProcChance": [
+      "Energy Insurgence Chance"
+    ],
+    "Attributes.Abilities.ExplodeCore.Arcane.ProcChance": [
+      "Burning Core Arcane Chance"
+    ],
+    "Attributes.Abilities.ExplodeCore.DamageMultiplier": [
+      "Burning Core Damage"
+    ],
+    "Attributes.Abilities.ExplodeCore.Lightning.ProcChance": [
+      "Burning Core Lightning Chance"
+    ],
+    "Attributes.Abilities.ExplodeCore.ProcChance": [
+      "Burning Core Chance"
+    ],
+    "Attributes.Abilities.EyeOfTheStorm.AdditionalDamageMultiplier": [
+      "Eye of the Storm Damage Bonus"
+    ],
+    "Attributes.Abilities.EyeOfTheStorm.DamageMultiplier": [
+      "Eye of the Storm Damage"
+    ],
+    "Attributes.Abilities.EyeOfTheStorm.ProcChance": [
+      "Eye of the Storm Chance"
+    ],
+    "Attributes.Abilities.FerocityOfWolves.AdditionalDamageMultiplier": [
+      "Ferocity of Wolves Damage Bonus"
+    ],
+    "Attributes.Abilities.FerocityOfWolves.DamageMultiplier": [
+      "Ferocity of Wolves Damage"
+    ],
+    "Attributes.Abilities.FerocityOfWolves.Modifier.AdditionalWolves": [
+      "wolves gain 2 more"
+    ],
+    "Attributes.Abilities.FerocityOfWolves.Modifier.Bats": [
+      "wolf becomes a bat"
+    ],
+    "Attributes.Abilities.FerocityOfWolves.Modifier.BearsDamageBonus": [
+      "Wolves to bears"
+    ],
+    "Attributes.Abilities.FerocityOfWolves.ProcChance": [
+      "Ferocity of Wolves Chance"
+    ],
+    "Attributes.Abilities.FieryTotem.AdditionalDamageMultiplier": [
+      "Fiery Totem Damage Bonus"
+    ],
+    "Attributes.Abilities.FieryTotem.DamageMultiplier": [
+      "Fiery Totem damage"
+    ],
+    "Attributes.Abilities.FieryTotem.ProcChance": [
+      "Fiery Totem chance"
+    ],
+    "Attributes.Abilities.FireAtom.AdditionalDamageMultiplier": [
+      "Fire Orb Damage Bonus"
+    ],
+    "Attributes.Abilities.FireAtom.DamageMultiplier": [
+      "Fire Orb Damage"
+    ],
+    "Attributes.Abilities.FireAtom.ProcChance": [
+      "Fire Orb Chance"
+    ],
+    "Attributes.Abilities.FireBeam.AdditionalDamageMultiplier": [
+      "Fire Beam Damage Bonus"
+    ],
+    "Attributes.Abilities.FireBeam.DamageMultiplier": [
+      "Fire Beam Damage"
+    ],
+    "Attributes.Abilities.FireBeam.ProcChance": [
+      "Fire Beam Chance"
+    ],
+    "Attributes.Abilities.FireCircleAura.ProcChance": [
+      "Fire Insurgence Chance"
+    ],
+    "Attributes.Abilities.FireStrike.ProcChance": [
+      "Fire Jump End"
+    ],
+    "Attributes.Abilities.FlameShowerMeteor.AdditionalDamageMultiplier": [
+      "Rain of Flames damage Bonus"
+    ],
+    "Attributes.Abilities.FlameShowerMeteor.DamageMultiplier": [
+      "Rain of Flames damage"
+    ],
+    "Attributes.Abilities.FlameShowerMeteor.ProcChance": [
+      "Rain of Flames chance"
+    ],
+    "Attributes.Abilities.IceBlast.DamageMultiplier": [
+      "Ice Blast Damage"
+    ],
+    "Attributes.Abilities.IceBlast.ProcChance": [
+      "Ice Blast chance"
+    ],
+    "Attributes.Abilities.LightningCircleAura.ProcChance": [
+      "Lightning Insurgence Chance"
+    ],
+    "Attributes.Abilities.LightningPlasma.AdditionalDamageMultiplier": [
+      "Lightning Plasma Damage Bonus"
+    ],
+    "Attributes.Abilities.LightningPlasma.DamageMultiplier": [
+      "Lightning Plasma Damage"
+    ],
+    "Attributes.Abilities.LightningPlasma.ProcChance": [
+      "Lightning Plasma Chance"
+    ],
+    "Attributes.Abilities.LightningStrike.DamageMultiplier": [
+      "Lightning Strike Damage"
+    ],
+    "Attributes.Abilities.LightningStrike.ProcChance": [
+      "Lightning Strike Chance"
+    ],
+    "Attributes.Abilities.LightningTotem.AdditionalDamageMultiplier": [
+      "Lightning Totem Damage Bonus"
+    ],
+    "Attributes.Abilities.LightningTotem.DamageMultiplier": [
+      "Lightning Totem Damage"
+    ],
+    "Attributes.Abilities.LightningTotem.ProcChance": [
+      "Lightning Totem Chance"
+    ],
+    "Attributes.Abilities.PoisonCloud.DamageMultiplier": [
+      "Toxicity Damage"
+    ],
+    "Attributes.Abilities.PoisonCloud.Modifier.Lifetime": [
+      "Toxicity Lifetime"
+    ],
+    "Attributes.Abilities.PoisonCloud.Modifier.Radius": [
+      "Toxicity Radius"
+    ],
+    "Attributes.Abilities.PoisonCloud.ProcChance": [
+      "Toxicity Chance"
+    ],
+    "Attributes.Abilities.PrimarySigil.DamageMultiplier": [
+      "Primary Sigil Damage"
+    ],
+    "Attributes.Abilities.SecondarySigil.DamageMultiplier": [
+      "Secondary Sigil Damage"
+    ],
+    "Attributes.Abilities.Spark.AdditionalDamageMultiplier": [
+      "Spark Damage Bonus"
+    ],
+    "Attributes.Abilities.Spark.DamageMultiplier": [
+      "Spark Damage"
+    ],
+    "Attributes.Abilities.Spark.ProcChance": [
+      "Spark Chance"
+    ],
+    "Attributes.Abilities.SpinningBlade.AdditionalDamageMultiplier": [
+      "Spinning Blade Damage Bonus"
+    ],
+    "Attributes.Abilities.SpinningBlade.DamageMultiplier": [
+      "Spinning Blade Damage"
+    ],
+    "Attributes.Abilities.SpinningBlade.Modifier.DamageBonus": [
+      "Spinning Blade Damage Bonus Mod"
+    ],
+    "Attributes.Abilities.SpinningBlade.Modifier.ElementalDamage": [
+      "Spining Blade Elemental Bonus"
+    ],
+    "Attributes.Abilities.SpinningBlade.ProcChance": [
+      "Spinning Blade Chance"
+    ],
+    "Attributes.Abilities.StarBlades.AdditionalDamageMultiplier": [
+      "Starblades Damage Bonus"
+    ],
+    "Attributes.Abilities.StarBlades.DamageMultiplier": [
+      "Starblades Damage"
+    ],
+    "Attributes.Abilities.StarBlades.ProcChance": [
+      "Starblades Chance"
+    ],
+    "Attributes.Abilities.StaticCharge.AdditionalDamageMultiplier": [
+      "Static Charge Damage Bonus"
+    ],
+    "Attributes.Abilities.StaticCharge.DamageMultiplier": [
+      "Static Charge Damage"
+    ],
+    "Attributes.Abilities.StaticCharge.Modifier.AdditionalCharges": [
+      "Static charge ticks"
+    ],
+    "Attributes.Abilities.StaticCharge.ProcChance": [
+      "Static Charge Chance"
+    ],
+    "Attributes.Abilities.SummonMinion.DamageMultiplier": [
+      "Summoned Minion Damage"
+    ],
+    "Attributes.Abilities.SummonMinion.ProcChance": [
+      "Summoned Minion chance"
+    ],
+    "Attributes.Abilities.Vortex.AdditionalDamageMultiplier": [
+      "Vortex Damage Bonus"
+    ],
+    "Attributes.Abilities.Vortex.DamageMultiplier": [
+      "Vortex Damage"
+    ],
+    "Attributes.Abilities.Vortex.Modifier.StackBuff": [
+      "Vortext Stack"
+    ],
+    "Attributes.Abilities.Vortex.Modifier.Tornados": [
+      "Vortex Tornados"
+    ],
+    "Attributes.Abilities.Vortex.ProcChance": [
+      "Vortex Chance"
+    ],
+    "Attributes.Armor.Multiplier": [
+      "Armor Augmentation"
+    ],
+    "Attributes.Base.Armor": [
+      "Armor"
+    ],
+    "Attributes.Base.Armor%": [
+      "Armor Bonus"
+    ],
+    "Attributes.Base.AttackEnergyCostReduction%": [
+      "Attack Energy Cost Reduction"
+    ],
+    "Attributes.Base.AttackRange": [
+      "Attack Range"
+    ],
+    "Attributes.Base.AttackSpeed": [
+      "Attack Speed"
+    ],
+    "Attributes.Base.CombatRating": [
+      "Combat Rating"
+    ],
+    "Attributes.Base.CriticalChance": [
+      "Critical Chance"
+    ],
+    "Attributes.Base.CriticalDamage": [
+      "Critical Damage Bonus"
+    ],
+    "Attributes.Base.Damage": [
+      "Physical Damage"
+    ],
+    "Attributes.Base.Damage%": [
+      "Physical Damage Bonus"
+    ],
+    "Attributes.Base.Damage.Display": [
+      "Physical Damage"
+    ],
+    "Attributes.Base.DamageReduction%": [
+      "Damage Reduction Bonus"
+    ],
+    "Attributes.Base.ElementalDamage": [
+      "Elemental Damage"
+    ],
+    "Attributes.Base.ElementalDamage%": [
+      "Elemental Damage Bonus"
+    ],
+    "Attributes.Base.EnergyRegeneration": [
+      "Energy Regeneration"
+    ],
+    "Attributes.Base.EnergyRegeneration%": [
+      "Energy Regeneration Bonus"
+    ],
+    "Attributes.Base.HealthRegeneration": [
+      "Health Regeneration"
+    ],
+    "Attributes.Base.HealthRegeneration%": [
+      "Health Regeneration Bonus"
+    ],
+    "Attributes.Base.ManaRegeneration": [
+      "Mana Regeneration"
+    ],
+    "Attributes.Base.MaxEnergy": [
+      "Max Energy"
+    ],
+    "Attributes.Base.MaxHealth": [
+      "Max Health"
+    ],
+    "Attributes.Base.MaxHealth%": [
+      "Max Health Bonus"
+    ],
+    "Attributes.Base.MaxMana": [
+      "Max Mana"
+    ],
+    "Attributes.Base.MaxWeight": [
+      "Max Weight"
+    ],
+    "Attributes.Base.RecoveryLimit": [
+      "Recovery Limit"
+    ],
+    "Attributes.Base.XPBonus": [
+      "Experience Bonus"
+    ],
+    "Attributes.Characteristics.Agility": [
+      "Agility"
+    ],
+    "Attributes.Characteristics.Intelligence": [
+      "Endurance"
+    ],
+    "Attributes.Characteristics.Luck": [
+      "Luck"
+    ],
+    "Attributes.Characteristics.Stamina": [
+      "Fortitude"
+    ],
+    "Attributes.Characteristics.Strength": [
+      "Strength"
+    ],
+    "Attributes.Characteristics.Wisdom": [
+      "Foresight"
+    ],
+    "Attributes.CriticalDamage.Multiplier": [
+      "Critical Damage Augmentation"
+    ],
+    "Attributes.Damage.Multiplier": [
+      "Damage Augmentation"
+    ],
+    "Attributes.DamageSystem.Damage.Arcane%": [
+      "Arcane Damage Bonus"
+    ],
+    "Attributes.DamageSystem.Damage.Archery.CriticalChance%": [
+      "Archery Critical Chance"
+    ],
+    "Attributes.DamageSystem.Damage.Archery.CriticalDamage%": [
+      "Archery Critical Damage"
+    ],
+    "Attributes.DamageSystem.Damage.Archery.Damage%": [
+      "Archery Damage"
+    ],
+    "Attributes.DamageSystem.Damage.Attack%": [
+      "Attack Damage"
+    ],
+    "Attributes.DamageSystem.Damage.Boss%": [
+      "Boss Damage"
+    ],
+    "Attributes.DamageSystem.Damage.Fire%": [
+      "Fire Damage Bonus"
+    ],
+    "Attributes.DamageSystem.Damage.Fists.CriticalChance%": [
+      "Fists Critical Chance"
+    ],
+    "Attributes.DamageSystem.Damage.Fists.CriticalDamage%": [
+      "Fists Critical Damage"
+    ],
+    "Attributes.DamageSystem.Damage.Fists.Damage%": [
+      "Fists Damage"
+    ],
+    "Attributes.DamageSystem.Damage.LifeSteal": [
+      "Life on Hit"
+    ],
+    "Attributes.DamageSystem.Damage.LifeStealChance%": [
+      "Lifesteal Chance"
+    ],
+    "Attributes.DamageSystem.Damage.Lightning%": [
+      "Lightning Damage Bonus"
+    ],
+    "Attributes.DamageSystem.Damage.Magery.CriticalChance%": [
+      "Magery Critical Chance"
+    ],
+    "Attributes.DamageSystem.Damage.Magery.CriticalDamage%": [
+      "Magery Critical Damage"
+    ],
+    "Attributes.DamageSystem.Damage.Magery.Damage%": [
+      "Magery Damage"
+    ],
+    "Attributes.DamageSystem.Damage.OneHandCritcalDamage%": [
+      "Swords Critical Damage"
+    ],
+    "Attributes.DamageSystem.Damage.OneHanded%": [
+      "Swords Damage"
+    ],
+    "Attributes.DamageSystem.Damage.OneHandedCritcalChance%": [
+      "Swords Critical Chance"
+    ],
+    "Attributes.DamageSystem.Damage.PoleArm%": [
+      "Mauls Damage"
+    ],
+    "Attributes.DamageSystem.Damage.PoleArmCriticalChance%": [
+      "Mauls Critical Chance"
+    ],
+    "Attributes.DamageSystem.Damage.PoleArmCriticalDamage%": [
+      "Mauls Critical Damage"
+    ],
+    "Attributes.DamageSystem.Damage.Scythe.CriticalChance%": [
+      "Scythes Critical Chance"
+    ],
+    "Attributes.DamageSystem.Damage.Scythe.CriticalDamage%": [
+      "Scythes Critical Damage"
+    ],
+    "Attributes.DamageSystem.Damage.Scythe.Damage%": [
+      "Scythes Damage"
+    ],
+    "Attributes.DamageSystem.Damage.Spear%": [
+      "Spear Damage"
+    ],
+    "Attributes.DamageSystem.Damage.SpearCritcalChance%": [
+      "Spear Critical Chance"
+    ],
+    "Attributes.DamageSystem.Damage.SpearCritcalDamage%": [
+      "Spear Critical Damage"
+    ],
+    "Attributes.DamageSystem.Damage.TwoHandCritcalChance%": [
+      "Axes Critical Chance"
+    ],
+    "Attributes.DamageSystem.Damage.TwoHandCritcalDamage%": [
+      "Axes Critical Damage"
+    ],
+    "Attributes.DamageSystem.Damage.TwoHanded%": [
+      "Axes Damage"
+    ],
+    "Attributes.DashRecovery%": [
+      "Dash Recovery"
+    ],
+    "Attributes.Endless.MaxHealth%": [
+      "Fossil Max Health Bonus"
+    ],
+    "Attributes.Fists.ComboPointScalingText": [
+      "Elemental Damage Bonus"
+    ],
+    "Attributes.GlobalModifiers.Arcane.ToFire": [
+      "Arcane to fire"
+    ],
+    "Attributes.GlobalModifiers.Arcane.ToLightning": [
+      "Arcane to Lightning"
+    ],
+    "Attributes.GlobalModifiers.Damage%ForInventorySlots": [
+      "Retired: Hoard"
+    ],
+    "Attributes.GlobalModifiers.Fire.ToArcane": [
+      "Fire to Arcane"
+    ],
+    "Attributes.GlobalModifiers.Fire.ToLightning": [
+      "Fire to Lightning"
+    ],
+    "Attributes.GlobalModifiers.GlobalLoot": [
+      "Loot from any distance"
+    ],
+    "Attributes.GlobalModifiers.Lightning.ToArcane": [
+      "Lightning to arcane"
+    ],
+    "Attributes.GlobalModifiers.Lightning.ToFire": [
+      "lightning to fire"
+    ],
+    "Attributes.GlobalModifiers.MoveSpeed%": [
+      "Movement Speed"
+    ],
+    "Attributes.GlobalModifiersMult%..Arcane": [
+      "Arcane Damage Amplification"
+    ],
+    "Attributes.GlobalModifiersMult%..Fire": [
+      "Fire Damage Amplification"
+    ],
+    "Attributes.GlobalModifiersMult%..Lightning": [
+      "Lightning Damage Amplification"
+    ],
+    "Attributes.ScalingBonuses.1H": [
+      "For every 5 Endurance you gain:;+1 Armor;+1 Max Health;+1% Swords Damage;+1% Swords Critical Damage"
+    ],
+    "Attributes.ScalingBonuses.2H": [
+      "For every 5 Strength you gain:;+1 Armor;+1 Max Health;+1% Axes Damage;+1% Axes Critical Damage"
+    ],
+    "Attributes.ScalingBonuses.Archery": [
+      "For every 5 Dexterity you gain:;+1 Armor;+1 Max Health;+1% Archery Damage;+1% Archery Critical Damage"
+    ],
+    "Attributes.ScalingBonuses.Magery": [
+      "For every 5 Foresight you gain:;+1 Armor;+1 Max Health;+1% Magery Damage;+1% Magery Critical Damage"
+    ],
+    "Attributes.ScalingBonuses.Mauls": [
+      "For every 5 Fortitude you gain:;+1 Armor;+1 Max Health;+1% Mauls Damage;+1% Mauls Critical Damage"
+    ],
+    "Attributes.ScalingBonuses.Spears": [
+      "For every 5 Agility you gain:;+1 Armor;+1 Max Health;+1% Spears Damage;+1% Spears Critical Damage"
+    ],
+    "Attributes.SigilChargeSpeed%": [
+      "Sigil Charge Speed"
+    ],
+    "Attributes.SigilCriticalChance%": [
+      "Sigil Critical Chance"
+    ],
+    "Attributes.SigilCriticalDamage%": [
+      "Sigil Critical Damage"
+    ],
+    "Attributes.Skills.Crafting.AdditionalBookXP": [
+      "Books Experience Bonus"
+    ],
+    "Attributes.Skills.Crafting.AdditionalScrollXP": [
+      "Scrolls Experience Bonus"
+    ],
+    "Attributes.Skills.Crafting.AdditionalTabletXP": [
+      "Tablet Experience Bonus"
+    ],
+    "Attributes.Skills.Crafting.GainAdditionalSpecks": [
+      "Extra Crafting Specks on Drops"
+    ],
+    "Attributes.Skills.Crafting.LessResourcesForCrafting": [
+      "Workbench Cost Reduction"
+    ],
+    "Attributes.Skills.Crafting.Luck2": [
+      "Epic crafts come more often"
+    ],
+    "Attributes.Skills.Luck.FlawlessCrafts": [
+      "Crafts more often spend no speck"
+    ],
+    "Attributes.Skills.Unarmed.Combo": [
+      "Consecutive attacks grant combo points"
+    ],
+    "Attributes.Skills.Unarmed.Juggernaut": [
+      "Juggernaut Attribute Name"
+    ],
+    "Attributes.Weapon.ExplosiveDamage": [
+      "Explosive Damage"
+    ],
+    "Attributes.Weapon.ExplosiveFalloffRadius": [
+      "Falloff Radius"
+    ],
+    "Attributes.Weapon.ExplosiveInnerRadius": [
+      "Inner Explosion Damage"
+    ],
+    "Attributes.Weapon.ShootingRange": [
+      "Shoot Range"
+    ],
+    "Attributes.Weapon.ShootingRate": [
+      "Shoot Rate"
+    ],
+    "ElementalInfusion.PrimaryAttack.Arcane": [
+      "Arcane Attack"
+    ],
+    "ElementalInfusion.PrimaryAttack.Fire": [
+      "Fire Attack"
+    ],
+    "ElementalInfusion.PrimaryAttack.Lightning": [
+      "Lightning Attack"
+    ],
+    "Items.Modifiers.AdditionalPotionSlots.2": [
+      "Wellspring",
+      "+50% energy regeneration."
+    ],
+    "Items.Modifiers.AllowPhasing": [
+      "Phasing",
+      "You can walk through enemies. Each enemy you pass gives a Phasing Trance stack: 0.5% more damage, and +0.5% against elites and bosses. Up to 50 stacks, for 30 seconds."
+    ],
+    "Items.Modifiers.AncestorsEcho": [
+      "Ancestor's Echo",
+      "When you use your secondary attack, a ghost of you repeats it half a second later for half its damage."
+    ],
+    "Items.Modifiers.AncestralHost": [
+      "Ancestral Host",
+      "Every kill wakes an ancestor. After 100 kills you glow, and your next attack calls the Host: a spectral spear army charges out and a war cry blasts around you. Then it starts again."
+    ],
+    "Items.Modifiers.Avalanche": [
+      "Avalanche",
+      "Each enemy your last attack hit gives your next attack 1% more damage, up to 25%."
+    ],
+    "Items.Modifiers.BeastCall": [
+      "Beast Call",
+      "Your hits call a companion of your primary sigil's element for 6 seconds: an arcane eagle, a lightning hound or a fire golem. One at a time, at most once every 8 seconds."
+    ],
+    "Items.Modifiers.Bloodlust.Base": [
+      "Bloodlust",
+      "Kills, and hits on elites and bosses, have a 10% chance to give a Bloodlust stack: +5% critical damage and +1% armor. Up to 100 stacks, for 20 seconds."
+    ],
+    "Items.Modifiers.Bloodlust.CritBonusPerStack": [
+      "Bloodlust Critical Damage",
+      "Gain an additional 0.1% critical damage per Bloodlust stack"
+    ],
+    "Items.Modifiers.Bloodlust.CritBonusPerStack.Large": [
+      "Bloodlust Critical Damage",
+      "Gain an additional 1% critical damage per Bloodlust stack"
+    ],
+    "Items.Modifiers.Bloodlust.CritBonusPerStack.Large_TextTag": [
+      "Bloodlust Critical Damage",
+      "Gain an additional 1% critical damage per Bloodlust stack"
+    ],
+    "Items.Modifiers.Bloodlust.CritBonusPerStack_TextTag": [
+      "Bloodlust Critical Damage",
+      "Gain an additional 0.1% critical damage per Bloodlust stack"
+    ],
+    "Items.Modifiers.Bloodlust.DamageReductionPerStack": [
+      "Bloodlust Damage Reduction"
+    ],
+    "Items.Modifiers.Bloodlust.DamageReductionPerStack.Large": [
+      "Bloodlust Damage Reduction"
+    ],
+    "Items.Modifiers.Bloodlust.DamageReductionPerStack.Large_TextTag": [
+      "Bloodlust Damage Reduction"
+    ],
+    "Items.Modifiers.Bloodlust.DamageReductionPerStack_TextTag": [
+      "Bloodlust Damage Reduction"
+    ],
+    "Items.Modifiers.Bloodlust.DrawBlood": [
+      "Draw Blood",
+      "While Bloodlust is active, kills and hits on elites and bosses have a 10% chance to give a Blood stack: 0.25% more damage. Up to 100 stacks, for 20 seconds."
+    ],
+    "Items.Modifiers.Bloodlust.DrawLife": [
+      "Draw Life",
+      "While Bloodlust is active, kills and hits on elites and bosses have a 10% chance to give a Life stack: +1.5% max health. Up to 100 stacks, for 20 seconds."
+    ],
+    "Items.Modifiers.BulwarkPact": [
+      "Bulwark Pact"
+    ],
+    "Items.Modifiers.Colossus.Base": [
+      "Berserker Fury",
+      "Every 35 seconds a Colossus lands near you. Stand near it to enter Berserker Fury for 15 seconds: 25% more damage, and your sigils charge twice as fast. Each elite you kill brings the next Colossus 2 seconds sooner."
+    ],
+    "Items.Modifiers.Colossus.DamageReduction": [
+      "Unbroken Fury",
+      "During Berserker Fury, each hit you take gives 2% more damage until the Fury ends, up to 10 hits."
+    ],
+    "Items.Modifiers.Colossus.ElementalBonus.Large.Arcane": [
+      "Arcane damage in Berserker Fury state",
+      "While in Berserker Fury state, gain 50% Arcane damage"
+    ],
+    "Items.Modifiers.Colossus.ElementalBonus.Large.Arcane_TextTag": [
+      "Berserker Fury Arcane Damage Bonus",
+      "While in Berserker Fury state, gain 50% Arcane damage"
+    ],
+    "Items.Modifiers.Colossus.ElementalBonus.Large.Fire": [
+      "Fire Damage",
+      "While in Berserker Fury state, gain 50% Fire damage"
+    ],
+    "Items.Modifiers.Colossus.ElementalBonus.Large.Fire_TextTag": [
+      "Fire Damage",
+      "While in Berserker Fury state, gain 50% Fire damage"
+    ],
+    "Items.Modifiers.Colossus.ElementalBonus.Large.Lightning": [
+      "Lightning damage in Berserker Fury state",
+      "While in Berserker Fury state, gain 50% Lightning damage"
+    ],
+    "Items.Modifiers.Colossus.ElementalBonus.Large.Lightning_TextTag": [
+      "Berserker Fury Lightning Damage Bonus",
+      "While in Berserker Fury state, gain 50% Lightning damage"
+    ],
+    "Items.Modifiers.Colossus.ElementalBonus.Small.Arcane": [
+      "Arcane damage in Berserker Fury state",
+      "While in Berserker Fury state, gain 5% Arcane damage"
+    ],
+    "Items.Modifiers.Colossus.ElementalBonus.Small.Arcane_TextTag": [
+      "Berserker Fury Arcane Damage Bonus",
+      "While in Berserker Fury state, gain 5% Arcane damage"
+    ],
+    "Items.Modifiers.Colossus.ElementalBonus.Small.Fire": [
+      "Fire Damage",
+      "While in Berserker Fury state, gain 5% Fire damage"
+    ],
+    "Items.Modifiers.Colossus.ElementalBonus.Small.Fire_TextTag": [
+      "Fire Damage",
+      "While in Berserker Fury state, gain 5% Fire damage"
+    ],
+    "Items.Modifiers.Colossus.ElementalBonus.Small.Lightning": [
+      "Lightning damage in Berserker Fury state",
+      "While in Berserker Fury state, gain 5% Lightning damage"
+    ],
+    "Items.Modifiers.Colossus.ElementalBonus.Small.Lightning_TextTag": [
+      "Berserker Fury Lightning Damage Bonus",
+      "While in Berserker Fury state, gain 5% Lightning damage"
+    ],
+    "Items.Modifiers.Colossus.HpForEliteKill.SkillTree.Large_TextTag": [
+      "Infuriated Health",
+      "While in Berserker Fury state, gain a Blessing that provides 1 Health per enemy killed. "
+    ],
+    "Items.Modifiers.Colossus.HpForEliteKill.SkillTree.Small": [
+      "Infuriated Health"
+    ],
+    "Items.Modifiers.Colossus.HpForEliteKill.SkillTree.Small.Text": [
+      "Infuriated Health"
+    ],
+    "Items.Modifiers.CritChanceForEnergyRegen": [
+      "Steady Breath",
+      "+1% critical chance for each point of energy regeneration."
+    ],
+    "Items.Modifiers.CritDamageForArmor": [
+      "Iron Temper",
+      "More damage the more of a hit your armor stops: up to x1.25 at its 80% cap."
+    ],
+    "Items.Modifiers.Damage%ForPotions": [
+      "Held Reserve",
+      "+20% damage for each dash charge you have."
+    ],
+    "Items.Modifiers.DamageBonusAnd51Damage": [
+      "Glass Pact",
+      "You deal 15% more damage."
+    ],
+    "Items.Modifiers.DamageCircle.Base": [
+      "Unholy Void",
+      "An Unholy Void follows you and pulses 50% of your damage around you. Its hits charge your sigils, at most twice a second."
+    ],
+    "Items.Modifiers.DamageCircle.BiggerFaster": [
+      "Wide Void",
+      "Your Unholy Void is 50% wider, and its pulses come 30% sooner (the faster pulses don't stack)."
+    ],
+    "Items.Modifiers.DamageCircle.BiggerRadius": [
+      "Unholy Void Radius",
+      "Unholy Void Radius is 50% bigger."
+    ],
+    "Items.Modifiers.DamageCircle.BiggerRadius_TextTag": [
+      "Unholy Void Radius",
+      "Unholy Void Radius is 50% bigger."
+    ],
+    "Items.Modifiers.DamageCircle.BonusArmor%": [
+      "Unholy Void Armor"
+    ],
+    "Items.Modifiers.DamageCircle.BonusArmor%_TextTag": [
+      "Unholy Void Armor"
+    ],
+    "Items.Modifiers.DamageCircle.BonusRadius": [
+      "Unholy Void Radius"
+    ],
+    "Items.Modifiers.DamageCircle.BonusRadius_TextTag": [
+      "Unholy Void Radius"
+    ],
+    "Items.Modifiers.DamageCircle.BossDamageBuff": [
+      "Call of the Void"
+    ],
+    "Items.Modifiers.DamageCircle.ExtraDamage_TextTag": [
+      "Unholy Void Damage"
+    ],
+    "Items.Modifiers.DarkEssence": [
+      "Essence Hoard"
+    ],
+    "Items.Modifiers.DevotionPact": [
+      "Devotion Pact",
+      "Every charge your other sigil gains also gives your highest-level sigil half a charge."
+    ],
+    "Items.Modifiers.DistanceProcsDamage": [
+      "Distance Demolition Damage",
+      "+50% damage to attacks whose first hit lands 6 meters or more away."
+    ],
+    "Items.Modifiers.DistanceProcsDamage_Near": [
+      "Proximity Destruction Damage",
+      "+50% damage to attacks whose first hit lands within 5 meters."
+    ],
+    "Items.Modifiers.DistanceProcsDamage_Near_TextTag": [
+      "Proximity Destruction Damage",
+      "+50% damage to attacks whose first hit lands within 5 meters."
+    ],
+    "Items.Modifiers.DistanceProcsDamage_TextTag": [
+      "Distance Demolition Damage",
+      "+50% damage to attacks whose first hit lands 6 meters or more away."
+    ],
+    "Items.Modifiers.DoubleBuffLength": [
+      "Long Blessing",
+      "Your blessings and other good effects last twice as long."
+    ],
+    "Items.Modifiers.DoubleEnergy": [
+      "Stoked Core",
+      "+75% max energy."
+    ],
+    "Items.Modifiers.EliteBuffs.AttackSpeed%": [
+      "Trophy Taker",
+      "Each elite you kill gives a Trophy for 20 seconds: 1.25% more damage and +2% armor. Up to 20 Trophies."
+    ],
+    "Items.Modifiers.EnergyConsumptionReduceHalf": [
+      "Thrift",
+      "Energy costs are halved."
+    ],
+    "Items.Modifiers.FellowshipRuptureBossBuff": [
+      "Clan Banner",
+      "Killing a Rupture Lord gives your online fellowship +10% damage for 3 minutes, up to 15 times. No effect for a hardcore hero."
+    ],
+    "Items.Modifiers.GainDamageForHPLoseArmor": [
+      "Blood Furnace",
+      "0.1% more damage for each 1% of bonus max health you have."
+    ],
+    "Items.Modifiers.HealthRegenNoPotion": [
+      "Ascetic Pact",
+      "+100% health regeneration."
+    ],
+    "Items.Modifiers.HighestStatForDamage": [
+      "Scholar's Insight",
+      "+1% damage for every 10 points of your highest stat."
+    ],
+    "Items.Modifiers.Juggernaut": [
+      "Juggernaut mod",
+      "Critical hits have a 60% chance to give Excitement, at most once every 0.5 seconds: +3% fire, lightning and arcane damage a stack. At 6 stacks you become the Juggernaut for 25 seconds: +25% critical chance and double critical damage."
+    ],
+    "Items.Modifiers.KeenEdge": [
+      "Keen Edge",
+      "A critical hit on an elite or boss charges both your sigils by 1, at most once a second."
+    ],
+    "Items.Modifiers.LifeStealToEnergySteal": [
+      "Siphon",
+      "Your life steal also restores energy, half of what it heals."
+    ],
+    "Items.Modifiers.Lunge": [
+      "Lunge",
+      "After a dash, your first attack that hits within 1 second deals an extra 60% of your weapon damage."
+    ],
+    "Items.Modifiers.MasonsMark": [
+      "Mason's Mark"
+    ],
+    "Items.Modifiers.MeleeParagon.Armor": [
+      "While you use a melee weapon, +15 armor for each Oath Mastery level of the stance in hand."
+    ],
+    "Items.Modifiers.MeleeParagon.Armor_TextTag": [
+      "Melee Mastery Armor Bonus"
+    ],
+    "Items.Modifiers.MeleeParagon.BaseDamage": [
+      "Melee Mastery Damage Bonus",
+      "While using a melee weapon, gain +2% Endless damage for each Oath Mastery level."
+    ],
+    "Items.Modifiers.MeleeParagon.BaseDamage_TextTag": [
+      "Melee Mastery Damage Bonus",
+      "While using a melee weapon, gain +2% Endless damage for each Oath Mastery level."
+    ],
+    "Items.Modifiers.MountainKingPact": [
+      "Mountain-King Pact",
+      "You fight as a stone giant, a quarter bigger, and the first hit of every attack sends a quake through the ground around it for 30% of that hit. At most one quake every 0.5 seconds."
+    ],
+    "Items.Modifiers.NoMovement": [
+      "Immobilized",
+      "Cannot move"
+    ],
+    "Items.Modifiers.OathkeepersCrown": [
+      "Oathkeeper's Crown"
+    ],
+    "Items.Modifiers.Overdrive": [
+      "Overdrive",
+      "While you are the Juggernaut, each critical hit makes it last 0.25 seconds longer, up to 10 seconds more."
+    ],
+    "Items.Modifiers.PainAmplifier": [
+      "Pain Amplifier",
+      "Each hit you take gives 4% more damage for 30 seconds. Up to 5 stacks, at most one every 0.5 seconds."
+    ],
+    "Items.Modifiers.Paragon": [
+      "Paragon",
+      "Once an oath's tree is complete, each of its Mastery levels gives +2% damage and +10 max health while you use that oath."
+    ],
+    "Items.Modifiers.PatiencePact": [
+      "Patience Pact"
+    ],
+    "Items.Modifiers.Phasing.PhasingTrance.Damage%": [
+      "Phasing Trance Damage"
+    ],
+    "Items.Modifiers.Phasing.PhasingTrance.Damage%.Large": [
+      "Phasing Trance Damage",
+      "Gain an additional 3% damage per Phasing Trance stack"
+    ],
+    "Items.Modifiers.Phasing.PhasingTrance.Damage%.Large_TextTag": [
+      "Phasing Trance Damage",
+      "Gain an additional 3% damage per Phasing Trance stack"
+    ],
+    "Items.Modifiers.Phasing.PhasingTrance.Damage%_TextTag": [
+      "Phasing Trance Damage"
+    ],
+    "Items.Modifiers.Phasing.PhasingTrance.HealthRegan%": [
+      "Phasing Trance Health Regeneration"
+    ],
+    "Items.Modifiers.Phasing.PhasingTrance.HealthRegan%.Large": [
+      "Phasing Trance Health Regeneration"
+    ],
+    "Items.Modifiers.Phasing.PhasingTrance.HealthRegan%.Large_TextTag": [
+      "Phasing Trance Health Regeneration"
+    ],
+    "Items.Modifiers.Phasing.PhasingTrance.HealthRegan%_TextTag": [
+      "Phasing Trance Health Regeneration"
+    ],
+    "Items.Modifiers.Phasing.TriggerOffhands": [
+      "Trance Charge",
+      "While phasing, your sigils gain 3 charge every 6 seconds (not in Echoes of the Fallen)."
+    ],
+    "Items.Modifiers.RangedParagon.Armor": [
+      "While you use a bow, magic or scythes, +15 armor for each Oath Mastery level of the stance in hand."
+    ],
+    "Items.Modifiers.RangedParagon.Armor_TextTag": [
+      "Ranged Mastery Armor Bonus"
+    ],
+    "Items.Modifiers.RangedParagon.BaseDamage": [
+      "While using a ranged weapon, gain +2% Endless damage for each Oath Mastery level."
+    ],
+    "Items.Modifiers.RangedParagon.BaseDamage_TextTag": [
+      "Ranged Mastery Damage Bonus"
+    ],
+    "Items.Modifiers.Rooted": [
+      "Rooted",
+      "Stand still for 1 second and you deal 20% more damage until you move or dash."
+    ],
+    "Items.Modifiers.Runelight": [
+      "Runelight",
+      "Your hits light runes on your armour, up to 7; they go out 3 seconds after your last hit. Your secondary attack spends them all for +15% damage each, and with all 7 a rune blast erupts around you."
+    ],
+    "Items.Modifiers.RunicPulse": [
+      "Runic Pulse",
+      "Every 4 seconds you pulse damage around you in your primary sigil's element. Each enemy hit gives +3% damage of that element for 40 seconds, up to 30 stacks."
+    ],
+    "Items.Modifiers.SecondaryBuild.DoubleEnergyMoreDamage": [
+      "Heavy Hand Pact",
+      "Your secondary attack deals 40% more damage."
+    ],
+    "Items.Modifiers.ShatteringBlows": [
+      "Shattering Blows",
+      "When you kill a regular enemy, the damage left over bursts into up to 4 enemies close by, shared between them. Kills made by the burst don't burst again."
+    ],
+    "Items.Modifiers.Shroud": [
+      "Shroud",
+      "While you move you build Light Shroud, 1 stack every 0.3 seconds up to 50, and each dash adds 10. Your next hit turns it into Dark Shroud for 30 seconds: each stack gives +10% damage and 1% more damage."
+    ],
+    "Items.Modifiers.Shroud.ExposedStrike.DamageBonusPerStack": [
+      "Damage per Shroud stack",
+      "Dark Shroud  gains 0.1% increased Damage per stack"
+    ],
+    "Items.Modifiers.Shroud.ExposedStrike.DamageBonusPerStack.Large": [
+      "Damage per Shroud stack",
+      "Dark Shroud gains 2% increased Damage per stack"
+    ],
+    "Items.Modifiers.Shroud.ExposedStrike.DamageBonusPerStack.Large_TextTag": [
+      "Damage per Dark Shroud stack",
+      "Dark Shroud gains 2% increased Damage per stack"
+    ],
+    "Items.Modifiers.Shroud.ExposedStrike.DamageBonusPerStack_TextTag": [
+      "Damage per Dark Shroud stack",
+      "Dark Shroud gains 0.1% increased Damage per stack"
+    ],
+    "Items.Modifiers.Shroud.ExposedStrike.LifeStealPerStack": [
+      "Lifesteal per Shroud stack",
+      "Dark Shroud gives 0.1% Lifesteal chance per stack"
+    ],
+    "Items.Modifiers.Shroud.ExposedStrike.LifeStealPerStack.Large": [
+      "Lifesteal per Shroud stack",
+      "Gain 1% Lifesteal chance per Dark Shroud stack"
+    ],
+    "Items.Modifiers.Shroud.ExposedStrike.LifeStealPerStack.Large_TextTag": [
+      "Dark Shroud Lifesteal Chance",
+      "Gain 1% Lifesteal chance per Dark Shroud stack"
+    ],
+    "Items.Modifiers.Shroud.ExposedStrike.LifeStealPerStack_TextTag": [
+      "Dark Shroud Lifesteal Chance",
+      "Dark Shroud gives 0.1% Lifesteal chance per stack"
+    ],
+    "Items.Modifiers.Shroud.MaxStacksBonus": [
+      "Shroud Master",
+      "When Light Shroud reaches 50 stacks you become the Shroud Master: your next hit within 5 seconds deals double damage, and your sigils charge twice as fast for 5 seconds."
+    ],
+    "Items.Modifiers.SigilHarvest": [
+      "Sigil Harvest",
+      "1 in 10 kills leaves a sigil spark for 5 seconds (not from bosses; at most one a second, 3 at once). Walk through it and your highest-level sigil fires at the nearest enemy."
+    ],
+    "Items.Modifiers.SoulStride": [
+      "Soul Stride",
+      "Each dash sends 3 soul copies of you rushing out, each striking for 80% of your hit."
+    ],
+    "Items.Modifiers.SparkReservoir": [
+      "Spark Reservoir",
+      "Up to 35% more damage, the more max energy you have above 100."
+    ],
+    "Items.Modifiers.SpawnPotionWhenNotFullHp": [
+      "Field Kit",
+      "Killing an elite restores 10% of your max health."
+    ],
+    "Items.Modifiers.SteelPact": [
+      "Steel Pact"
+    ],
+    "Items.Modifiers.Stormheart": [
+      "Stormheart",
+      "Every 5 sigils you fire, you crackle for 6 seconds, arcing to up to 6 nearby enemies a second in your highest-level sigil's element for 15% of its hit."
+    ],
+    "Items.Modifiers.TwinOath": [
+      "Twin Oath",
+      "Switching stance keeps your sigil charge. Your first attack that hits after a switch deals an extra 100% of your weapon damage, at most once every 8 seconds."
+    ],
+    "Items.Modifiers.Unyielding": [
+      "Unyielding",
+      "Each hit you take makes you take 1% less damage for 5 seconds. Up to 5 stacks, at most one every 0.5 seconds."
+    ],
+    "Items.Modifiers.Veil": [
+      "Veil",
+      "While you move you weave a Veil, 1 stack every 0.3 seconds up to 50. At 40 stacks or more, the next hit you take does nothing and breaks the Veil, and you gain +50% critical damage for 10 seconds. A hit taken below 40 stacks just breaks it."
+    ],
+    "Items.Modifiers.Warband": [
+      "Warband",
+      "Your minions and companions deal +40% damage."
+    ],
+    "Items.Modifiers.Whetstone": [
+      "Whetstone",
+      "+3% critical damage for each 1% critical chance, up to 100%."
+    ],
+    "OffhandCategories.Area": [
+      "Area"
+    ],
+    "OffhandCategories.Area.Damage%Bonus": [
+      "Area Damage"
+    ],
+    "OffhandCategories.Area.DamageBonus": [
+      "Area Damage Bonus"
+    ],
+    "OffhandCategories.Blade": [
+      "Blade"
+    ],
+    "OffhandCategories.Blade.Damage%Bonus": [
+      "Blade Damage"
+    ],
+    "OffhandCategories.Blade.DamageBonus": [
+      "Blade Flat Damage Bonus"
+    ],
+    "OffhandCategories.Charging": [
+      "Momentum"
+    ],
+    "OffhandCategories.Charging.Damage%Bonus": [
+      "Momentum Damage"
+    ],
+    "OffhandCategories.Charging.DamageBonus": [
+      "Momentum Flat Damage Bonus"
+    ],
+    "OffhandCategories.Creature": [
+      "Creature"
+    ],
+    "OffhandCategories.Creature.Damage%Bonus": [
+      "Creature Damage"
+    ],
+    "OffhandCategories.Creature.DamageBonus": [
+      "Creature Flat Damage Bonus"
+    ],
+    "OffhandCategories.Dragon": [
+      "Dragon"
+    ],
+    "OffhandCategories.Dragon.Damage%Bonus": [
+      "Dragon Damage"
+    ],
+    "OffhandCategories.Dragon.DamageBonus": [
+      "Dragon Flat Damage Bonus"
+    ],
+    "OffhandCategories.Explosion": [
+      "Explosion"
+    ],
+    "OffhandCategories.Explosion.Damage%Bonus": [
+      "Explosion Damage "
+    ],
+    "OffhandCategories.Explosion.DamageBonus": [
+      "Explosion Flat Damage Bonus"
+    ],
+    "OffhandCategories.Ground": [
+      "Ground"
+    ],
+    "OffhandCategories.Ground.Damage%Bonus": [
+      "Ground Damage"
+    ],
+    "OffhandCategories.Ground.DamageBonus": [
+      "Ground Flat Damage Bonus"
+    ],
+    "OffhandCategories.Hazard": [
+      "Hazard"
+    ],
+    "OffhandCategories.Hazard.Damage%Bonus": [
+      "Hazard Damage"
+    ],
+    "OffhandCategories.Hazard.DamageBonus": [
+      "Hazard Flat Damage Bonus"
+    ],
+    "OffhandCategories.Orbit": [
+      "Orbit"
+    ],
+    "OffhandCategories.Orbit.Damage%Bonus": [
+      "Orbit Damage"
+    ],
+    "OffhandCategories.Orbit.DamageBonus": [
+      "Orbit Flat Damage Bonus"
+    ],
+    "OffhandCategories.Projectile": [
+      "Projectile"
+    ],
+    "OffhandCategories.Projectile.Damage%Bonus": [
+      "Projectile Damage "
+    ],
+    "OffhandCategories.Projectile.DamageBonus": [
+      "Projectile Flat Damage Bonus"
+    ],
+    "OffhandCategories.Sky": [
+      "Sky"
+    ],
+    "OffhandCategories.Sky.Damage%Bonus": [
+      "Sky Damage "
+    ],
+    "OffhandCategories.Sky.DamageBonus": [
+      "Sky Flat Damage Bonus"
+    ],
+    "OffhandCategories.Totem": [
+      "Totem"
+    ],
+    "OffhandCategories.Totem.Damage%Bonus": [
+      "Totem Damage"
+    ],
+    "OffhandCategories.Totem.DamageBonus": [
+      "Totem Damage Bonus"
+    ],
+    "StanceMultiplier.Archery": [
+      "Archery Damage Augmentation"
+    ],
+    "StanceMultiplier.Axes": [
+      "Axes Damage Augmentation"
+    ],
+    "StanceMultiplier.Fists": [
+      "Fists Damage Augmentation"
+    ],
+    "StanceMultiplier.Magery": [
+      "Magery Damage Augmentation"
+    ],
+    "StanceMultiplier.Mauls": [
+      "Maul Damage Augmentation"
+    ],
+    "StanceMultiplier.Scythe": [
+      "Scythe Damage Augmentation"
+    ],
+    "StanceMultiplier.Spear": [
+      "Spear Damage Augmentation"
+    ],
+    "StanceMultiplier.Swords": [
+      "Swords Damage Augmentation"
+    ],
+    "WeaponAttackBonus.AscendingPower.Damage": [
+      "Ascending Power Damage"
+    ],
+    "WeaponAttackBonus.AscendingPower.EnergyReduction": [
+      "Ascending Power energy Reduction"
+    ],
+    "WeaponAttackBonus.BidingTime.Damage": [
+      "Soul Strike damage"
+    ],
+    "WeaponAttackBonus.BidingTime.EnergyReduction": [
+      "Soul Strike energy Reduction"
+    ],
+    "WeaponAttackBonus.BladeKick.Damage": [
+      "Blade Kick Damage"
+    ],
+    "WeaponAttackBonus.BladeKick.EnergyReduction": [
+      "Blade Kick energy Reduction"
+    ],
+    "WeaponAttackBonus.BlazingEarthshaker.Damage": [
+      "Blazing Earthshaker Damage"
+    ],
+    "WeaponAttackBonus.BlazingEarthshaker.EnergyReduction": [
+      "Blazing Earthshaker energy Reduction"
+    ],
+    "WeaponAttackBonus.BlindedByRage.Damage": [
+      "Blinding Rage damage"
+    ],
+    "WeaponAttackBonus.BlindedByRage.EnergyReduction": [
+      "Blinding Rage energy Reduction"
+    ],
+    "WeaponAttackBonus.BloodFrenzy.Damage": [
+      "Blood Frenzy Damage"
+    ],
+    "WeaponAttackBonus.BloodFrenzy.EnergyReduction": [
+      "Blood Frenzy energy Reduction"
+    ],
+    "WeaponAttackBonus.BloodSwirl.Damage": [
+      "Blood Swirl Damage"
+    ],
+    "WeaponAttackBonus.BloodSwirl.EnergyReduction": [
+      "Blood Swirl energy Reduction"
+    ],
+    "WeaponAttackBonus.BloodyStrike.Damage": [
+      "Bloody Strike damage"
+    ],
+    "WeaponAttackBonus.BloodyStrike.EnergyReduction": [
+      "Bloody Strike energy Reduction"
+    ],
+    "WeaponAttackBonus.BoneSurge.Damage": [
+      "Bone Surge damage"
+    ],
+    "WeaponAttackBonus.BoneSurge.EnergyReduction": [
+      "Bone Surge energy Reduction"
+    ],
+    "WeaponAttackBonus.ChaosMine.Damage": [
+      "Chaos Mine Damage"
+    ],
+    "WeaponAttackBonus.ChaosMine.EnergyReduction": [
+      "Chaos Mine energy Reduction"
+    ],
+    "WeaponAttackBonus.CorruptedSpears.Damage": [
+      "Corrupted Spears Damage"
+    ],
+    "WeaponAttackBonus.CorruptedSpears.EnergyReduction": [
+      "Corrupted Spears energy Reduction"
+    ],
+    "WeaponAttackBonus.CycloneFrenzy.Damage": [
+      "Cyclone Frenzy Damage"
+    ],
+    "WeaponAttackBonus.CycloneFrenzy.EnergyReduction": [
+      "Cyclone Frenzy energy Reduction"
+    ],
+    "WeaponAttackBonus.CycloneShot.Damage": [
+      "Cyclone Shot Damage"
+    ],
+    "WeaponAttackBonus.CycloneShot.EnergyReduction": [
+      "Cyclone Shot energy Reduction"
+    ],
+    "WeaponAttackBonus.DeathClaws.Damage": [
+      "Death Claws Damage"
+    ],
+    "WeaponAttackBonus.DeathClaws.EnergyReduction": [
+      "Death Claws energy Reduction"
+    ],
+    "WeaponAttackBonus.DeathboltFrenzy.Damage": [
+      "Frenzied Deathbolt damage"
+    ],
+    "WeaponAttackBonus.DeathboltFrenzy.EnergyReduction": [
+      "Frenzied Deathbolt energy Reduction"
+    ],
+    "WeaponAttackBonus.DemonicStrike.Damage": [
+      "Demonic Strike Damage"
+    ],
+    "WeaponAttackBonus.DemonicStrike.EnergyReduction": [
+      "Demonic Strike energy Reduction"
+    ],
+    "WeaponAttackBonus.Discharge.Damage": [
+      "Discharge Damage"
+    ],
+    "WeaponAttackBonus.Discharge.EnergyReduction": [
+      "Discharge energy Reduction"
+    ],
+    "WeaponAttackBonus.EchoedTorment.Damage": [
+      "Echoed Torment damage"
+    ],
+    "WeaponAttackBonus.EchoedTorment.EnergyReduction": [
+      "Echoed Torment energy Reduction"
+    ],
+    "WeaponAttackBonus.EnergySpheres.Damage": [
+      "Energy Spheres Damage"
+    ],
+    "WeaponAttackBonus.EnergySpheres.EnergyReduction": [
+      "Energy Spheres energy Reduction"
+    ],
+    "WeaponAttackBonus.EtherealStrike.Damage": [
+      "Ethereal Strike Damage"
+    ],
+    "WeaponAttackBonus.EtherealStrike.EnergyReduction": [
+      "Ethereal Strike energy Reduction"
+    ],
+    "WeaponAttackBonus.ExplodingSeeds.Damage": [
+      "Exploding Seeds Damage"
+    ],
+    "WeaponAttackBonus.ExplodingSeeds.EnergyReduction": [
+      "Exploding Seeds energy Reduction"
+    ],
+    "WeaponAttackBonus.FireDash.Damage": [
+      "Fire Dash Damage"
+    ],
+    "WeaponAttackBonus.FireDash.EnergyReduction": [
+      "Fire Dash energy Reduction"
+    ],
+    "WeaponAttackBonus.GodsWrath.Damage": [
+      "Gods Wrath Damage"
+    ],
+    "WeaponAttackBonus.GodsWrath.EnergyReduction": [
+      "Gods Wrath Energy Reduction"
+    ],
+    "WeaponAttackBonus.GroundBlast.Damage": [
+      "Ground Blast Damage"
+    ],
+    "WeaponAttackBonus.GroundBlast.EnergyReduction": [
+      "Ground Blast energy Reduction"
+    ],
+    "WeaponAttackBonus.GroundPound.Damage": [
+      "Ground Pound damage"
+    ],
+    "WeaponAttackBonus.GroundPound.EnergyReduction": [
+      "Ground Pound energy Reduction"
+    ],
+    "WeaponAttackBonus.HolyQuake.Damage": [
+      "Holy Quake Damage"
+    ],
+    "WeaponAttackBonus.HolyQuake.EnergyReduction": [
+      "Holy Quake energy Reduction"
+    ],
+    "WeaponAttackBonus.HurricaneHavoc.Damage": [
+      "Hurricane Havoc Damage"
+    ],
+    "WeaponAttackBonus.HurricaneHavoc.EnergyReduction": [
+      "Hurricane Havoc energy Reduction"
+    ],
+    "WeaponAttackBonus.InfusedArrow.Damage": [
+      "Infused Arrow Damage"
+    ],
+    "WeaponAttackBonus.InfusedArrow.EnergyReduction": [
+      "Infused Arrow energy Reduction"
+    ],
+    "WeaponAttackBonus.LeechingSpecter.Damage": [
+      "Leeching Wraith damage"
+    ],
+    "WeaponAttackBonus.LeechingSpecter.EnergyReduction": [
+      "Leeching Wraith energy Reduction"
+    ],
+    "WeaponAttackBonus.MagicArrows.Damage": [
+      "Magic Arrows Damage"
+    ],
+    "WeaponAttackBonus.MagicArrows.EnergyReduction": [
+      "Magic Arrows energy Reduction"
+    ],
+    "WeaponAttackBonus.MagicalAirDance.Damage": [
+      "Magical Air Dance Damage"
+    ],
+    "WeaponAttackBonus.MagicalAirDance.EnergyReduction": [
+      "Magical Air Dance energy Reduction"
+    ],
+    "WeaponAttackBonus.MagicalLance.Damage": [
+      "Magical Lance Damage"
+    ],
+    "WeaponAttackBonus.MagicalLance.EnergyReduction": [
+      "Magical Lance energy Reduction"
+    ],
+    "WeaponAttackBonus.MagicalSlash.Damage": [
+      "Magical Slash damage"
+    ],
+    "WeaponAttackBonus.MagicalSlash.EnergyReduction": [
+      "Magical Slash energy Reduction"
+    ],
+    "WeaponAttackBonus.MysticMaulquake.Damage": [
+      "Mystic Maulquake Damage"
+    ],
+    "WeaponAttackBonus.MysticMaulquake.EnergyReduction": [
+      "Mystic Maulquake energy Reduction"
+    ],
+    "WeaponAttackBonus.NecroticMalestrom.Damage": [
+      "Necrotic Maelstrom damage"
+    ],
+    "WeaponAttackBonus.NecroticMalestrom.EnergyReduction": [
+      "Necrotic Maelstrom energy Reduction"
+    ],
+    "WeaponAttackBonus.PiercingArmy.Damage": [
+      "Piercing Army Damage"
+    ],
+    "WeaponAttackBonus.PiercingArmy.EnergyReduction": [
+      "Piercing Army energy Reduction"
+    ],
+    "WeaponAttackBonus.PiercingFire.Damage": [
+      "Piercing Fire Damage"
+    ],
+    "WeaponAttackBonus.PiercingFire.EnergyReduction": [
+      "Piercing Fire energy Reduction"
+    ],
+    "WeaponAttackBonus.RainOfArrows.Damage": [
+      "Rain Of Arrows Damage"
+    ],
+    "WeaponAttackBonus.RainOfArrows.EnergyReduction": [
+      "Rain of Arrows energy Reduction"
+    ],
+    "WeaponAttackBonus.ShadowSlice.Damage": [
+      "Shadow Slice damage"
+    ],
+    "WeaponAttackBonus.ShadowSlice.EnergyReduction": [
+      "Shadow Slice energy Reduction"
+    ],
+    "WeaponAttackBonus.ShatteringSwipe.Damage": [
+      "Shattering Swipe damage"
+    ],
+    "WeaponAttackBonus.ShatteringSwipe.EnergyReduction": [
+      "Shattering Swipe energy Reduction"
+    ],
+    "WeaponAttackBonus.SkySwords.Damage": [
+      "Sky Swords Damage"
+    ],
+    "WeaponAttackBonus.SkySwords.EnergyReduction": [
+      "Sky Swords energy Reduction"
+    ],
+    "WeaponAttackBonus.SoulrendCrescent.Damage": [
+      "Soulrend Crescent damage"
+    ],
+    "WeaponAttackBonus.SoulrendCrescent.EnergyReduction": [
+      "Soulrend Crescent energy Reduction"
+    ],
+    "WeaponAttackBonus.SpinMaster.Damage": [
+      "Deathly Revolver damage"
+    ],
+    "WeaponAttackBonus.SpinMaster.EnergyReduction": [
+      "Deathly Revolver energy Reduction"
+    ],
+    "WeaponAttackBonus.SpiralOnslaught.Damage": [
+      "Spiral Onslaught Damage"
+    ],
+    "WeaponAttackBonus.SpiralOnslaught.EnergyReduction": [
+      "Spiral Onslaught energy Reduction"
+    ],
+    "WeaponAttackBonus.StarfallStrike.Damage": [
+      "Starfall Strike Damage"
+    ],
+    "WeaponAttackBonus.StarfallStrike.EnergyReduction": [
+      "Starfall Strike energy Reduction"
+    ],
+    "WeaponAttackBonus.ThousandCuts.Damage": [
+      "Thousand Cuts damage"
+    ],
+    "WeaponAttackBonus.ThousandCuts.EnergyReduction": [
+      "Thousand Cuts energy Reduction"
+    ],
+    "WeaponAttackBonus.Tornadowave.Damage": [
+      "Tornado Wave damage"
+    ],
+    "WeaponAttackBonus.Tornadowave.EnergyReduction": [
+      "Tornado Wave energy Reduction"
+    ],
+    "WeaponAttackBonus.TurboPunch.Damage": [
+      "Fervent Punch damage"
+    ],
+    "WeaponAttackBonus.TurboPunch.EnergyReduction": [
+      "Fervent Punch energy Reduction"
+    ],
+    "WeaponAttackBonus.Whirlwind.Damage": [
+      "Whirlwind Damage"
+    ],
+    "WeaponAttackBonus.Whirlwind.EnergyReduction": [
+      "Whirlwind energy Reduction"
+    ],
+    "WeaponAttackBonus.WindBlast.Damage": [
+      "Wind Blast Damage"
+    ],
+    "WeaponAttackBonus.WindBlast.EnergyReduction": [
+      "Wind Blast energy Reduction"
+    ],
+    "WeaponAttackBonus.ZenMeditation.Damage": [
+      "Zen Meditation damage"
+    ],
+    "WeaponAttackBonus.ZenMeditation.EnergyReduction": [
+      "Zen Meditation energy Reduction"
+    ],
+    "WeaponAttackModifier.AscendingPower.ExtraCastRange": [
+      "Empowered Ascending Power"
+    ],
+    "WeaponAttackModifier.BidingTime.Empowered": [
+      "Empowered Soul Strike"
+    ],
+    "WeaponAttackModifier.BladeKick.ExtraCast": [
+      "Empowered Blade Kick"
+    ],
+    "WeaponAttackModifier.BlazingEarthshaker.ExtraProngs": [
+      "Empowered Blazing Earthshaker"
+    ],
+    "WeaponAttackModifier.BlindedByRage.Empowered": [
+      "Empowered Blinding Rage"
+    ],
+    "WeaponAttackModifier.BloodFrenzy.Boomerang": [
+      "Empowered Blood Frenzy"
+    ],
+    "WeaponAttackModifier.BloodSwirl.DoubleCastRange": [
+      "Empowered Blood Swirl"
+    ],
+    "WeaponAttackModifier.BloodyStrike.Orbit": [
+      "Empowered Bloody Strike"
+    ],
+    "WeaponAttackModifier.BoneSurge.Empowered": [
+      "Empowered Bone Surge"
+    ],
+    "WeaponAttackModifier.ChaosMine.ExtraExplosion": [
+      "Empowered Chaos Mine"
+    ],
+    "WeaponAttackModifier.CorruptedSpears.TripleArrows": [
+      "Empowered Corrupted Spears"
+    ],
+    "WeaponAttackModifier.CycloneFrenzy.Boomerang": [
+      "Empowered Cyclone Frenzy"
+    ],
+    "WeaponAttackModifier.CycloneShot.Boom": [
+      "Empowered Cyclone Shot"
+    ],
+    "WeaponAttackModifier.DeathClaws.ExtraProngsBoomerang": [
+      "Empowered Death Claws"
+    ],
+    "WeaponAttackModifier.DeathboltFrenzy.Empowered": [
+      "Empowered Frenzied Deathbolt"
+    ],
+    "WeaponAttackModifier.DemonicStriike.ExtraCastRange": [
+      "Empowered Demonic Strike"
+    ],
+    "WeaponAttackModifier.Discharge.ExtraChargeRange": [
+      "Empowered Discharge"
+    ],
+    "WeaponAttackModifier.EchoedTorment.Empowered": [
+      "Empowered Echoed Torment"
+    ],
+    "WeaponAttackModifier.EnergySpheres.BiggerSpheres": [
+      "Empowered Energy Spheres"
+    ],
+    "WeaponAttackModifier.EtherealStrike.ExtendedRage": [
+      "Empowered Ethereal Strike"
+    ],
+    "WeaponAttackModifier.ExplodingSeeds.DoubleSeed": [
+      "Empowered Exploding Seeds"
+    ],
+    "WeaponAttackModifier.FireDash.EndSpike": [
+      "Empowered Fire Dash"
+    ],
+    "WeaponAttackModifier.GodsWrath.CoreExplosion": [
+      "Empowered Gods Wrath"
+    ],
+    "WeaponAttackModifier.GroundBlast.Beams": [
+      "Empowered Ground Blast"
+    ],
+    "WeaponAttackModifier.GroundPound.Empowered": [
+      "Empowered Ground Pound"
+    ],
+    "WeaponAttackModifier.HolyQuake.ExtraProngs": [
+      "Empowered Holy Quake"
+    ],
+    "WeaponAttackModifier.HurricaneHavoc.Projectile": [
+      "Empowered Hurricane Havoc"
+    ],
+    "WeaponAttackModifier.InfusedArrow.ExtraCasts": [
+      "Empowered Infused Arrow"
+    ],
+    "WeaponAttackModifier.LeechingSpecter.Empowered": [
+      "Empowered Leeching Wraith"
+    ],
+    "WeaponAttackModifier.MagicArrows.ExtraCasts": [
+      "Empowered Magic Arrows"
+    ],
+    "WeaponAttackModifier.MagicalAirDance.DoubleCastRange": [
+      "Empowered Magical Air Dance"
+    ],
+    "WeaponAttackModifier.MagicalLance.ExtraRangeAndArches": [
+      "Empowered Magical Lance"
+    ],
+    "WeaponAttackModifier.MagicalSlash.ExtraCast": [
+      "Empowered Magical Slash"
+    ],
+    "WeaponAttackModifier.MysticMaulquake.MoreSpikes": [
+      "Empowered Mystic Maulquake"
+    ],
+    "WeaponAttackModifier.NecroticMalestrom.Empowered": [
+      "Empowered Necrotic Maelstrom"
+    ],
+    "WeaponAttackModifier.PiercingArmy.DoubleCastBoomerang": [
+      "Empowered Piercing Army"
+    ],
+    "WeaponAttackModifier.PiercingFire.3ProngBoomerang": [
+      "Empowered Piercing Fire"
+    ],
+    "WeaponAttackModifier.RainOfArrows.MoreArrowsBiggerRadius": [
+      "Empowered Rain of Arrows"
+    ],
+    "WeaponAttackModifier.ShadowSlice.ExtraCast": [
+      "Empowered Shadow Slice"
+    ],
+    "WeaponAttackModifier.ShatteringSwipe.DoubleAreaBoomerang": [
+      "Empowered Shattering Swipe"
+    ],
+    "WeaponAttackModifier.SkySwords.TripleAmount": [
+      "Empowered Sky Swords"
+    ],
+    "WeaponAttackModifier.SoulrendCrescent.Empowered": [
+      "Empowered Soulrend Crescent"
+    ],
+    "WeaponAttackModifier.SpinMaster.Empowered": [
+      "Empowered Deathly Revolver"
+    ],
+    "WeaponAttackModifier.SpiralOnslaught.ExtraCast": [
+      "Empowered Spiral Onslaught"
+    ],
+    "WeaponAttackModifier.StarfallStrike.ExtreProngs": [
+      "Empowered Starfall Strike"
+    ],
+    "WeaponAttackModifier.ThousandCuts.ExtraCast": [
+      "Empowered Thousand Cuts"
+    ],
+    "WeaponAttackModifier.TornadoWave.DoubleRadius": [
+      "Empowered Tornado Wave"
+    ],
+    "WeaponAttackModifier.TurboPunch.Empowered": [
+      "Empowered Fervent Punch"
+    ],
+    "WeaponAttackModifier.Whirlwind.DoubleRadius": [
+      "Empowered Whirlwind"
+    ],
+    "WeaponAttackModifier.WindBlast.DoubleCastRange": [
+      "Empowered Wind Blast"
+    ],
+    "WeaponAttackModifier.ZenMeditation.Empowered": [
+      "Empowered Zen Meditation"
+    ]
+  },
+  "cards": {
+    "C-ATTUNE": {
+      "completion": "Your other sigil's element too.",
+      "effect": "+15% damage to hits of your highest-level sigil's element.",
+      "name": "Sigil Attunement"
+    },
+    "C-BLOOD": {
+      "completion": "Another +10% max health.",
+      "effect": "+10% max health.",
+      "name": "Stoneblood"
+    },
+    "C-BREW": {
+      "completion": "+100% health regeneration while you are below 30% health.",
+      "effect": "+15% health regeneration.",
+      "name": "Mender's Belt"
+    },
+    "C-CRUEL": {
+      "completion": "Another 25% more against elites and bosses.",
+      "effect": "Your critical hits deal 6% more.",
+      "name": "Cruel Edge"
+    },
+    "C-EDGE": {
+      "completion": "Each attack's first hit on an enemy deals 30% more.",
+      "effect": "+12% damage.",
+      "name": "Honed Edge"
+    },
+    "C-IRON": {
+      "completion": "Another 4% less.",
+      "effect": "You take 4% less damage.",
+      "name": "Ironhide"
+    },
+    "C-KEEN": {
+      "completion": "Your critical hits deal 10% more.",
+      "effect": "When an attack lands a critical hit, a 10% chance to also fire your primary sigil (at most once a second).",
+      "name": "Keen Eye"
+    },
+    "C-LORD": {
+      "completion": "+60% damage to a Rupture Lord for the first 15 seconds of the fight.",
+      "effect": "+25% damage to elites and bosses.",
+      "name": "Lordslayer"
+    },
+    "C-RUNES": {
+      "completion": "+15% sigil damage.",
+      "effect": "Your sigils charge 15% faster.",
+      "name": "Quickened Runes"
+    },
+    "C-WIND": {
+      "completion": "After a dash, your next primary or secondary attack costs 25% less energy.",
+      "effect": "+15% energy regeneration and +8 max energy.",
+      "name": "Second Wind"
+    },
+    "L-DICE": {
+      "effect": "Every 6 seconds, roll a die. Until the next roll, you deal +15% damage for each point rolled: +15% on a 1, up to +90% on a 6. The bonus shows on its icon.",
+      "name": "Loaded Dice"
+    },
+    "L-ECHO": {
+      "effect": "Every 5th attack or sigil fire deals its damage twice.",
+      "name": "Echo"
+    },
+    "L-FULLHOUSE": {
+      "effect": "+3% damage for each different Common or Rare card you hold. A completed card counts twice.",
+      "name": "Full House"
+    },
+    "L-OVERKILL": {
+      "effect": "When a hit kills an enemy, half of the damage left over hits the nearest enemy within 6 meters.",
+      "name": "Overkill"
+    },
+    "L-STONEHEART": {
+      "effect": "30% of each hit you take is held back and dealt to you over the next 4 seconds instead of all at once.",
+      "name": "Stoneheart"
+    },
+    "L-TIDE": {
+      "effect": "Every 30 seconds, you deal +150% damage for 8 seconds.",
+      "name": "Tide of War"
+    },
+    "L-WILD": {
+      "effect": "Pick one of your Rare cards: its bonus counts as if you held twice as many. Change your pick at the Card Table at any time.",
+      "name": "Wild Card"
+    },
+    "M-ARMOR": {
+      "effect": "You take 2% less damage.",
+      "name": "Mark of Iron"
+    },
+    "M-BOSS": {
+      "effect": "+10% damage to elites and bosses.",
+      "name": "Mark of the Hunt"
+    },
+    "M-CRIT": {
+      "effect": "Your critical hits deal 6% more.",
+      "name": "Mark of Cruelty"
+    },
+    "M-DMG": {
+      "effect": "+10% damage.",
+      "name": "Mark of Fury"
+    },
+    "M-HP": {
+      "effect": "+10% max health.",
+      "name": "Mark of Stone"
+    },
+    "R-BANNER": {
+      "completion": "2 minions are enough.",
+      "effect": "While 3 or more of your minions are alive, they deal +15% damage and your healthiest minion takes 5% of each hit you take.",
+      "name": "Warlord's Banner"
+    },
+    "R-COURAGE": {
+      "completion": "Your critical hits also deal 20% more then.",
+      "effect": "+15% damage while an elite or boss is within 10 meters.",
+      "name": "Steel Nerves"
+    },
+    "R-CROWD": {
+      "completion": "10 enemies are enough.",
+      "effect": "+12% damage while 15 or more enemies are within 10 meters.",
+      "name": "Crowd Breaker"
+    },
+    "R-DASH": {
+      "completion": "Your critical hits also deal 40% more then.",
+      "effect": "For 3 seconds after a dash, +10% damage.",
+      "name": "Quickstep"
+    },
+    "R-EXEC": {
+      "completion": "Against elites and bosses, below 50% is enough.",
+      "effect": "+25% damage to enemies below 35% health.",
+      "name": "Executioner"
+    },
+    "R-GROUND": {
+      "completion": "It deals 25% more to elites and bosses.",
+      "effect": "What your oath places on the ground deals +20% damage.",
+      "name": "Hallowed Ground"
+    },
+    "R-MOMENTUM": {
+      "completion": "Instead of resetting, it drops by 1% each second.",
+      "effect": "Each kill gives +1% damage, up to +20%, and the limit is 10% higher with each further card. Kill again within 2 seconds or it all resets.",
+      "name": "Bloodrush"
+    },
+    "R-PREY": {
+      "completion": "Killing your prey charges your sigils.",
+      "effect": "The first elite or boss you hit becomes your prey and takes +25% damage from you. When it dies, the next one you hit becomes your prey.",
+      "name": "Marked Prey"
+    },
+    "R-PRISTINE": {
+      "completion": "Above 75%.",
+      "effect": "+20% damage while your health is above 90%.",
+      "name": "Unbroken"
+    },
+    "R-SURGE": {
+      "completion": "Your next two attacks.",
+      "effect": "When one of your sigils fires, your next attack deals +25% damage.",
+      "name": "Sigil Surge"
+    },
+    "R-THORNS": {
+      "completion": "Elites and bosses take double.",
+      "effect": "Enemies that hit you take 40% of your weapon damage (at most 4 times a second).",
+      "name": "Thornmail"
+    },
+    "R-WOUNDED": {
+      "completion": "Another +50% damage while you are below 30% health.",
+      "effect": "The lower your health, the more damage you deal: +12.5% at half health, up to +25% as it nears zero.",
+      "name": "Last Embers"
+    }
+  },
+  "deepRuneUpgrades": {
+    "ArcaneApocalypse": {
+      "Rune_Anvil": "EasyRPG.Attributes.Abilities.ArcaneApocalypse.Modifier.BuffStack",
+      "Rune_Delve": "EasyRPG.Attributes.Abilities.ArcaneApocalypse.Modifier.AftermathExplosion",
+      "Rune_Vein": "EasyRPG.Attributes.Abilities.ArcaneApocalypse.Modifier.AdditionalExplosions"
+    },
+    "ArcaneOrb": {
+      "Rune_Anvil": "EasyRPG.Attributes.Abilities.ArcaneOrb.Modifier.ChaosOrb",
+      "Rune_Delve": "EasyRPG.Attributes.Abilities.ArcaneOrb.Modifier.AdditionalOrbs",
+      "Rune_Vein": "EasyRPG.Attributes.Abilities.ArcaneOrb.Modifier.SpawnOnHit"
+    },
+    "ArcaneSeed": {
+      "Rune_Anvil": "EasyRPG.Attributes.Abilities.ArcaneCrackedSeed.Modifier.ExtraTime",
+      "Rune_Delve": "EasyRPG.Attributes.Abilities.ArcaneCrackedSeed.Modifier.Darts",
+      "Rune_Vein": "EasyRPG.Attributes.Abilities.ArcaneCrackedSeed.Modifier.Flowers"
+    },
+    "ArcaneTotem": {
+      "Rune_Anvil": "EasyRPG.Attributes.Abilities.ArcaneTotem.Modifier.ExtraTotem",
+      "Rune_Delve": "EasyRPG.Attributes.Abilities.ArcaneTotem.Modifier.AdditionalFlames",
+      "Rune_Vein": "EasyRPG.Attributes.Abilities.ArcaneTotem.Modifier.ArcaneExplosion"
+    },
+    "BloodDragons": {
+      "Rune_Anvil": "EasyRPG.Attributes.Abilities.BloodDragons.Modifier.BonusSizeDamage",
+      "Rune_Delve": "EasyRPG.Attributes.Abilities.BloodDragons.Modifier.SpawnOnHit",
+      "Rune_Vein": "EasyRPG.Attributes.Abilities.BloodDragons.Modifier.ExplosionChance"
+    },
+    "BurningShield": {
+      "Rune_Anvil": "EasyRPG.Attributes.Abilities.BurningShield.Modifier.BruningDragonsRadius",
+      "Rune_Delve": "EasyRPG.Attributes.Abilities.BurningShield.Modifier.LegendaryShield",
+      "Rune_Vein": "EasyRPG.Attributes.Abilities.BurningShield.Modifier.StackBuff"
+    },
+    "CarnageOfFire": {
+      "Rune_Anvil": "EasyRPG.Attributes.Abilities.CarnageOfFire.Modifier.Scortch",
+      "Rune_Delve": "EasyRPG.Attributes.Abilities.CarnageOfFire.Modifier.Radius",
+      "Rune_Vein": "EasyRPG.Attributes.Abilities.CarnageOfFire.Modifier.LavaSpike"
+    },
+    "ChainLightning": {
+      "Rune_Anvil": "EasyRPG.Attributes.Abilities.ChainLightning.Modifier.BonusDamage",
+      "Rune_Delve": "EasyRPG.Attributes.Abilities.ChainLightning.Modifier.AdditionalJumps",
+      "Rune_Vein": "EasyRPG.Attributes.Abilities.ChainLightning.Modifier.Overload"
+    },
+    "DeathBlades": {
+      "Rune_Anvil": "EasyRPG.Attributes.Abilities.EnemyDeath.Modifier.LifetimeBuff",
+      "Rune_Delve": "EasyRPG.Attributes.Abilities.EnemyDeath.Modifier.VesselBuff",
+      "Rune_Vein": "EasyRPG.Attributes.Abilities.EnemyDeath.Modifier.ArcaneSpikeTicks"
+    },
+    "DelusionOfZelkors": {
+      "Rune_Anvil": "EasyRPG.Attributes.Abilities.DelusionOfZelkors.Modifier.AdditionalMages",
+      "Rune_Delve": "EasyRPG.Attributes.Abilities.DelusionOfZelkors.Modifier.AdditionalCasts",
+      "Rune_Vein": "EasyRPG.Attributes.Abilities.DelusionOfZelkors.Modifier.FireSpikeTicks"
+    },
+    "DragonFlame": {
+      "Rune_Anvil": "EasyRPG.Attributes.Abilities.DragonFlame.Modifier.AdditionalFlame",
+      "Rune_Delve": "EasyRPG.Attributes.Abilities.DragonFlame.Modifier.BonusRadius",
+      "Rune_Vein": "EasyRPG.Attributes.Abilities.DragonFlame.Modifier.BonusTickTime"
+    },
+    "ElectricDragons": {
+      "Rune_Anvil": "EasyRPG.Attributes.Abilities.ElectricDragons.Modifier.BonusDamage",
+      "Rune_Delve": "EasyRPG.Attributes.Abilities.ElectricDragons.Modifier.AdditionalDragons",
+      "Rune_Vein": "EasyRPG.Attributes.Abilities.ElectricDragons.Modifier.ElectricMeteors"
+    },
+    "EyeOfTheStorm": {
+      "Rune_Anvil": "EasyRPG.Attributes.Abilities.EyeOfTheStorm.Modifier.Radius",
+      "Rune_Delve": "EasyRPG.Attributes.Abilities.EyeOfTheStorm.Modifier.Cloud",
+      "Rune_Vein": "EasyRPG.Attributes.Abilities.EyeOfTheStorm.Modifier.Ticks"
+    },
+    "FerocityOfWolves": {
+      "Rune_Anvil": "EasyRPG.Attributes.Abilities.FerocityOfWolves.Modifier.BearsDamageBonus",
+      "Rune_Delve": "EasyRPG.Attributes.Abilities.FerocityOfWolves.Modifier.AdditionalWolves",
+      "Rune_Vein": "EasyRPG.Attributes.Abilities.FerocityOfWolves.Modifier.Bats"
+    },
+    "FieryTotem": {
+      "Rune_Anvil": "EasyRPG.Attributes.Abilities.FieryTotem.Modifier.DamageBonus",
+      "Rune_Delve": "EasyRPG.Attributes.Abilities.FieryTotem.Modifier.FireWall",
+      "Rune_Vein": "EasyRPG.Attributes.Abilities.FieryTotem.Modifier.ExplodeOnOverlap"
+    },
+    "FireAtom": {
+      "Rune_Anvil": "EasyRPG.Attributes.Abilities.FireAtom.Modifier.ChargeLonger",
+      "Rune_Delve": "EasyRPG.Attributes.Abilities.FireAtom.Modifier.MiniOrbs",
+      "Rune_Vein": "EasyRPG.Attributes.Abilities.FireAtom.Modifier.Explode"
+    },
+    "FireBeam": {
+      "Rune_Anvil": "EasyRPG.Attributes.Abilities.FireBeam.Modifier.ExpandedBeam",
+      "Rune_Delve": "EasyRPG.Attributes.Abilities.FireBeam.Modifier.AdditionalBeam",
+      "Rune_Vein": "EasyRPG.Attributes.Abilities.FireBeam.Modifier.Ring"
+    },
+    "LightningPlasma": {
+      "Rune_Anvil": "EasyRPG.Attributes.Abilities.LightningPlasma.Modifier.Ticks",
+      "Rune_Delve": "EasyRPG.Attributes.Abilities.LightningPlasma.Modifier.AdditionalBeam",
+      "Rune_Vein": "EasyRPG.Attributes.Abilities.LightningPlasma.Modifier.GrowLarger"
+    },
+    "LightningTotem": {
+      "Rune_Anvil": "EasyRPG.Attributes.Abilities.LightningTotem.Modifier.LargerRadius",
+      "Rune_Delve": "EasyRPG.Attributes.Abilities.LightningTotem.Modifier.AdditionalStrike",
+      "Rune_Vein": "EasyRPG.Attributes.Abilities.LightningTotem.Modifier.TimedExplosions"
+    },
+    "RainOfFlames": {
+      "Rune_Anvil": "EasyRPG.Attributes.Abilities.FlameShowerMeteor.Modifier.Damage",
+      "Rune_Delve": "EasyRPG.Attributes.Abilities.FlameShowerMeteor.Modifier.LavaRainTicks",
+      "Rune_Vein": "EasyRPG.Attributes.Abilities.FlameShowerMeteor.Modifier.Ticks"
+    },
+    "Spark": {
+      "Rune_Anvil": "EasyRPG.Attributes.Abilities.Spark.Modifier.Split",
+      "Rune_Delve": "EasyRPG.Attributes.Abilities.Spark.Modifier.AdditionalJumps",
+      "Rune_Vein": "EasyRPG.Attributes.Abilities.Spark.Modifier.PlasmaSphere"
+    },
+    "SpinnigBlade": {
+      "Rune_Anvil": "EasyRPG.Attributes.Abilities.SpinningBlade.Modifier.ElementalDamage",
+      "Rune_Delve": "EasyRPG.Attributes.Abilities.SpinningBlade.Modifier.DamageBonus",
+      "Rune_Vein": "EasyRPG.Attributes.Abilities.SpinningBlade.Modifier.Shurikans"
+    },
+    "StarBlades": {
+      "Rune_Anvil": "EasyRPG.Attributes.Abilities.StarBlades.Modifier.DamageBonusFirst",
+      "Rune_Delve": "EasyRPG.Attributes.Abilities.StarBlades.Modifier.AdditionalBlades",
+      "Rune_Vein": "EasyRPG.Attributes.Abilities.StarBlades.Modifier.KunamiDaggers"
+    },
+    "StaticCharge": {
+      "Rune_Anvil": "EasyRPG.Attributes.Abilities.StaticCharge.Modifier.Radius",
+      "Rune_Delve": "EasyRPG.Attributes.Abilities.StaticCharge.Modifier.AdditionalCharges",
+      "Rune_Vein": "EasyRPG.Attributes.Abilities.StaticCharge.Modifier.ExplodeChargeBuff"
+    },
+    "Toxicity": {
+      "Rune_Anvil": "EasyRPG.Attributes.Abilities.PoisonCloud.Modifier.Lifetime",
+      "Rune_Delve": "EasyRPG.Attributes.Abilities.PoisonCloud.Modifier.Radius",
+      "Rune_Vein": "EasyRPG.Attributes.Abilities.PoisonCloud.Modifier.ToxicProjectile"
+    },
+    "Vortex": {
+      "Rune_Anvil": "EasyRPG.Attributes.Abilities.Vortex.Modifier.StackBuff",
+      "Rune_Delve": "EasyRPG.Attributes.Abilities.Vortex.Modifier.MiniTornados",
+      "Rune_Vein": "EasyRPG.Attributes.Abilities.Vortex.Modifier.Tornados"
+    }
+  },
+  "items": {
+    "Ammo_Bolt": "Bolt",
+    "Armor_Ancient_Plate_Boots": "Ancient Plate Boots",
+    "Armor_Ancient_Plate_Chest": "Ancient Plate Chest",
+    "Armor_Ancient_Plate_Gloves": "Ancient Plate Gloves",
+    "Armor_Ancient_Plate_Helmet": "Ancient Plate Helmet",
+    "Armor_Ancient_Plate_Pants": "Ancient Plate Pants",
+    "Armor_Base_Boots_Legend_of_Mardoth": "Mardoth Greaves",
+    "Armor_Base_Boots_White_Leather": "White Leather Boots",
+    "Armor_Base_Chest_Forest_Thorn_Tunic_Zone_2_Unique": "Forest Thorn Tunic",
+    "Armor_Base_Chest_Legend_of_Mardoth": "Mardoth Chest",
+    "Armor_Base_Chest_White_Leather": "White Leather Chest",
+    "Armor_Base_Gloves_Legend_of_Mardoth": "Mardoth Gloves",
+    "Armor_Base_Gloves_White_Leather": "White Leather Gloves",
+    "Armor_Base_Helmet_Legend_of_Mardoth": "Mardoth Helmet",
+    "Armor_Base_Helmet_White_Leather": "White Leather Helmet",
+    "Armor_Base_Pants_Legend_of_Mardoth": "Mardoth Pants",
+    "Armor_Base_Pants_Myrh_Boots_Zone_3B_Unique": "Myrh Greaves",
+    "Armor_Base_Pants_Myrh_Gloves_Zone_3B_Unique": "Myrh Gloves",
+    "Armor_Base_Pants_Myrh_Helmet_Zone_3B_Unique": "Myrh Helmet",
+    "Armor_Base_Pants_Myrh_Leggings_Zone_2_Unique": "Myrh Leggings",
+    "Armor_Base_Pants_White_Leather": "White Leather Pants",
+    "Armor_Bracers_End_Game_Zone_Bracers": "Dwarven Bracers",
+    "Armor_Bracers_End_Game_Zone_Bracers_0": "Bracers of Might",
+    "Armor_Bracers_End_Game_Zone_Bracers_1H": "Wristguards of Imminent Duelist",
+    "Armor_Bracers_End_Game_Zone_Bracers_1H_GM2": "Mythical Wristguards of Imminent Duelist",
+    "Armor_Bracers_End_Game_Zone_Bracers_1H_GM2_Elven": "Mythical Wristguards of Elven Duelist",
+    "Armor_Bracers_End_Game_Zone_Bracers_1H_GM3": "Eternal Bronzed Armguards of the Duelist",
+    "Armor_Bracers_End_Game_Zone_Bracers_1H_GM4": "Primordial Bronzed Armguards of the Duelist",
+    "Armor_Bracers_End_Game_Zone_Bracers_1H_GM5": "Dark Guard Vambrace",
+    "Armor_Bracers_End_Game_Zone_Bracers_2H": "Berserker's Gage",
+    "Armor_Bracers_End_Game_Zone_Bracers_2H_GM2": "Mythical Berserker's Gage",
+    "Armor_Bracers_End_Game_Zone_Bracers_2H_GM2_Elven": "Mythical Elven Berserker's Gage",
+    "Armor_Bracers_End_Game_Zone_Bracers_2H_GM3": "Berserker's Armbands of Desecration",
+    "Armor_Bracers_End_Game_Zone_Bracers_2H_GM4": "Primordial Berserker's Armbands of Desecration",
+    "Armor_Bracers_End_Game_Zone_Bracers_2H_GM5": "Dark Crusher Armguard",
+    "Armor_Bracers_End_Game_Zone_Bracers_Archery_GM1": "Armguards of the Ranger",
+    "Armor_Bracers_End_Game_Zone_Bracers_Archery_GM2": "Mythical Armguards of the Ranger",
+    "Armor_Bracers_End_Game_Zone_Bracers_Archery_GM2_Elven": "Mythical Elven Armguards of the Ranger",
+    "Armor_Bracers_End_Game_Zone_Bracers_Archery_GM3": "Ancient Infused Bracers of the Ranger",
+    "Armor_Bracers_End_Game_Zone_Bracers_Archery_GM4": "Primordial Infused Bracers of the Ranger",
+    "Armor_Bracers_End_Game_Zone_Bracers_Archery_GM5": "Dark Bow Protector",
+    "Armor_Bracers_End_Game_Zone_Bracers_Fists": "Juggernaut's Shackles",
+    "Armor_Bracers_End_Game_Zone_Bracers_Magery_GM1": "Lost Erudite Protectors",
+    "Armor_Bracers_End_Game_Zone_Bracers_Magery_GM2": "Mythical Lost Erudite Protectors",
+    "Armor_Bracers_End_Game_Zone_Bracers_Magery_GM2_Elven": "Mythical Elven Erudite Protectors",
+    "Armor_Bracers_End_Game_Zone_Bracers_Magery_GM3": "Ancient Phantomlight Wrists of the Erudite",
+    "Armor_Bracers_End_Game_Zone_Bracers_Magery_GM4": "Primordial Phantomlight Wrists of the Erudite",
+    "Armor_Bracers_End_Game_Zone_Bracers_Magery_GM5": "Dark Mana Cuff",
+    "Armor_Bracers_End_Game_Zone_Bracers_Mauls": "Templar's Shackles",
+    "Armor_Bracers_End_Game_Zone_Bracers_Mauls_GM2": "Mythical Templar's Shackles",
+    "Armor_Bracers_End_Game_Zone_Bracers_Mauls_GM2_Elven": "Mythical Elven Templar's Shackles",
+    "Armor_Bracers_End_Game_Zone_Bracers_Mauls_GM3": "Ancient Mithril Bracers of the Templar",
+    "Armor_Bracers_End_Game_Zone_Bracers_Mauls_GM4": "Primordial Mithril Bracers of the Templar",
+    "Armor_Bracers_End_Game_Zone_Bracers_Mauls_GM5": "Dark Power Bracer",
+    "Armor_Bracers_End_Game_Zone_Bracers_Necro": "Necromancer's Shackles",
+    "Armor_Bracers_End_Game_Zone_Bracers_Spear": "Armguards of Unholy Sojutsuist",
+    "Armor_Bracers_End_Game_Zone_Bracers_Spear_GM2": "Mythical Armguards of Unholy Sojutsuist",
+    "Armor_Bracers_End_Game_Zone_Bracers_Spear_GM2_Elven": "Mythical Armguards of Elven Sojutsuist",
+    "Armor_Bracers_End_Game_Zone_Bracers_Spear_GM3": "Sojutsuist Bracers of The Ancient Trials",
+    "Armor_Bracers_End_Game_Zone_Bracers_Spear_GM4": "Sojutsuist Bracers of The Primordial Trials",
+    "Armor_Bracers_End_Game_Zone_Bracers_Spear_GM5": "Dark Shaft Protector",
+    "Armor_Bracers_End_Game_Zone_Fists_GM2": "Mythical Juggernaut's Wraps",
+    "Armor_Bracers_End_Game_Zone_Fists_GM3": "Ancient Nomadic Juggernaut's Wraps",
+    "Armor_Bracers_End_Game_Zone_Fists_GM4": "Primordial Nomadic Juggernaut's Wraps",
+    "Armor_Bracers_End_Game_Zone_Fists_GM5": "Dark Block Bracer",
+    "Armor_Bracers_End_Game_Zone_Necro_GM2_0": "Mythical Necromancer's Wraps",
+    "Armor_Bracers_End_Game_Zone_Necro_GM3_0": "Ancient Nomadic Necromancer's Wraps",
+    "Armor_Bracers_End_Game_Zone_Necro_GM4_0": "Primordial Netherbane Necromancer's Wraps",
+    "Armor_Bracers_End_Game_Zone_Necro_GM5": "Dark Sweep Guard",
+    "Armor_Bracers_Zone_10_Mire_Raptor_Bracers": "Jurrasic Bracers",
+    "Armor_Bracers_Zone_2_Wolf_Bracers": "Timber Bracers",
+    "Armor_Bracers_Zone_3_Black_Bear_Bracers": "Myrhanian Bracers",
+    "Armor_Bracers_Zone_4_Desert_Tiger_Bracers": "Desolated Bracers",
+    "Armor_Bracers_Zone_7_Snow_Alligator_Bracers": "Harmoniyan Bracers",
+    "Armor_Bracers_Zone_9_Firelands_Bat_Bracers": "Massadian Bat Bracers",
+    "Armor_Chain_Mail_Boots": "Chain Mail Boots",
+    "Armor_Chain_Mail_Chest": "Chain Mail Chest",
+    "Armor_Chain_Mail_Gloves": "Chain Mail Gloves",
+    "Armor_Chain_Mail_Helmet": "Chain Mail Helmet",
+    "Armor_Chain_Mail_Pants": "Chain Mail Pants",
+    "Armor_Desert_Unique_Boots_Desolated_Greaves": "Desolated Desert Greaves",
+    "Armor_Desert_Unique_Chest_Desolated_Chest": "Desolated Desert Chest",
+    "Armor_Desert_Unique_Gloves_Desolated_Gloves": "Desolated Desert Gloves",
+    "Armor_Desert_Unique_Helmet_Desolated_Helm": "Desolated Desert Helmet",
+    "Armor_Desert_Unique_Pants_Desolated_Leggings": "Desolated Desert Leggings",
+    "Armor_Diamond_Mail_Boots": "Diamond Mail Boots",
+    "Armor_Diamond_Mail_Chest": "Diamond Mail Chest",
+    "Armor_Diamond_Mail_Gloves": "Diamond Mail Gloves",
+    "Armor_Diamond_Mail_Helmet": "Diamond Mail Helmet",
+    "Armor_Diamond_Mail_Pants": "Diamond Mail Pants",
+    "Armor_Embossed_Plate_Boots": "Embossed Plate Boots",
+    "Armor_Embossed_Plate_Chest": "Embossed Plate Chest",
+    "Armor_Embossed_Plate_Gloves": "Embossed Plate Gloves",
+    "Armor_Embossed_Plate_Helmet": "Embossed Plate Helmet",
+    "Armor_Embossed_Plate_Pants": "Embossed Plate Pants",
+    "Armor_Epic_Plate_Boots_End_Game": "Archeon's Wrong",
+    "Armor_Epic_Plate_Boots_End_Game_1H": "Reckoning Duelist Boots",
+    "Armor_Epic_Plate_Boots_End_Game_1H_GM2": "Mythical Reckoning Duelist Boots",
+    "Armor_Epic_Plate_Boots_End_Game_1H_GM2_Elven": "Mythical Elven Duelist Boots",
+    "Armor_Epic_Plate_Boots_End_Game_1H_GM3": "Ancient Venom Sabatons of the Duelist",
+    "Armor_Epic_Plate_Boots_End_Game_1H_GM4": "Primordial Venom Sabatons of the Duelist",
+    "Armor_Epic_Plate_Boots_End_Game_1H_GM5": "Dark Stride Sabatons",
+    "Armor_Epic_Plate_Boots_End_Game_2H": "Berserker's Boots",
+    "Armor_Epic_Plate_Boots_End_Game_2H_GM2": "Mythical Berserker's Boots",
+    "Armor_Epic_Plate_Boots_End_Game_2H_GM2_Elven": "Mythical Elven Berserker's Boots",
+    "Armor_Epic_Plate_Boots_End_Game_2H_GM3": "Ancient Bloodline Sabatons of the Berserker ",
+    "Armor_Epic_Plate_Boots_End_Game_2H_GM4": "Primordial Bloodline Sabatons of the Berserker ",
+    "Armor_Epic_Plate_Boots_End_Game_2H_GM5": "Dark Thunder Stompers",
+    "Armor_Epic_Plate_Boots_End_Game_Archery_GM1": "Greaves of the Primeval Ranger",
+    "Armor_Epic_Plate_Boots_End_Game_Archery_GM2": "Mythical Earthfire Ranger Boots",
+    "Armor_Epic_Plate_Boots_End_Game_Archery_GM2_Elven": "Mythical Elven Ranger Boots",
+    "Armor_Epic_Plate_Boots_End_Game_Archery_GM3": "Ancient Venom Sabatons of the Ranger",
+    "Armor_Epic_Plate_Boots_End_Game_Archery_GM4": "Primordial Venom Sabatons of the Ranger",
+    "Armor_Epic_Plate_Boots_End_Game_Archery_GM5": "Dark Silent Boots",
+    "Armor_Epic_Plate_Boots_End_Game_Fists": "Greaves of the Wandering Juggernaut",
+    "Armor_Epic_Plate_Boots_End_Game_Fists_GM2": "Mythical Greaves of the Wandering Juggernaut",
+    "Armor_Epic_Plate_Boots_End_Game_Fists_GM3": "Ancient Nomadic Juggernaut's Treads",
+    "Armor_Epic_Plate_Boots_End_Game_Fists_GM4": "Primordial Nomadic Juggernaut's Treads",
+    "Armor_Epic_Plate_Boots_End_Game_Fists_GM5": "Dark Kick Boots",
+    "Armor_Epic_Plate_Boots_End_Game_Mace_Mauls": "Greaves of the Forgotten Templar",
+    "Armor_Epic_Plate_Boots_End_Game_Mace_Mauls_GM2": "Mythical Greaves of the Forgotten Templar",
+    "Armor_Epic_Plate_Boots_End_Game_Mace_Mauls_GM2_Elven": "Mythical Greaves of the Elven Templar",
+    "Armor_Epic_Plate_Boots_End_Game_Mace_Mauls_GM3": "Ancient Fiery Sabatons of the Templar",
+    "Armor_Epic_Plate_Boots_End_Game_Mace_Mauls_GM4": "Primordial Fiery Sabatons of the Templar",
+    "Armor_Epic_Plate_Boots_End_Game_Mace_Mauls_GM5": "Dark Quake Treads",
+    "Armor_Epic_Plate_Boots_End_Game_Magery_GM1": "Greaves of the Lost Erudite",
+    "Armor_Epic_Plate_Boots_End_Game_Magery_GM2": "Mythical Eternal Erudite Boots",
+    "Armor_Epic_Plate_Boots_End_Game_Magery_GM2_Elven": "Mythical Elven Erudite Boots",
+    "Armor_Epic_Plate_Boots_End_Game_Magery_GM3": "Ancient Fiery Sabatons of the Erudite",
+    "Armor_Epic_Plate_Boots_End_Game_Magery_GM4": "Primordial Fiery Sabatons of the Erudite",
+    "Armor_Epic_Plate_Boots_End_Game_Magery_GM5": "Dark Ethereal Slippers",
+    "Armor_Epic_Plate_Boots_End_Game_Necro": "Greaves of the Cryptic Necromancer",
+    "Armor_Epic_Plate_Boots_End_Game_Necro_GM2_0": "Mythical Greaves of the Spectral Necromancer",
+    "Armor_Epic_Plate_Boots_End_Game_Necro_GM3_0": "Ancient Nomadic Necromancer's Treads",
+    "Armor_Epic_Plate_Boots_End_Game_Necro_GM4_0": "Primordial Netherbane Necromancer's Treads",
+    "Armor_Epic_Plate_Boots_End_Game_Necro_GM5": "Dark Reap Boots",
+    "Armor_Epic_Plate_Boots_End_Game_Spear": "Greaves of the Marked Sojutsuist",
+    "Armor_Epic_Plate_Boots_End_Game_Spear_GM2": "Mythical Greaves of the Marked Sojutsuist",
+    "Armor_Epic_Plate_Boots_End_Game_Spear_GM2_Elven": "Mythical Greaves of the Elven Sojutsuist",
+    "Armor_Epic_Plate_Boots_End_Game_Spear_GM3": "Ancient Glaciers Sabatons of the Sojutsuist",
+    "Armor_Epic_Plate_Boots_End_Game_Spear_GM4": "Primordial Glaciers Sabatons of the Sojutsuist",
+    "Armor_Epic_Plate_Boots_End_Game_Spear_GM5": "Dark Charge Boots",
+    "Armor_Epic_Plate_Chest_End_Game": "Archeon's Shame",
+    "Armor_Epic_Plate_Chest_End_Game_1H": "Reckoning Duelist Chest",
+    "Armor_Epic_Plate_Chest_End_Game_1H_GM2": "Mythical Reckoning Duelist Chest",
+    "Armor_Epic_Plate_Chest_End_Game_1H_GM2_Elven": "Mythical Elven Duelist Chest",
+    "Armor_Epic_Plate_Chest_End_Game_1H_GM3": "Ancient Venom Torso of the Duelist",
+    "Armor_Epic_Plate_Chest_End_Game_1H_GM4": "Primordial Venom Torso of the Duelist",
+    "Armor_Epic_Plate_Chest_End_Game_1H_GM5": "Dark Steel Cuirass",
+    "Armor_Epic_Plate_Chest_End_Game_2H": "Berserker's Chest",
+    "Armor_Epic_Plate_Chest_End_Game_2H_GM2": "Mythical Berserker's Chest",
+    "Armor_Epic_Plate_Chest_End_Game_2H_GM2_Elven": "Mythical Elven Berserker's Chest",
+    "Armor_Epic_Plate_Chest_End_Game_2H_GM3": "Ancient Bloodline Torso of the  Berserker ",
+    "Armor_Epic_Plate_Chest_End_Game_2H_GM4": "Primordial Bloodline Torso of the  Berserker ",
+    "Armor_Epic_Plate_Chest_End_Game_2H_GM5": "Dark Splitter Hauberk",
+    "Armor_Epic_Plate_Chest_End_Game_Archery_GM1": "Chest of the Primeval Ranger",
+    "Armor_Epic_Plate_Chest_End_Game_Archery_GM2": "Mythical Earthfire Ranger Chest",
+    "Armor_Epic_Plate_Chest_End_Game_Archery_GM2_Elven": "Mythical Elven Ranger Chest",
+    "Armor_Epic_Plate_Chest_End_Game_Archery_GM3": "Ancient Venom Torso of the Ranger",
+    "Armor_Epic_Plate_Chest_End_Game_Archery_GM4": "Primordial Venom Torso of the Ranger",
+    "Armor_Epic_Plate_Chest_End_Game_Archery_GM5": "Dark Ranger Jerkin",
+    "Armor_Epic_Plate_Chest_End_Game_Fists": "Chest of the Wandering Juggernaut",
+    "Armor_Epic_Plate_Chest_End_Game_Fists_GM2": "Mythical Chest of the Wandering Juggernaut",
+    "Armor_Epic_Plate_Chest_End_Game_Fists_GM3": "Ancient Nomadic Juggernaut's Harness",
+    "Armor_Epic_Plate_Chest_End_Game_Fists_GM4": "Primordial Nomadic Juggernaut's Harness",
+    "Armor_Epic_Plate_Chest_End_Game_Fists_GM5": "Dark Combat Vest",
+    "Armor_Epic_Plate_Chest_End_Game_Mace_Mauls": "Chest of the Forgotten Templar",
+    "Armor_Epic_Plate_Chest_End_Game_Mace_Mauls_GM2": "Mythical Chest of the Forgotten Templar",
+    "Armor_Epic_Plate_Chest_End_Game_Mace_Mauls_GM2_Elven": "Mythical Chest of the Elven Templar",
+    "Armor_Epic_Plate_Chest_End_Game_Mace_Mauls_GM3": "Ancient Fiery Torso of the Templar",
+    "Armor_Epic_Plate_Chest_End_Game_Mace_Mauls_GM4": "Primordial Fiery Torso of the Templar",
+    "Armor_Epic_Plate_Chest_End_Game_Mace_Mauls_GM5": "Dark Impact Breastplate",
+    "Armor_Epic_Plate_Chest_End_Game_Magery_GM1": "Chest of the Lost Erudite",
+    "Armor_Epic_Plate_Chest_End_Game_Magery_GM2": "Mythical Eternal Erudite Chest",
+    "Armor_Epic_Plate_Chest_End_Game_Magery_GM2_Elven": "Mythical Elven Erudite Chest",
+    "Armor_Epic_Plate_Chest_End_Game_Magery_GM3": "Ancient Fiery Torso of the Erudite",
+    "Armor_Epic_Plate_Chest_End_Game_Magery_GM4": "Primordial Fiery Torso of the Erudite",
+    "Armor_Epic_Plate_Chest_End_Game_Magery_GM5": "Dark Mystic Robes",
+    "Armor_Epic_Plate_Chest_End_Game_Necro": "Chest of the Cryptic Necromancer",
+    "Armor_Epic_Plate_Chest_End_Game_Necro_GM2_0": "Mythical Chest of the Spectral Necromancer",
+    "Armor_Epic_Plate_Chest_End_Game_Necro_GM3_0": "Ancient Nomadic Necromancer's Harness",
+    "Armor_Epic_Plate_Chest_End_Game_Necro_GM4_0": "Primordial Netherbane Necromancer's Harness",
+    "Armor_Epic_Plate_Chest_End_Game_Necro_GM5": "Dark Harvest Shroud",
+    "Armor_Epic_Plate_Chest_End_Game_Spear": "Chest of the Marked Sojutsuist",
+    "Armor_Epic_Plate_Chest_End_Game_Spear_GM2": "Mythical Chest of the Marked Sojutsuist",
+    "Armor_Epic_Plate_Chest_End_Game_Spear_GM2_Elven": "Mythical Chest of the Elven Sojutsuist",
+    "Armor_Epic_Plate_Chest_End_Game_Spear_GM3": "Ancient Chest of the Marked Sojutsuist",
+    "Armor_Epic_Plate_Chest_End_Game_Spear_GM4": "Primordial Chest of the Marked Sojutsuist",
+    "Armor_Epic_Plate_Chest_End_Game_Spear_GM5": "Dark Thrust Chainmail",
+    "Armor_Epic_Plate_Gloves_End_Game": "Archeon's Deceit",
+    "Armor_Epic_Plate_Gloves_End_Game_1H": "Reckoning Duelist Gloves",
+    "Armor_Epic_Plate_Gloves_End_Game_1H_GM2": "Mythical Reckoning Duelist Gloves",
+    "Armor_Epic_Plate_Gloves_End_Game_1H_GM2_Elven": "Mythical Elven Duelist Gloves",
+    "Armor_Epic_Plate_Gloves_End_Game_1H_GM3": "Ancient Venom Gauntlets of the Duelist",
+    "Armor_Epic_Plate_Gloves_End_Game_1H_GM4": "Primordial Venom Gauntlets of the Duelist",
+    "Armor_Epic_Plate_Gloves_End_Game_1H_GM5": "Dark Edge Gauntlets",
+    "Armor_Epic_Plate_Gloves_End_Game_2H": "Berserker's Gloves",
+    "Armor_Epic_Plate_Gloves_End_Game_2H_GM2": "Mythical Berserker's Gloves",
+    "Armor_Epic_Plate_Gloves_End_Game_2H_GM2_Elven": "Mythical Elven Berserker's Gloves",
+    "Armor_Epic_Plate_Gloves_End_Game_2H_GM3": "Ancient Bloodline Gauntlets of the Berserker ",
+    "Armor_Epic_Plate_Gloves_End_Game_2H_GM4": "Primordial Bloodline Gauntlets of the Berserker ",
+    "Armor_Epic_Plate_Gloves_End_Game_2H_GM5": "Dark Grip Handguards",
+    "Armor_Epic_Plate_Gloves_End_Game_Archery_GM1": "Gloves of the Primeval Ranger",
+    "Armor_Epic_Plate_Gloves_End_Game_Archery_GM2": "Mythical Earthfire Ranger Gloves",
+    "Armor_Epic_Plate_Gloves_End_Game_Archery_GM2_Elven": "Mythical Elven Ranger Gloves",
+    "Armor_Epic_Plate_Gloves_End_Game_Archery_GM3": "Ancient Venom Gauntlets of the Ranger",
+    "Armor_Epic_Plate_Gloves_End_Game_Archery_GM4": "Primordial Venom Gauntlets of the Ranger",
+    "Armor_Epic_Plate_Gloves_End_Game_Archery_GM5": "Dark Draw Bracers",
+    "Armor_Epic_Plate_Gloves_End_Game_Fists": "Gloves of the Wandering Juggernaut",
+    "Armor_Epic_Plate_Gloves_End_Game_Fists_GM2": "Mythical Gloves of the Wandering Juggernaut",
+    "Armor_Epic_Plate_Gloves_End_Game_Fists_GM3": "Ancient Nomadic Juggernaut's Gauntlets",
+    "Armor_Epic_Plate_Gloves_End_Game_Fists_GM4": "Primordial Nomadic Juggernaut's Gauntlets",
+    "Armor_Epic_Plate_Gloves_End_Game_Fists_GM5": "Dark Strike Wraps",
+    "Armor_Epic_Plate_Gloves_End_Game_Mace_Mauls": "Gloves of the Forgotten Templar",
+    "Armor_Epic_Plate_Gloves_End_Game_Mace_Mauls_GM2": "Mythical Gloves of the Forgotten Templar",
+    "Armor_Epic_Plate_Gloves_End_Game_Mace_Mauls_GM2_Elven": "Mythical Gloves of the Elven Templar",
+    "Armor_Epic_Plate_Gloves_End_Game_Mace_Mauls_GM3": "Ancient Fiery Gauntlets of the Templar",
+    "Armor_Epic_Plate_Gloves_End_Game_Mace_Mauls_GM4": "Primordial Fiery Gauntlets of the Templar",
+    "Armor_Epic_Plate_Gloves_End_Game_Mace_Mauls_GM5": "Dark Smash Mitts",
+    "Armor_Epic_Plate_Gloves_End_Game_Magery_GM1": "Gloves of the Lost Erudite",
+    "Armor_Epic_Plate_Gloves_End_Game_Magery_GM2": "Mythical Eternal Erudite Gloves",
+    "Armor_Epic_Plate_Gloves_End_Game_Magery_GM2_Elven": "Mythical Elven Erudite Gloves",
+    "Armor_Epic_Plate_Gloves_End_Game_Magery_GM3": "Ancient Fiery Gauntlets of the Erudite",
+    "Armor_Epic_Plate_Gloves_End_Game_Magery_GM4": "Primordial Fiery Gauntlets of the Erudite",
+    "Armor_Epic_Plate_Gloves_End_Game_Magery_GM5": "Dark Spell Wraps",
+    "Armor_Epic_Plate_Gloves_End_Game_Necro": "Gloves of the Cryptic Necromancer",
+    "Armor_Epic_Plate_Gloves_End_Game_Necro_GM2_0": "Mythical Gloves of the Spectral Necromancer",
+    "Armor_Epic_Plate_Gloves_End_Game_Necro_GM3_0": "Ancient Nomadic Necromancer's Gauntlets",
+    "Armor_Epic_Plate_Gloves_End_Game_Necro_GM4_0": "Primordial Netherbane Necromancer's Gauntlets",
+    "Armor_Epic_Plate_Gloves_End_Game_Necro_GM5": "Dark Grip Wrappings",
+    "Armor_Epic_Plate_Gloves_End_Game_Spear": "Gloves of the Marked Sojutsuist",
+    "Armor_Epic_Plate_Gloves_End_Game_Spear_GM2": "Mythical Gloves of the Marked Sojutsuist",
+    "Armor_Epic_Plate_Gloves_End_Game_Spear_GM2_Elven": "Mythical Gloves of the Elven Sojutsuist",
+    "Armor_Epic_Plate_Gloves_End_Game_Spear_GM3": " Ancient Glaciers Gauntlets of the Sojutsuist",
+    "Armor_Epic_Plate_Gloves_End_Game_Spear_GM4": " Primordial Glaciers Gauntlets of the Sojutsuist",
+    "Armor_Epic_Plate_Gloves_End_Game_Spear_GM5": "Dark Pierce Gloves",
+    "Armor_Epic_Plate_Helmet_End_Game": "Archeon's Covetous",
+    "Armor_Epic_Plate_Helmet_End_Game_1H": "Reckoning Duelist Helmet",
+    "Armor_Epic_Plate_Helmet_End_Game_1H_GM2": "Mythical Reckoning Duelist Helmet",
+    "Armor_Epic_Plate_Helmet_End_Game_1H_GM2_Elven": "Mythical Elven Duelist Helmet",
+    "Armor_Epic_Plate_Helmet_End_Game_1H_GM3": "Ancient Duelist Venom Casque",
+    "Armor_Epic_Plate_Helmet_End_Game_1H_GM4": "Primordial Duelist Venom Casque",
+    "Armor_Epic_Plate_Helmet_End_Game_1H_GM5": "Dark Blade Crown",
+    "Armor_Epic_Plate_Helmet_End_Game_2H": "Berserker's Head",
+    "Armor_Epic_Plate_Helmet_End_Game_2H_GM2": "Mythical Berserker's Head",
+    "Armor_Epic_Plate_Helmet_End_Game_2H_GM2_Elven": "Mythical Elven Berserker's Head",
+    "Armor_Epic_Plate_Helmet_End_Game_2H_GM3": "Ancient Berserker Bloodline Casque",
+    "Armor_Epic_Plate_Helmet_End_Game_2H_GM4": "Primordial Berserker Bloodline Casque",
+    "Armor_Epic_Plate_Helmet_End_Game_2H_GM5": "Dark Cleaver Helm",
+    "Armor_Epic_Plate_Helmet_End_Game_Archery_GM1": "Cap of the Primeval Ranger",
+    "Armor_Epic_Plate_Helmet_End_Game_Archery_GM2": "Mythical Earthfire Ranger Helmet",
+    "Armor_Epic_Plate_Helmet_End_Game_Archery_GM2_Elven": "Mythical Elven Ranger Helmet",
+    "Armor_Epic_Plate_Helmet_End_Game_Archery_GM3": "Ancient Ranger Venom Casque",
+    "Armor_Epic_Plate_Helmet_End_Game_Archery_GM4": "Primordial Ranger Venom Casque",
+    "Armor_Epic_Plate_Helmet_End_Game_Archery_GM5": "Dark Hunter's Coif",
+    "Armor_Epic_Plate_Helmet_End_Game_Fists": "Helm of the Wandering Juggernaut",
+    "Armor_Epic_Plate_Helmet_End_Game_Fists_GM2": "Mythical Helm of the Wandering Juggernaut",
+    "Armor_Epic_Plate_Helmet_End_Game_Fists_GM3": "Ancient Nomadic Juggernaut's Casque",
+    "Armor_Epic_Plate_Helmet_End_Game_Fists_GM4": "Primordial Nomadic Juggernaut's Casque",
+    "Armor_Epic_Plate_Helmet_End_Game_Fists_GM5": "Dark Brawler Mask",
+    "Armor_Epic_Plate_Helmet_End_Game_Mace_Mauls": "Helm of the Forgotten Templar",
+    "Armor_Epic_Plate_Helmet_End_Game_Mace_Mauls_GM2": "Mythical Helm of the Forgotten Templar",
+    "Armor_Epic_Plate_Helmet_End_Game_Mace_Mauls_GM2_Elven": "Mythical Helm of the Elven Templar",
+    "Armor_Epic_Plate_Helmet_End_Game_Mace_Mauls_GM3": "Ancient Templar Fiery Casque",
+    "Armor_Epic_Plate_Helmet_End_Game_Mace_Mauls_GM4": "Primordial Templar Fiery Casque",
+    "Armor_Epic_Plate_Helmet_End_Game_Mace_Mauls_GM5": "Dark Hammer Greathelm",
+    "Armor_Epic_Plate_Helmet_End_Game_Magery_GM1": "Helmet of the Lost Erudite",
+    "Armor_Epic_Plate_Helmet_End_Game_Magery_GM2": "Mythical Eternal Erudite Helmet",
+    "Armor_Epic_Plate_Helmet_End_Game_Magery_GM2_Elven": "Mythical Elven Erudite Helmet",
+    "Armor_Epic_Plate_Helmet_End_Game_Magery_GM3": "Ancient Erudite Fiery Casque",
+    "Armor_Epic_Plate_Helmet_End_Game_Magery_GM4": "Primordial Erudite Fiery Casque",
+    "Armor_Epic_Plate_Helmet_End_Game_Magery_GM5": "Dark Arcane Circlet",
+    "Armor_Epic_Plate_Helmet_End_Game_Necro": "Helm of the Cryptic Necromancer",
+    "Armor_Epic_Plate_Helmet_End_Game_Necro_GM2_0": "Mythical Helm of the Spectral Necromancer",
+    "Armor_Epic_Plate_Helmet_End_Game_Necro_GM3_0": "Ancient Nomadic Necromancer's Casque",
+    "Armor_Epic_Plate_Helmet_End_Game_Necro_GM4_0": "Primordial Netherbane Necromancer's Casque",
+    "Armor_Epic_Plate_Helmet_End_Game_Necro_GM5": "Dark Reaper Hood",
+    "Armor_Epic_Plate_Helmet_End_Game_Spear": "Helmet of the Marked Sojutsuist",
+    "Armor_Epic_Plate_Helmet_End_Game_Spear_GM2": "Mythical Helmet of the Marked Sojutsuist",
+    "Armor_Epic_Plate_Helmet_End_Game_Spear_GM2_Elven": "Mythical Helmet of the Elven Sojutsuist",
+    "Armor_Epic_Plate_Helmet_End_Game_Spear_GM3": "Ancient Glaciers Torso of the Sojutsuist ",
+    "Armor_Epic_Plate_Helmet_End_Game_Spear_GM4": "Primordial Glaciers Torso of the Sojutsuist ",
+    "Armor_Epic_Plate_Helmet_End_Game_Spear_GM5": "Dark Lance Casque",
+    "Armor_Epic_Plate_Pants_End_Game": "Archeon's Despise",
+    "Armor_Epic_Plate_Pants_End_Game_1H": "Reckoning Duelist Leggings",
+    "Armor_Epic_Plate_Pants_End_Game_1H_GM2": "Mythical Reckoning Duelist Leggings",
+    "Armor_Epic_Plate_Pants_End_Game_1H_GM2_Elven": "Mythical Elven Duelist Leggings",
+    "Armor_Epic_Plate_Pants_End_Game_1H_GM3": "Ancient Venom Leg guards of the Duelist",
+    "Armor_Epic_Plate_Pants_End_Game_1H_GM4": "Primordial Venom Leg guards of the Duelist",
+    "Armor_Epic_Plate_Pants_End_Game_1H_GM5": "Dark Warrior Greaves",
+    "Armor_Epic_Plate_Pants_End_Game_2H": "Berserker's Leggings",
+    "Armor_Epic_Plate_Pants_End_Game_2H_GM2": "Mythical Berserker's Leggings",
+    "Armor_Epic_Plate_Pants_End_Game_2H_GM2_Elven": "Mythical Elven Berserker's Leggings",
+    "Armor_Epic_Plate_Pants_End_Game_2H_GM3": "Ancient Bloodline Leg guards of the Berserker ",
+    "Armor_Epic_Plate_Pants_End_Game_2H_GM4": "Primordial Bloodline Leg guards of the Berserker ",
+    "Armor_Epic_Plate_Pants_End_Game_2H_GM5": "Dark Berserker Legplates",
+    "Armor_Epic_Plate_Pants_End_Game_Archery_GM1": "Leggings of the Primeval Ranger",
+    "Armor_Epic_Plate_Pants_End_Game_Archery_GM2": "Mythical Earthfire Ranger Leggings",
+    "Armor_Epic_Plate_Pants_End_Game_Archery_GM2_Elven": "Mythical Elven Ranger Leggings",
+    "Armor_Epic_Plate_Pants_End_Game_Archery_GM3": "Ancient Venom Leg guards of the Ranger",
+    "Armor_Epic_Plate_Pants_End_Game_Archery_GM4": "Primordial Venom Leg guards of the Ranger",
+    "Armor_Epic_Plate_Pants_End_Game_Archery_GM5": "Dark Stalker Chaps",
+    "Armor_Epic_Plate_Pants_End_Game_Fists": "Leggings of the Wandering Juggernaut",
+    "Armor_Epic_Plate_Pants_End_Game_Fists_GM2": "Mythical Leggings of the Wandering Juggernaut",
+    "Armor_Epic_Plate_Pants_End_Game_Fists_GM3": "Ancient Nomadic Juggernauts Legguards",
+    "Armor_Epic_Plate_Pants_End_Game_Fists_GM4": "Primordial Nomadic Juggernaut's Legguards",
+    "Armor_Epic_Plate_Pants_End_Game_Fists_GM5": "Dark Fighter Shorts",
+    "Armor_Epic_Plate_Pants_End_Game_Mace_Mauls": "Leggings of the Forgotten Templar",
+    "Armor_Epic_Plate_Pants_End_Game_Mace_Mauls_GM2": "Mythical Leggings of the Forgotten Templar",
+    "Armor_Epic_Plate_Pants_End_Game_Mace_Mauls_GM2_Elven": "Mythical Leggings of the Elven Templar",
+    "Armor_Epic_Plate_Pants_End_Game_Mace_Mauls_GM3": "Ancient Fiery Leg guards of the Templar",
+    "Armor_Epic_Plate_Pants_End_Game_Mace_Mauls_GM4": "Primordial Fiery Leg guards of the Templar",
+    "Armor_Epic_Plate_Pants_End_Game_Mace_Mauls_GM5": "Dark Titan Thighguards",
+    "Armor_Epic_Plate_Pants_End_Game_Magery_GM1": "Leggings of the Lost Erudite",
+    "Armor_Epic_Plate_Pants_End_Game_Magery_GM2": "Mythical Eternal Erudite Leggings",
+    "Armor_Epic_Plate_Pants_End_Game_Magery_GM2_Elven": "Mythical Elven Erudite Leggings",
+    "Armor_Epic_Plate_Pants_End_Game_Magery_GM3": "Ancient Fiery Leg guards of the Erudite",
+    "Armor_Epic_Plate_Pants_End_Game_Magery_GM4": "Primordial Fiery Leg guards of the Erudite",
+    "Armor_Epic_Plate_Pants_End_Game_Magery_GM5": "Dark Enchanted Leggings",
+    "Armor_Epic_Plate_Pants_End_Game_Necro": "Leggings of the Cryptic Necromancer",
+    "Armor_Epic_Plate_Pants_End_Game_Necro_GM2_0": "Mythical Leggings of the Spectral Necromancer",
+    "Armor_Epic_Plate_Pants_End_Game_Necro_GM3_0": "Ancient Nomadic Necromancer's Legguards",
+    "Armor_Epic_Plate_Pants_End_Game_Necro_GM4_0": "Primordial Netherbane Necromancer's Legguards",
+    "Armor_Epic_Plate_Pants_End_Game_Necro_GM5": "Dark Cutting Pants",
+    "Armor_Epic_Plate_Pants_End_Game_Spear": "Leggings of the Marked Sojutsuist",
+    "Armor_Epic_Plate_Pants_End_Game_Spear_GM2": "Mythical Leggings of the Marked Sojutsuist",
+    "Armor_Epic_Plate_Pants_End_Game_Spear_GM2_Elven": "Mythical Leggings of the Elven Sojutsuist",
+    "Armor_Epic_Plate_Pants_End_Game_Spear_GM3": "Ancient Glaciers Leg guards of the Sojutsuist",
+    "Armor_Epic_Plate_Pants_End_Game_Spear_GM4": "Primordial Glaciers Leg guards of the Sojutsuist",
+    "Armor_Epic_Plate_Pants_End_Game_Spear_GM5": "Dark Skirmisher Leg Guards",
+    "Armor_Field_Plate_Boots": "Ancient Plate Boots",
+    "Armor_Field_Plate_Chest": "Ancient Plate Chest",
+    "Armor_Field_Plate_Gloves": "Ancient Plate Gloves",
+    "Armor_Field_Plate_Helmet": "Ancient Plate Helmet",
+    "Armor_Field_Plate_Pants": "Ancient Plate Pants",
+    "Armor_Kabarian_Plate_Boots": "Kabarian Plate Boots",
+    "Armor_Kabarian_Plate_Chest": "Kabarian Plate Chest",
+    "Armor_Kabarian_Plate_Gloves": "Kabarian Plate Gloves",
+    "Armor_Kabarian_Plate_Helmet": "Kabarian Plate Helmet",
+    "Armor_Kabarian_Plate_Pants": "Kabarian Plate Pants",
+    "Armor_Massadian_Plate_Boots_Legendary_Zone_9": "Ancient Plate Boots",
+    "Armor_Massadian_Plate_Chest_Legendary_Zone_9": "Ancient Plate Chest",
+    "Armor_Massadian_Plate_Gloves_Legendary_Zone_9": "Ancient Plate Gloves",
+    "Armor_Massadian_Plate_Helmet_Legendary_Zone_9": "Ancient Plate Helmet",
+    "Armor_Massadian_Plate_Pants_Legendary_Zone_9": "Ancient Plate Pants",
+    "Armor_Mire_Plate_Boots_Legendary_Zone_10": "Mire Plate Boots",
+    "Armor_Mire_Plate_Chest_Legendary_Zone_10": "Mire Plate Chest",
+    "Armor_Mire_Plate_Gloves_Legendary_Zone_10": "Mire Plate Gloves",
+    "Armor_Mire_Plate_Helmet_Legendary_Zone_10": "Mire Plate Helmet",
+    "Armor_Mire_Plate_Pants_Legendary_Zone_10": "Mire Plate Pants",
+    "Armor_Myrhstone_Plate_Boots": "Myrhstone Plate Boots",
+    "Armor_Myrhstone_Plate_Chest": "Myrhstone Plate Chest",
+    "Armor_Myrhstone_Plate_Gloves": "Myrhstone Plate Gloves",
+    "Armor_Myrhstone_Plate_Helmet": "Myrhstone Plate Helmet",
+    "Armor_Myrhstone_Plate_Pants": "Myrhstone Plate Pants",
+    "Armor_Mythic_Plate_Boots": "Mythic Plate Boots",
+    "Armor_Mythic_Plate_Chest": "Mythic Plate Chest",
+    "Armor_Mythic_Plate_Gloves": "Mythic Plate Gloves",
+    "Armor_Mythic_Plate_Helmet": "Mythic Plate Helmet",
+    "Armor_Mythic_Plate_Pants": "Mythic Plate Pants",
+    "Armor_Snow_Unique_Boots_Harmoniyan_Greaves": "Harmoniyan Ice Greaves",
+    "Armor_Snow_Unique_Chest_Harmoniyan_Chest": "Harmoniyan Ice Chest",
+    "Armor_Snow_Unique_Gloves_Harmoniyan_Gloves": "Harmoniyan Ice Gloves",
+    "Armor_Snow_Unique_Helmet_Harmoniyan_Helm": "Harmoniyan Ice Helmet",
+    "Armor_Snow_Unique_Pants_Harmoniyan_Leggings": "Harmoniyan Ice Leggings",
+    "Armor_Splint_Mail_Boots": "Splint Mail Boots",
+    "Armor_Splint_Mail_Chest": "Splint Mail Chest",
+    "Armor_Splint_Mail_Gloves": "Splint Mail Gloves",
+    "Armor_Splint_Mail_Helmet": "Splint Mail Helmet",
+    "Armor_Splint_Mail_Pants": "Splint Mail Pants",
+    "Armor_Studded_Leather_Boots": "Studded Leather Boots",
+    "Armor_Studded_Leather_Chest": "Studded Leather Chest",
+    "Armor_Studded_Leather_Gloves": "Studded Leather Gloves",
+    "Armor_Studded_Leather_Helmet": "Studded Leather Helmet",
+    "Armor_Studded_Leather_Pants": "Studded Leather ",
+    "Armor_Thunderbringer_Plate_Boots": "Thunderbringer Plate Boots",
+    "Armor_Thunderbringer_Plate_Chest": "Thunderbringer Plate Chest",
+    "Armor_Thunderbringer_Plate_Gloves": "Thunderbringer Plate Gloves",
+    "Armor_Thunderbringer_Plate_Helmet": "Thunderbringer Plate Helmet",
+    "Armor_Thunderbringer_Plate_Pants": "Thunderbringer Plate Pants",
+    "Armor_Underworld_Plate_Boots": "Underworld Plate Boots",
+    "Armor_Underworld_Plate_Chest": "Underworld Plate Chest",
+    "Armor_Underworld_Plate_Gloves": "Underworld Plate Gloves",
+    "Armor_Underworld_Plate_Helmet": "Underworld Plate Helmet",
+    "Armor_Underworld_Plate_Pants": "Underworld Plate Pants",
+    "Armor_Wolfhide_Boots": "Wolfhide Boots",
+    "Armor_Wolfhide_Chest": "Wolfhide Chest",
+    "Armor_Wolfhide_Gloves": "Wolfhide Gloves",
+    "Armor_Wolfhide_Helmet": "Wolfhide Helmet",
+    "Armor_Wolfhide_Pants": "Wolfhide Pants",
+    "Ashder_Fellowship_Crown_Resource": "Crown of Ashder",
+    "Component_Ancientknowledge": "Ancient Tablet",
+    "Component_BlueFlowers": "Blue Delphiniums",
+    "Component_Cabbage_TESTING": "Cabbage",
+    "Component_Disenchant_Elven_Dust": "Elven Fragments",
+    "Component_Disenchant_Flawless_Stone": "Flawless Residue Diamond",
+    "Component_Disenchant_Fortune_Dust": "Fortune Fragments",
+    "Component_Disenchant_Legendary_Stone": "Legendary Glowing Stone",
+    "Component_End_Game_Food_Crab_Agility": "Crab of Eternal Celestial Movement ",
+    "Component_End_Game_Food_Sushi_Damage": "World Destroyers Sushi",
+    "Component_Fiber_Desert_Rose": "Desert Rose",
+    "Component_Fiber_Firelands_Fiber_Silverswords": "Fireland Silversword",
+    "Component_Fiber_Frozen_Flower": "Frozen Crocus",
+    "Component_Fiber_Mire_Fiber_Sage": "Kabarian Sage",
+    "Component_Flint": "Metal Flint",
+    "Component_GoldPlate": "Gold plate",
+    "Component_IronIngot": "Iron Ingot",
+    "Component_IronOre": "Iron Ore",
+    "Component_LockPick": "Lockpick",
+    "Component_Plank": "Plank",
+    "Component_Resource_Cathedral_Blood_Goblet_Key_Fragment": "Demigod Blood Goblet",
+    "Component_Resource_Key_Desert": "Desolated Stone",
+    "Component_Resource_Key_Dwarven_Dungeon_Endgame": "Key to Bridge of the Demigods",
+    "Component_Resource_Key_Firelands": "Massadian Stone",
+    "Component_Resource_Key_Forest": "Myrh Pass Stone",
+    "Component_Resource_Key_Harmoniyan_Olympus_Endgame": "Key to the Harmoniyan Olympus",
+    "Component_Resource_Key_Hinterlands": "Hinterlands Stone",
+    "Component_Resource_Key_Ice": "Harmoniyan Stone",
+    "Component_Resource_Key_Ogre_Forger_Boss": "Key to the world of the lost Forger",
+    "Component_Resource_Key_Swamp": "Kabarian Stone",
+    "Component_Resource_Key_Vault": "Key to the Ancient Catacombs",
+    "Component_Resource_Key_Vault_2nd_level": "Key to the second level of the Catacombs",
+    "Component_Resource_Keyl_Cathedral_Archeon": "Key to Archeon's Cathedral",
+    "Component_Resource_Ogre_Key_Fragment_Relics": "Relics of the First Forger",
+    "Component_Resource_Runic_Chest_Key": "Ancient Runic Key",
+    "Component_Resource_Vault_2nd_level_fragment": "Ancient Catacombs Fragments",
+    "Component_Resource_shadow_forge_fragment": "Remains of The Shadow Forge",
+    "Component_Starfish": "Starfish",
+    "Component_Stone": "Stone",
+    "Component_Stone_Forest": "Stone",
+    "Component_Wood": "Wood",
+    "Component_Wood_Forest": "Wood",
+    "Component_grave_digger_key_pieces": "Handful of bones",
+    "Dragon_Scale_Reward_Item": "Scale of Elysia",
+    "Dragonling_Blood": "Dragonling Blood",
+    "End_Game_Food_Oyster_Crit_Damage": "Ecstatic Senses Oyster",
+    "Equipment_Armor_Leather_Boots_Zone_2_1": "Leather Boots",
+    "Equipment_Armor_Leather_Chest__Zone_2": "Leather Chest Armor",
+    "Equipment_Armor_Leather_Gloves__Zone_2": "Leather Gloves",
+    "Equipment_Armor_Leather_Pants__Zone_2": "Leather Pants",
+    "Equipment_Armor_Quilted_Boots": "Quilted Boots",
+    "Equipment_Armor_Quilted_Boots_SHRINE": "Quilted Boots",
+    "Equipment_Armor_Quilted_Chest": "Quilted Chest Armor",
+    "Equipment_Armor_Quilted_Chest_SHRINE": "Quilted Chest Armor",
+    "Equipment_Armor_Quilted_Gloves": "Quilted Gloves",
+    "Equipment_Armor_Quilted_Gloves_SHRINE": "Quilted Gloves",
+    "Equipment_Armor_Quilted_Helmet": "Quilted Helmet",
+    "Equipment_Armor_Quilted_Helmet_SHRINE": "Quilted Helmet",
+    "Equipment_Armor_Quilted_Pants": "Quilted Pants",
+    "Equipment_Armor_Quilted_Pants_SHRINE": "Quilted Pants",
+    "Equipment_Backpack_Backpack": "Backpack",
+    "Equipment_Backpack_Bag": "Cloth Bag",
+    "Equipment_Backpack_Shield_Relic_Desert_Beacon": "Desert Beacon",
+    "Equipment_Backpack_Shield_Relic_Dungeon_Dwarven_Defender": "Dwarven Defender",
+    "Equipment_Basic_Ring": "Ring",
+    "Equipment_Basic_Ring_2": "Ring",
+    "Equipment_BigClub": "Huge Club",
+    "Equipment_DarkLeatherGloves": "Dark Leather Gloves",
+    "Equipment_Dwarven_Heart": "Fossil of the Dwarven Demigods",
+    "Equipment_LeatherShoes": "Leather Shoes",
+    "Equipment_Level_1_Rope_Boots": "Rope Boots",
+    "Equipment_Level_1_Rope_Boots_rarity_magic_only": "Rope Boots",
+    "Equipment_Level_1_Rope_Boots_rarity_normal_only": "Rope Boots",
+    "Equipment_Level_1_Rope_Chest": "Rope Chest",
+    "Equipment_Level_1_Rope_Chest_rarity_magic_only": "Rope Chest",
+    "Equipment_Level_1_Rope_Chest_rarity_normal_only": "Rope Chest",
+    "Equipment_Level_1_Rope_Gloves": "Rope Gloves",
+    "Equipment_Level_1_Rope_Gloves_rarity_magic_only": "Rope Gloves",
+    "Equipment_Level_1_Rope_Gloves_rarity_normal_only": "Rope Gloves",
+    "Equipment_Level_1_Rope_Helmet": "Rope Helmet",
+    "Equipment_Level_1_Rope_Helmet_rarity_magic_only": "Rope Helmet",
+    "Equipment_Level_1_Rope_Helmet_rarity_normal_only": "Rope Helmet",
+    "Equipment_Level_1_Rope_Pants": "Rope Pants",
+    "Equipment_Level_1_Rope_Pants_rarity_magic_only": "Rope Pants",
+    "Equipment_Level_1_Rope_Pants_rarity_normal_only": "Rope Pants",
+    "Equipment_LightLeatherGloves": "Light Leather Gloves",
+    "Equipment_Pet_Campaign_Energy": "Dragonling",
+    "Experience": "Experience",
+    "Fellowship_Resource_Crystalled_Akkorus_Oak": "Crystalled Akkorus Oak",
+    "Jewelery_Resource_emblem_of_Prowess_critical_chance": "Prowess Emblem",
+    "Jewelery_Resource_emblem_of_Valor_Regeneration": "Valor Emblem",
+    "Jewelery_Resource_emblem_of_force_critical_damage": "Force Emblem",
+    "Jewelery_Resource_emblem_of_might_damage": "Might Emblem ",
+    "Jewlery_Amulet_7_Snow_Crit_Chance": "Amulet",
+    "Jewlery_Amulet_7_Snow_Crit_Damage": "Amulet",
+    "Jewlery_Amulet_7_Snow_Damage": "Amulet",
+    "Jewlery_Amulet_7_Snow_Regeneration": "Amulet",
+    "Jewlery_Amulet_Critical_Chance_Base_Zone_9_Firelands": "Amulet",
+    "Jewlery_Amulet_Critical_Damage_Base_Zone_9_Firelands": "Amulet",
+    "Jewlery_Amulet_Damage_Base_Zone_9_Firelands": "Amulet",
+    "Jewlery_Amulet_Generic_Base_End_Game": "Amulet of the Druid",
+    "Jewlery_Amulet_Generic_Base_End_Game_0": "Amulet",
+    "Jewlery_Amulet_Generic_Base_End_Game_1": "Onyx Force Necklace",
+    "Jewlery_Amulet_Generic_Base_End_Game_2": "Valor Pendant",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_1": "Forsaken Ennore Amulet of the Moon",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_1h_GM4": "Primordial Berserker's Legacy of Inception",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_1h_GM5": "Dark Honor Pendant",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_2": "Amulet of the Marked Sojutsuist",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_2_GM2": "Mythical Amulet of the Marked Sojutsuist",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_2_GM2_Elven": "Mythical Amulet of the Elven Sojutsuist",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_2_GM3": "Ancient Terror Sojutsuist Talisman",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_2_GM4": "Primordial Terror Sojutsuist Talisman",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_2_GM5": "Dark Point Amulet",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_3": "Reckoning Talisman of the Duelist",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_3_GM2": "Mythical Reckoning Talisman of the Duelist",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_3_GM2_Elven": "Mythical Elven Talisman of the Duelist",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_3_GM3": "Duelist Eye of Twilight's End ",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_4": "Berserker's Pledge",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_4_GM2": "Mythical Berserker's Pledge",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_4_GM2_Elven": "Mythical Elven Berserker's Pledge",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_4_GM3": "Ancient Berserker's Legacy of Inception",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_4_GM4": "Primordial Berserker's Legacy of Inception",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_4_GM5": "Dark Fury Torc",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_5": "Templar's Heart",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_5_GM2": "Mythical Templar's Heart",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_5_GM2_Elven": "Mythical Elven Templar's Heart",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_5_GM3": "Ancient War-Forged Templar's Heart",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_5_GM4": "Primordial War-Forged Templar's Heart",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_5_GM5": "Dark Force Medallion",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_6": "Ranger's Heart",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_7": "Wizard's Heart",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_8": "Necro's Heart",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_9": "Knuckle's Heart",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_Archery_GM2": "Mythical Necklace of the Northern Ranger",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_Archery_GM2_Elven": "Mythical Necklace of the Elven Ranger",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_Archery_GM3": "Ancient Ranger's Soulkeeper",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_Archery_GM4": "Primordial Ranger's Soulkeeper",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_Archery_GM5": "Dark Eagle Pendant",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_Fists": "Juggernaut's Heart",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_Fists_GM2": "Mythical Juggernaut's Heart",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_Fists_GM3": "Ancient War-Forged Juggernaut's Heart",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_Fists_GM4": "Primordial War-Forged Juggernaut's Heart",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_Fists_GM5": "Dark Spirit Chain",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_Magery_GM2": "Mythical Trinket of the Eternal Erudite",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_Magery_GM2_Elven": "Mythical Trinket of the Elven Erudite",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_Magery_GM3": "Ancient Erudites Core",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_Magery_GM4": "Primordial Erudites Core",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_Magery_GM5": "Dark Wisdom Charm",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_Necro": "Necromancer's Heart",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_Necro_GM2_0": "Mythical Necromancer's Heart",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_Necro_GM3_0": "Ancient War-Forged Necromancer's Heart",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_Necro_GM4_0": "Primordial War-Forged Necromancer's Heart",
+    "Jewlery_Amulet_Generic_Base_Epic_End_Game_Necro_GM5": "Dark Moon Locket",
+    "Jewlery_Amulet_Generic_Base_Zone_10_Mire": "Amulet",
+    "Jewlery_Amulet_Regeneration_Base_Zone_9_Firelands": "Amulet",
+    "Jewlery_Ring_Critical_Chance_7_Snow": "Copper Ring",
+    "Jewlery_Ring_Critical_Chance_Base_Zone_9_Firelands": "Ring",
+    "Jewlery_Ring_Critical_Damage_7_Snow": "Ring",
+    "Jewlery_Ring_Critical_Damage_Base_Zone_9_Firelands": "Ring",
+    "Jewlery_Ring_Damage_7_Snow": "Ring",
+    "Jewlery_Ring_Damage_Base_Zone_9_Firelands": "Ring",
+    "Jewlery_Ring_Epic_SPECIAL_EndGame_Casino_XP": "Egg Shaped Ring",
+    "Jewlery_Ring_Generic_Base_End_Game": "Ring of Power",
+    "Jewlery_Ring_Generic_Base_End_Game_0": "Ring",
+    "Jewlery_Ring_Generic_Base_End_Game_1": "Angel Flower",
+    "Jewlery_Ring_Generic_Base_End_Game_2": "Seal Ornament",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_1": "Forsaken Ennore Trinket of the Moon",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_2": "Band of the Marked Sojutsuist",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_2_GM2": "Mythical Band of the Marked Sojutsuist",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_2_GM2_Elven": "Mythical Band of the Elven Sojutsuist",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_2_GM3": "Ancient Shadow Teardrop Sojutsuist Band",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_2_GM4": "Primordial Shadow Teardrop Sojutsuist Band",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_2_GM5": "Dark Thrust Ring",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_3": "Reckoning Duelist Trinket",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_3_GM2": "Mythical Reckoning Duelist Trinket",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_3_GM2_Elven": "Mythical Elven Duelist Trinket",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_3_GM3": "Ancient Duelist Token of Redemption",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_3_GM4": "Primordial Duelist Token of Redemption",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_3_GM5": "Dark Valor Signet",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_4": "Berserker's Edge",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_4_GM2": "Mythical Berserker's Edge",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_4_GM2_Elven": "Mythical Elven Berserker's Edge",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_4_GM3": "Ancient Berserker's Instrument of Reckoning ",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_4_GM4": "Primordial Berserker's Instrument of Reckoning ",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_4_GM5": "Dark Rage Band",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_5": "Orb of the Forgotten Templar",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_5_GM2": "Mythical Orb of the Forgotten Templar",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_5_GM2_Elven": "Mythical Orb of the Elven Templar",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_5_GM3": "Ancient Orb of the Forgotten Templar",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_5_GM4": "Primordial Orb of the Forgotten Templar",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_5_GM5": "Dark Might Loop",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_6": "Orb of the Forgotten Ranger",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_7": "Orb of the Forgotten Wizard",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_8": "Orb of the Forgotten Necro",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_9": "Orb of the Forgotten Knuckle",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_Archery_GM2": "Mythical Ring of the Northern Ranger",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_Archery_GM2_Elven": "Mythical Ring of the Elven Ranger",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_Archery_GM3": "Ancient Orb of the Forgotten Ranger",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_Archery_GM4": "Primordial Orb of the Forgotten Ranger",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_Archery_GM5": "Dark Precision Band",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_Fists": "Fist of the Wandering Juggernaut",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_Fists_GM2": "Mythical Fist of the Wandering Juggernaut",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_Fists_GM3": "Ancient Nomadic Juggernaut's Fist",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_Fists_GM4": "Primordial Nomadic Juggernaut's Fist",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_Fists_GM5": "Dark Knuckle Ring",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_Magery_GM2": "Mythical Orb of the Eternal Erudite",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_Magery_GM2_Elven": "Mythical Orb of the Elven Erudite",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_Magery_GM3": "Ancient Orb of the Forgotten Erudite",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_Magery_GM4": "Primordial Orb of the Forgotten Erudite",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_Magery_GM5": "Dark Sorcery Stone",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_Necro": "Ring of the Cryptic Necromancer",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_Necro_GM2_0": "Mythical Fist of the Spectral Necromancer",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_Necro_GM3_0": "Ancient Nomadic Necromancer's Fist",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_Necro_GM4_0": "Primordial Netherbane Necromancer's Fist",
+    "Jewlery_Ring_Generic_Base_Epic_End_Game_Necro_GM5": "Dark Crescent Seal",
+    "Jewlery_Ring_Generic_Base_Zone_10_Mire": "Ring",
+    "Jewlery_Ring_Regeneration_7_Snow": "Ring",
+    "Jewlery_Ring_Regeneration_Base_Zone_9_Firelands": "Ring",
+    "Key_Casino": "Fortune Tomb Token",
+    "Key_Delve": "Underrealm Key",
+    "Key_Delve_Scrap": "Underrealm Shard",
+    "Key_Desert_Zone_4_Box": "Desolated Key",
+    "Key_Dragon_Chamber_End_Game_Map": "Key to Elysia's Chamber ",
+    "Key_Dragon_WorldBoss": "Skorch the Ash Weaver lair's key",
+    "Key_Dwarven_Snow_Dungeon_Map": "Stone Key to the Realm of Min Loduhr",
+    "Key_Fellowship_End_Game_Akkorus": "Key to the Kingdom of Akkorus",
+    "Key_Firelands_Zone_9_Box": "Massadian Key",
+    "Key_Grave_Digger": "Key to the Grave Digger's Cove",
+    "Key_Infused_Rupture_Beetle": "Infused Time Rupture Beetle",
+    "Key_Mire_Zone_10_Box": "Kabarian Key",
+    "Key_Shadow_Forge": "Key to the Shadow Forge",
+    "Key_Snow_Zone_7_Box": "Harmoniyan Key",
+    "Key_Underground": "Stone Key to the Underground Enclave",
+    "Key_Vault_Cave": "Ambassador Key",
+    "Key_Zone_1_Chest": "Bone Key",
+    "Key_Zone_2_Box": "Mardoth Key",
+    "Mount_ArcheonDrake": "The Electric Spirit of Roo",
+    "Mount_BansheeHorse": "Echo of the Banshee Steed",
+    "Mount_BloodBoneDragon": "Blood Wraith Drake",
+    "Mount_CaveCrusher": "Rock Crusher",
+    "Mount_Chicken": "Gobel Gobel Gobel!",
+    "Mount_Giraffe": "A Long Longneck",
+    "Mount_HarmonCook": "Deipnarch of Olympus",
+    "Mount_Hydra": "The Three Headed Beast",
+    "Mount_Mammoth": "A Great Massadian Mammoth",
+    "Mount_Qhikzichar_Blue": "Ocean Qhik'zichar",
+    "Mount_Qhikzichar_Green": "Emerald Qhik'zichar",
+    "Mount_Qhikzichar_Pink": "Proud Qhik'zichar",
+    "Mount_Qhikzichar_Yellow": "Golden Qhik'zichar",
+    "Mount_Scorpion": "Scorpion",
+    "Mount_Scorpion_uber": "Bloody Drythus",
+    "Mount_Stag": "The Myrh Druids Stag",
+    "Mount_UndeadHorse": "A Rotting Horse",
+    "Orb_Time_Essence_Bag": "Bag of Time Essences",
+    "PetSkin_LuckySheva": "Lucky Sheva",
+    "PetSkin_NerdyDemon": "Nerdy Demon",
+    "Quest_StonePlate": "Stone Plate",
+    "Quest_WoodenPlate": "Wooden Plate",
+    "RepairKitAdvanced": "Advanced Repair Kit",
+    "RepairKitBasic_Agility": "Boss Damage Stone",
+    "RepairKitBasic_Agility_Large": "Large Boss Damage Stone",
+    "RepairKitBasic_Armor": "Armor Stone",
+    "RepairKitBasic_Armor_Large": "Large Armor Stone",
+    "RepairKitBasic_Damage": "Damage Stone",
+    "RepairKitBasic_DamageReduction_Large": "Large Stoneskin Stone",
+    "RepairKitBasic_Damage_Archery": "Archery Damage Stone",
+    "RepairKitBasic_Damage_Fists": "Fists Damage Stone",
+    "RepairKitBasic_Damage_Large": "Large Damage Stone",
+    "RepairKitBasic_Damage_Maces_Mauls": "Mauls & Maces Damage Stone",
+    "RepairKitBasic_Damage_Magery": "Magery Damage Stone",
+    "RepairKitBasic_Damage_MaxHealth": "Max Health Stone",
+    "RepairKitBasic_Damage_One_Handed": "Swords Damage Stone",
+    "RepairKitBasic_Damage_Scyth": "Scythe Damage Stone",
+    "RepairKitBasic_Damage_Spear": "Spear Damage Stone",
+    "RepairKitBasic_Damage_Two_Handed": "Axes Damage Stone",
+    "RepairKit_ArcaneStone": "Arcane Stone",
+    "RepairKit_Component_Generic_Damage_Stone": "Minor Elemental Stone",
+    "RepairKit_Component_Generic_Elemental_Damage_Stone": "Elemental Stone",
+    "RepairKit_Component_Generic_Stance_Fractures": "Stance Fractures",
+    "RepairKit_FireStone": "Fire Stone",
+    "RepairKit_Light": "Simple Repair Kit",
+    "RepairKit_LightningStone": "Lightning Stone",
+    "Resource_Coins": "Coins",
+    "Resource_Hoardsilver": "Hoardsilver",
+    "Resource_Scroll_Fire_Massadian_Boss_EndGame_Maps": "Massadian Scroll",
+    "Resource_Scroll_Forest_Myrhanian_Boss_EndGame_Maps": "Myrhanian Scroll",
+    "Resource_Scroll_Hinterlands_Mardoth_Boss_EndGame_Maps": "Hinterland Scroll",
+    "Resource_Scroll_Snow_Harmoniyan_Boss_EndGame_Maps": "Harmoniyan Scroll",
+    "Resource_Scroll_Swamp_Kabarian_Boss_EndGame_Maps": "Kabarian Scroll",
+    "Resource_Scroll_desert_desolated_Boss_EndGame_Maps": "Desolated Scroll",
+    "Resource_Shadow_Stone": "Shadow Stone",
+    "Rune_Anvil": "Anvil Rune",
+    "Rune_Ash": "Ash Rune",
+    "Rune_Bone": "Bone Rune",
+    "Rune_Crown": "Crown Rune",
+    "Rune_Delve": "Delve Rune",
+    "Rune_Edge": "Edge Rune",
+    "Rune_Elder": "Elder Rune",
+    "Rune_Ember": "Ember Rune",
+    "Rune_Forgefather": "Forgefather Rune",
+    "Rune_Hearth": "Hearth Rune",
+    "Rune_Iron": "Iron Rune",
+    "Rune_Resource_Chicken_Egg": "An Egg",
+    "Rune_Resource_Zone_4_Desert_Dragon_feet": "Dragon Feet",
+    "Rune_Root": "Root Rune",
+    "Rune_Storm": "Storm Rune",
+    "Rune_Thane": "Thane Rune",
+    "Rune_Vein": "Vein Rune",
+    "Rupture_lord_quartz": "Inscribed Rupture Quartz",
+    "Shield_Relic_End_Game_1": "Drakorian Relic",
+    "Shield_Relic_End_Game_2": "Runes of the Fractures",
+    "Shield_Relic_End_Game_2_Epic_Archery_GM2": "Mythical Deadly Relic of the Ranger",
+    "Shield_Relic_End_Game_2_Epic_Archery_GM2_Elven": "Mythical Elven Relic of the Ranger",
+    "Shield_Relic_End_Game_2_Epic_Magery_GM2": "Mythical Infused Relic of the Erudite",
+    "Shield_Relic_End_Game_2_Epic_Magery_GM2_Elven": "Mythical Elven Relic of the Erudite",
+    "Shield_Relic_End_Game_2_Epic_Spear": "Marked Relic of the Sojutsuist",
+    "Shield_Relic_End_Game_2_Epic_Spear_GM2": "Mythical Marked Relic of the Sojutsuist",
+    "Shield_Relic_End_Game_2_Epic_Spear_GM2_Elven": "Mythical Elven Relic of the Sojutsuist",
+    "Shield_Relic_End_Game_2_Epic_Spear_GM3": "Ancient Paragon Relic of the Sojutsuist",
+    "Shield_Relic_End_Game_2_Epic_Spear_GM4": "Primordial Paragon Relic of the Sojutsuist",
+    "Shield_Relic_End_Game_2_Epic_Spear_GM5": "Dark Phalanx Shield",
+    "Shield_Relic_End_Game_3_Epic": "Dhural Remains",
+    "Shield_Relic_End_Game_3_Epic_1H": "Duelist Revenge",
+    "Shield_Relic_End_Game_3_Epic_1H_GM2": "Mythical Duelist Revenge",
+    "Shield_Relic_End_Game_3_Epic_1H_GM2_Elven": "Mythical Elven Duelist Revenge",
+    "Shield_Relic_End_Game_3_Epic_1H_GM3": "Ancient Duelist Benediction",
+    "Shield_Relic_End_Game_3_Epic_1H_GM4": "Primordial Duelist Benediction",
+    "Shield_Relic_End_Game_3_Epic_1H_GM5": "Dark Bastion Aegis",
+    "Shield_Relic_End_Game_4_Epic_2H": "Berserker's Rage",
+    "Shield_Relic_End_Game_4_Epic_2H_GM2": "Mythical Berserker's Rage",
+    "Shield_Relic_End_Game_4_Epic_2H_GM2_Elven": "Mythical Elven Berserker's Rage",
+    "Shield_Relic_End_Game_4_Epic_2H_GM3": "Ancient Berserker's Fury",
+    "Shield_Relic_End_Game_4_Epic_2H_GM4": "Primordial Berserker's Fury",
+    "Shield_Relic_End_Game_4_Epic_2H_GM5": "Dark Bulwark Tower",
+    "Shield_Relic_End_Game_5_Epic_Archery_GM3": "Ancient Ranger's Tranquillity",
+    "Shield_Relic_End_Game_5_Epic_Archery_GM4": "Primordial Ranger's Tranquillity",
+    "Shield_Relic_End_Game_5_Epic_Archery_GM5": "Dark Flight Buckler",
+    "Shield_Relic_End_Game_5_Epic_Fists": "Juggernaut's Justice",
+    "Shield_Relic_End_Game_5_Epic_Fists_GM2": "Mythical Juggernaut's Strikes",
+    "Shield_Relic_End_Game_5_Epic_Fists_GM3": "Ancient Juggernaut's Trinity",
+    "Shield_Relic_End_Game_5_Epic_Fists_GM4": "Primordial Juggernaut's Trinity",
+    "Shield_Relic_End_Game_5_Epic_Fists_GM5": "Dark Deflect Pad",
+    "Shield_Relic_End_Game_5_Epic_MM": "Templar's Justice",
+    "Shield_Relic_End_Game_5_Epic_MM_0": "Wizard's Justice",
+    "Shield_Relic_End_Game_5_Epic_MM_1": "Ranger's Justice",
+    "Shield_Relic_End_Game_5_Epic_MM_2": "Wizard's Justice",
+    "Shield_Relic_End_Game_5_Epic_MM_GM2": "Mythical Templar's Justice",
+    "Shield_Relic_End_Game_5_Epic_MM_GM2_Elven": "Mythical Elven Templar's Justice",
+    "Shield_Relic_End_Game_5_Epic_MM_GM3": "Ancient Templar's Trinity",
+    "Shield_Relic_End_Game_5_Epic_MM_GM4": "Primordial Templar's Trinity",
+    "Shield_Relic_End_Game_5_Epic_MM_GM5": "Dark Fortress Barrier",
+    "Shield_Relic_End_Game_5_Epic_Magery_GM3": "Ancient Erudite's Insight",
+    "Shield_Relic_End_Game_5_Epic_Magery_GM4": "Primordial Erudite's Insight",
+    "Shield_Relic_End_Game_5_Epic_Magery_GM5": "Dark Ward Talisman",
+    "Shield_Relic_End_Game_5_Epic_Necro": "Necromancer's Justice",
+    "Shield_Relic_End_Game_5_Epic_Necro_GM2_0": "Mythical Necromancer's Strikes",
+    "Shield_Relic_End_Game_5_Epic_Necro_GM3_0": "Ancient Necromancer's Trinity",
+    "Shield_Relic_End_Game_5_Epic_Necro_GM4_0": "Primordial Necromancer's Trinity",
+    "Shield_Relic_End_Game_5_Epic_Necro_GM5": "Dark Harvest Ward",
+    "Shield_Relic_Zone_10_Generic": "Kabarian Relic",
+    "Shield_Relic_Zone_7_Crit_Damage": "Harmoniyan Relic",
+    "Shield_Relic_Zone_7_Damage": "Harmoniyan Relic",
+    "Shield_Relic_Zone_9_Crit_Damage": "Massadian Orbit",
+    "Shield_Relic_Zone_9_Damage": "Massadian Relic",
+    "Slug_Rupture_Key": "The Northern Compass",
+    "Starting_Weapon_WoodenSpear": "Starting Wooden Spear",
+    "Task_Item_Heirloom_Zone1": "Family Heirloom",
+    "Time_essence": "Time essence",
+    "Time_threads": "A Skein of Time Threads",
+    "Usable_BlueDrink": "Blue drink",
+    "Usable_Bookofknowledge": "Book of knowledge",
+    "Usable_Energy_Drink": "Energy Regeneration Potion",
+    "Usable_Greater_Healing_Potion_3": "Greater Healing Potion",
+    "Usable_Greater_Regen_Potion_3": "Greater Regeneration Potion",
+    "Usable_Healing_Potion_2": "Regular Healing Potion",
+    "Usable_Lesser_Healing_Potion_1": "Lesser Healing Potion",
+    "Usable_Lesser_Regen_Potion_1": "Lesser Regeneration Potion",
+    "Usable_RawCrabMeat": "Raw Crab Meat",
+    "Usable_RedDrink": "Red drink",
+    "Usable_Regen_Potion_2": "Regular Regeneration Potion",
+    "Usable_Scrollofknowledge": "Scroll of knowledge",
+    "Usable_Superior_Healing_Potion_4": "Superior Healing Potion",
+    "Usable_Superior_Healing_Potion_5": "Exceptionally Superior Healing Potion",
+    "Usable_Superior_Regen_Potion_4": "Superior Regeneration Potion",
+    "Weapon_1H_Club_Zone_2_Superior_Crusher": "Superior Crusher",
+    "Weapon_1H_Stance_Base_Zone_End_Game_1": "Fractured Ice Sword",
+    "Weapon_1H_Stance_Base_Zone_End_Game_2": "Mardoth Sword",
+    "Weapon_1H_Stance_Base_Zone_End_Game_4": "Furious ",
+    "Weapon_1H_Stance_Base_Zone_End_Game_5": "Blade of Tundra",
+    "Weapon_1H_Stance_Base_Zone_End_Game_6": "Tenebris",
+    "Weapon_1H_Stance_Base_Zone_Epic_End_Game_1": "Earthfire of Massada",
+    "Weapon_1H_Stance_Base_Zone_Epic_End_Game_1_GM2_Elven": "Torch of Phantoms",
+    "Weapon_1H_Stance_Base_Zone_Epic_End_Game_1_GM2_Elven_0": "Pledge of the Shadows",
+    "Weapon_1H_Stance_Base_Zone_Epic_End_Game_1_GM2_Elven_1": "Slayer of the Burning Sun",
+    "Weapon_1H_Stance_Base_Zone_Epic_End_Game_1_GM3": "Silverlight",
+    "Weapon_1H_Stance_Base_Zone_Epic_End_Game_1_GM4": "Echo",
+    "Weapon_1H_Stance_Base_Zone_Epic_End_Game_2": "Conqueror of Desecration",
+    "Weapon_1H_Stance_Base_Zone_Epic_End_Game_2_GM3": "Annihilation of Decay",
+    "Weapon_1H_Stance_Base_Zone_Epic_End_Game_3": "Floating Dagger of Archeon",
+    "Weapon_1H_Stance_Base_Zone_Epic_End_Game_3_GM3": "Obsidian Swiftblade",
+    "Weapon_1H_Stance_Fang_Axe_Base": "Chronicle",
+    "Weapon_1H_Stance_Gold_ShortSword_Base_Zone_10": "Gold Short Sword",
+    "Weapon_1H_Stance_Golden_Sword_Base_Legendary_Zone_10": "Tooth of the Wetlands",
+    "Weapon_1H_Stance_Reinforced_Mace_Base_Legendary_Zone_9": "Oracle",
+    "Weapon_1H_Stance_Reinforced_Mace_Base_Zone_9": "Paradigm",
+    "Weapon_1H_Stance_Rustic_Sword_Base": "Rustic Sword",
+    "Weapon_1H_Stance_Short_Sword_Legendary_Harmoniyan_7_Iceblade": "Iceblade",
+    "Weapon_1H_Stance_Tribal_Hammer_Base": "Covenant",
+    "Weapon_1H_Zone_2_Sword_Superior_Stinger": "Rare Stinger",
+    "Weapon_2H_Axe_Axe_of_the_Bear": "Heavy Axe of the Bear",
+    "Weapon_BoneWeapon_001": "Bone Leg",
+    "Weapon_Bone_Hammer": "Bone Hammer",
+    "Weapon_Bone_Polearm": "Bone Polearm",
+    "Weapon_Bow": "Bow",
+    "Weapon_Bow_Epic_GM2_Elven": "Chaos Bow",
+    "Weapon_Bow_Epic_GM2_Elven_0": "Persuasion",
+    "Weapon_Bow_Epic_GM2_Elven_1": "Apocalypse Bead",
+    "Weapon_Bow_Epic_GM3": "Windweaver",
+    "Weapon_Bow_Epic_GM4": "Dreamwhisper",
+    "Weapon_Bow_Epic_Grandmasters": "Vicious Heart",
+    "Weapon_Bow_Epic_Grandmasters_0": "Destroyer of Reckoning",
+    "Weapon_Bow_Epic_Kings": "Supinity",
+    "Weapon_Bow_Epic_Knights": "Cryptic",
+    "Weapon_Bow_Epic_Lords": "Doombinder",
+    "Weapon_Bow_Epic_Masters": "Cunning of Thunder",
+    "Weapon_Bow_Epic_Warriors": "Pursuit",
+    "Weapon_Bow_GM5": "Infernal Strike",
+    "Weapon_Bow_GM6": "Whisperfang Recurve",
+    "Weapon_Bow_rarity_magic_only": "Bow",
+    "Weapon_Bow_rarity_normal_only": "Bow",
+    "Weapon_Club_001": "Wooden Club",
+    "Weapon_Desolated_Bow": "Desolated Bow",
+    "Weapon_Firm_Iron_Sword": "Firm Iron Sword",
+    "Weapon_Fists_Base": "Fang",
+    "Weapon_Fists_Base_0": "Fang",
+    "Weapon_Fists_Base_1": "Talon",
+    "Weapon_Fists_Base_2": "War Claw",
+    "Weapon_Fists_Base_3": "Battle Claw",
+    "Weapon_Fists_Base_4": "Thunder Knuckle",
+    "Weapon_Fists_Base_5": "Tribal Knuckle",
+    "Weapon_Fists_Base_6": "Rune Razor",
+    "Weapon_Fists_Base_7": "Skull Razor",
+    "Weapon_Fists_Base_8": "Fang",
+    "Weapon_Fists_Base_9": "Fang",
+    "Weapon_Fists_Base_End_Game": "Claw of the Druids",
+    "Weapon_Fists_Base_End_Game_0": "Doom Claw",
+    "Weapon_Fists_Base_End_Game_1": "Knightfall Talon",
+    "Weapon_Fists_Base_End_Game_2": "Shadow's Revelation",
+    "Weapon_Fists_Base_End_Game_3": "Cyclop Knuckle",
+    "Weapon_Fists_Purple": "Arkavian Fang",
+    "Weapon_Fists_Purple_0": "Prophet of Discord",
+    "Weapon_Fists_Purple_1": "Dawnbringer's Glory",
+    "Weapon_Fists_Purple_2": "Pestilence Dream",
+    "Weapon_Fists_Purple_3": "Knuckles of the Massadians",
+    "Weapon_Fists_Purple_4": "Fangs of the Spirits",
+    "Weapon_Fists_Purple_End_Game": "Floating Talon of Archeon",
+    "Weapon_Fists_Purple_End_Game_0": "Conqueror of Black Magic",
+    "Weapon_Fists_Purple_End_Game_1": "Fleshtearer",
+    "Weapon_Fists_Purple_End_Game_2": "Gutripper",
+    "Weapon_Fists_Purple_End_Game_GM2": "Gorethrone",
+    "Weapon_Fists_Purple_End_Game_GM2_0": "Torment's Promise",
+    "Weapon_Fists_Purple_End_Game_GM2_1": "Pestilence's Whisper",
+    "Weapon_Fists_Purple_End_Game_GM3": "Crown of Carnage",
+    "Weapon_Fists_Purple_End_Game_GM3_0": "Solar Sovereign",
+    "Weapon_Fists_Purple_End_Game_GM3_1": "Twilight's Embrace",
+    "Weapon_Fists_Purple_End_Game_GM4": "Duskbringer's Creed",
+    "Weapon_Fists_Purple_End_Game_GM5": "Griefbringer",
+    "Weapon_Fists_Purple_End_Game_GM6": "Bloodmoon Talons",
+    "Weapon_Fractured_Bow_End_Game": "Fractured Bow",
+    "Weapon_Harmoniyan_Bow": "Harmoniyan Bow",
+    "Weapon_Iron_Sword": "Iron Sword",
+    "Weapon_Magery_GM5": "Judgment's Core",
+    "Weapon_Magery_GM6": "Obelisk of the Withered Star",
+    "Weapon_Massadian_Bow_Zone_9": "Massadian Bow",
+    "Weapon_Maul_GM5": "Emberbane Crush",
+    "Weapon_Maul_GM6": "Graveforged Maul",
+    "Weapon_MetalSpear_NoniDaBrave": "Metal Spear",
+    "Weapon_Metal_Hammer": "Metal Hammer",
+    "Weapon_Metal_Polearm": "Metal Polearm",
+    "Weapon_Mire_Bow_Zone_10": "Mire Bow",
+    "Weapon_Myrh_Bow_Zone_3": "Myrh Bow",
+    "Weapon_Necro_Base_10": "Soul Harvester",
+    "Weapon_Necro_Base_11": "Reaper's Embrace",
+    "Weapon_Necro_Base_12": "Dreadscythe",
+    "Weapon_Necro_Base_13": "Oblivion's Edge",
+    "Weapon_Necro_Base_14": "Soulrender",
+    "Weapon_Necro_Base_15": "Corpsebloom",
+    "Weapon_Necro_Base_16": "Bonecarver",
+    "Weapon_Necro_Base_17": "Eclipse Reaver",
+    "Weapon_Necro_Base_18": "Spirit Severance",
+    "Weapon_Necro_Base_19": "Veilripper",
+    "Weapon_Necro_Base_20": "Cryptkeeper's Sorrow",
+    "Weapon_Necro_Base_End_Game_4": "Dirge of the Fallen",
+    "Weapon_Necro_Base_End_Game_5": "Abyssal Harvester",
+    "Weapon_Necro_Base_End_Game_6": "Sorrow's Caress",
+    "Weapon_Necro_Base_End_Game_7": "Shadow's Revelation",
+    "Weapon_Necro_Base_End_Game_8": "Gloom Sickle",
+    "Weapon_Necro_Purple_10": "Phantom Crescent",
+    "Weapon_Necro_Purple_5": "Grave Caller",
+    "Weapon_Necro_Purple_6": "Midnight Sickle",
+    "Weapon_Necro_Purple_7": "Deathwhisper",
+    "Weapon_Necro_Purple_8": "Widow's Wail",
+    "Weapon_Necro_Purple_9": "Void Harvester",
+    "Weapon_Necro_Purple_End_Game_3": "Mournblade of Archeon",
+    "Weapon_Necro_Purple_End_Game_4": "Duskbringer of Archeon",
+    "Weapon_Necro_Purple_End_Game_5": "Soul Siphon",
+    "Weapon_Necro_Purple_End_Game_GM2_2": "Eternal Night",
+    "Weapon_Necro_Purple_End_Game_GM2_3": "Shadowseeker",
+    "Weapon_Necro_Purple_End_Game_GM2_4": "Bonereaper",
+    "Weapon_Necro_Purple_End_Game_GM3_2": "Twilight Harvester",
+    "Weapon_Necro_Purple_End_Game_GM3_3": "Carrion Curve",
+    "Weapon_Necro_Purple_End_Game_GM3_4": "Wraithblade",
+    "Weapon_Necro_Purple_End_Game_GM4_0": "Doom Harvest",
+    "Weapon_Necro_Purple_End_Game_GM5_0": "Souleater's Crescent",
+    "Weapon_Necro_Purple_End_Game_GM6": "Harvester of the Voidborn",
+    "Weapon_One_Handed_GM5": "Obsidian Edge",
+    "Weapon_One_Handed_GM6": "Edge of Eternal Midnight",
+    "Weapon_Polearm_Stance_Base": "Iron Sword",
+    "Weapon_Polearm_Stance_Base_End_Game_1": "Maul of the Druids",
+    "Weapon_Polearm_Stance_Base_End_Game_2": "Doom Hammer",
+    "Weapon_Polearm_Stance_Base_End_Game_4": "Knightfall Hammer",
+    "Weapon_Polearm_Stance_Base_End_Game_5": "Soulkeeper",
+    "Weapon_Polearm_Stance_Base_End_Game_6": "Cyclop Maul",
+    "Weapon_Polearm_Stance_Base_End_Game_7": "GeekyGek's Pokey Hammer of Doom",
+    "Weapon_Polearm_Stance_Base_Epic_End_Game_1": "Worldbreaker",
+    "Weapon_Polearm_Stance_Base_Epic_End_Game_1_GM2_Elven": "Thunderstrike",
+    "Weapon_Polearm_Stance_Base_Epic_End_Game_1_GM2_Elven_0": "Oath of Horrors",
+    "Weapon_Polearm_Stance_Base_Epic_End_Game_1_GM2_Elven_1": "Nethersong",
+    "Weapon_Polearm_Stance_Base_Epic_End_Game_1_GM3": "Infused Titanium Hammer",
+    "Weapon_Polearm_Stance_Base_Epic_End_Game_1_GM4": "Blackout",
+    "Weapon_Polearm_Stance_Base_Epic_End_Game_2": "Conqueror of Black Magic",
+    "Weapon_Polearm_Stance_Base_Epic_End_Game_2_GM3": "Worldcarver",
+    "Weapon_Polearm_Stance_Base_Epic_End_Game_3": "Floating Maul of Archeon",
+    "Weapon_Polearm_Stance_Base_Epic_End_Game_3_GM3": "Hammer of Oblivion",
+    "Weapon_Polearm_Stance_Battle_Staff_Base": "Battle Maul",
+    "Weapon_Polearm_Stance_Maul_Base": "Maul",
+    "Weapon_Polearm_Stance_Maul_Base_Arkavian_Hammer": "Arkavian Hammer",
+    "Weapon_Polearm_Stance_Maul_Base_Seeker_Destroyer": "Seeker n'Destroyer",
+    "Weapon_Polearm_Stance_Maul_Base_Staff_The_Unforgiver": "The Unforgiver",
+    "Weapon_Polearm_Stance_Maul_Base_rarity_magic_only": "Mace",
+    "Weapon_Polearm_Stance_Maul_Base_rarity_normal_only": "Mace",
+    "Weapon_Polearm_Stance_Rune_Staff_Base_Legendary_Zone_9": "Maul of the Massadians",
+    "Weapon_Polearm_Stance_Rune_Staff_Base_zone_9": "Rune Mace",
+    "Weapon_Polearm_Stance_Skull_Staff_Base_Legendary_Zone_10": "Maul of the Spirits",
+    "Weapon_Polearm_Stance_Skull_Staff_Base_zone_10": "Skull Maul",
+    "Weapon_Polearm_Stance_Staff_Base": "Maul",
+    "Weapon_Polearm_Stance_Thunder_Maul_Base": "Thunder Mace",
+    "Weapon_Polearm_Stance_Tribal_Stave_Base": "Tribal Mace",
+    "Weapon_Polearm_Stance_War_Maul_Base": "War Maul",
+    "Weapon_Polearm_Stance_War_Maul_Harmoniyan_Snow_7_Glacier_Breaker": "Glacier Breaker",
+    "Weapon_Rupture_Desolated_Bow": "Desolated Bow",
+    "Weapon_Short_Bow": "Short Bow",
+    "Weapon_Short_Bow_Uniuqe_Silver_Bow_Zone_3": "Silver Bow",
+    "Weapon_Short_Bow_Uniuqe_Silver_Bow_Zone_3B": "Thorns Bow",
+    "Weapon_Spear_GM5": "Netherflame Pike",
+    "Weapon_Spear_GM6": "Lance of the Dying Sun",
+    "Weapon_Spear_Stance_Base": "Spear",
+    "Weapon_Spear_Stance_Base_End_Game_1": "Primal Tharimian Spear",
+    "Weapon_Spear_Stance_Base_End_Game_2": "Ancient Harmoniyal",
+    "Weapon_Spear_Stance_Base_End_Game_4": "Endbringer Spear",
+    "Weapon_Spear_Stance_Base_End_Game_5": "Stardust",
+    "Weapon_Spear_Stance_Base_End_Game_6": "Hope's End",
+    "Weapon_Spear_Stance_Base_Epic_End_Game_1": "Doomshadow",
+    "Weapon_Spear_Stance_Base_Epic_End_Game_1_GM2_Elven": "Bloodlord's Silver Trident",
+    "Weapon_Spear_Stance_Base_Epic_End_Game_1_GM2_Elven_0": "Bloodlord's Silver Trident",
+    "Weapon_Spear_Stance_Base_Epic_End_Game_1_GM2_Elven_1": "Bloodlord's Silver Trident",
+    "Weapon_Spear_Stance_Base_Epic_End_Game_1_GM3": "Bloodlord's Silver Trident",
+    "Weapon_Spear_Stance_Base_Epic_End_Game_1_GM4": "Verdict",
+    "Weapon_Spear_Stance_Base_Epic_End_Game_2": "Spellkeeper",
+    "Weapon_Spear_Stance_Base_Epic_End_Game_2_GM3": "Thundersoul Javelin",
+    "Weapon_Spear_Stance_Base_Epic_End_Game_3": "Floating Spear of Archeon",
+    "Weapon_Spear_Stance_Base_Epic_End_Game_3_GM3": "Gift of Torment",
+    "Weapon_Spear_Stance_Harmoniyan_Polearm_Base": "Harmoniyan Polearm",
+    "Weapon_Spear_Stance_Legendary_Snow_7_Harmoniyan_Spear": "Harmoniyan Spear",
+    "Weapon_Spear_Stance_Mountain_Harpoon": "Mountain Harpoon",
+    "Weapon_Spear_Stance_Pike_Base": "War Spear",
+    "Weapon_Spear_Stance_Spear_Base": "Spear",
+    "Weapon_Spear_Stance_Spear_rarity_magic_only": "Spear",
+    "Weapon_Spear_Stance_Spear_rarity_normal_only": "Spear",
+    "Weapon_Spear_Stance_Trident_Base_Legendary_Zone_9": "Spear of the Ashes",
+    "Weapon_Spear_Stance_Trident_Base_Zone_9": "Trident",
+    "Weapon_Spear_Stance_Unique_The_5th_Horseman": "The 5th Horseman",
+    "Weapon_Spear_Stance_WarSpear": "War Spear",
+    "Weapon_Spear_Stance_War_Spear_Base": "War Spear",
+    "Weapon_Spear_Stance_War_Spear_Base_LORDS_Rare_Slautghered_Ruiner": "Slautghered Ruiner",
+    "Weapon_Spear_Stance_Yari_Base_Legendary_Zone_10": "Hunter of the Wetlands",
+    "Weapon_Spear_Stance_Yari_Base_Zone_10": "Yari",
+    "Weapon_Starfish_Axe": "Starfish Axe",
+    "Weapon_Starting_Bow": "Starting Bow",
+    "Weapon_Starting_Sword": "Starting Sword",
+    "Weapon_Sword_002": "Rapier",
+    "Weapon_Sword_003": "Sword",
+    "Weapon_Sword_Stance_Axe_Base": "Terminus",
+    "Weapon_Sword_Stance_Axe_Base_SHRINE": "Axiom",
+    "Weapon_Sword_Stance_Base": "Iron Sword",
+    "Weapon_Sword_Stance_Ettin_Axe_Base": "Meridian",
+    "Weapon_Sword_Stance_Iron_Star_Base": "Eclipse",
+    "Weapon_Sword_Stance_Mardoth_Arakh": "Sovereign",
+    "Weapon_Sword_Stance_Mardoth_Friend_of_Misery": "Friend of Misery",
+    "Weapon_Sword_Stance_Morning_Star_Base": "Requiem",
+    "Weapon_Sword_Stance_Morning_Star_rarity_magic_only": "Claymore",
+    "Weapon_Sword_Stance_Morning_Star_rarity_normal_only": "Claymore",
+    "Weapon_Sword_Stance_Scimitar_Base": "Scimitar",
+    "Weapon_Sword_Stance_Short_Sword_Base": "Short Sword",
+    "Weapon_Sword_Stance_Short_Sword_Unique_Creeping_Death": "Creeping Death",
+    "Weapon_Sword_Stance_Splinter_Axe": "Nemesis",
+    "Weapon_Sword_Stance_Tiberian_Star": "Harbinger",
+    "Weapon_Sword_Stance_Unique_Master_of_Puppets": "Master of Puppets",
+    "Weapon_Sword_Stance_Unique_Sandman": "The Sandman",
+    "Weapon_Sword_Testing": "Sword",
+    "Weapon_Test_Wand": "Iron Wand",
+    "Weapon_TwoHanded_Stance_Ancient_Sword_Base": "Ancient Axe",
+    "Weapon_TwoHanded_Stance_Base": "Iron Axe",
+    "Weapon_TwoHanded_Stance_Battle_Axe_Base": "Battle Axe",
+    "Weapon_TwoHanded_Stance_Claymore_Base": "Labrys",
+    "Weapon_TwoHanded_Stance_DoubleEdge_Sword_Legendary_Zone_10": "Lost Axe of the Mires",
+    "Weapon_TwoHanded_Stance_Dwarven_Sword_Legendary_Zone_9": "Legend of Dun Tharim",
+    "Weapon_TwoHanded_Stance_Dwarven_Sword_Zone_9": "Dwarven Axe",
+    "Weapon_TwoHanded_Stance_End_Game_1": "Flame of Tundra",
+    "Weapon_TwoHanded_Stance_End_Game_2": "Zelkorian Axe",
+    "Weapon_TwoHanded_Stance_End_Game_4": "Axe of Terror",
+    "Weapon_TwoHanded_Stance_End_Game_5": "Dragonbone Blades",
+    "Weapon_TwoHanded_Stance_End_Game_6": "Epilogue",
+    "Weapon_TwoHanded_Stance_Epic_End_Game_1": "Dhuralian Skull Breaker",
+    "Weapon_TwoHanded_Stance_Epic_End_Game_1_GM2_Elven": "Dawn of the Harvest",
+    "Weapon_TwoHanded_Stance_Epic_End_Game_1_GM2_Elven_0": "Carver of Fools",
+    "Weapon_TwoHanded_Stance_Epic_End_Game_1_GM2_Elven_1": "Carver of Fools",
+    "Weapon_TwoHanded_Stance_Epic_End_Game_1_GM3": "Carver of Fools",
+    "Weapon_TwoHanded_Stance_Epic_End_Game_1_GM4": "Retribution",
+    "Weapon_TwoHanded_Stance_Epic_End_Game_2": "Doomguard",
+    "Weapon_TwoHanded_Stance_Epic_End_Game_2_GM3": "Butcher of the Burning Sun",
+    "Weapon_TwoHanded_Stance_Epic_End_Game_3": "Floating Axe of Archeon",
+    "Weapon_TwoHanded_Stance_Epic_End_Game_3_GM3": "Axe of the Dwarven King",
+    "Weapon_TwoHanded_Stance_Great_Axe_Base": "Great Axe",
+    "Weapon_TwoHanded_Stance_Great_Axe_of_the_Executioner": "Axe of the Executioner",
+    "Weapon_TwoHanded_Stance_Great_Axe_rarity_magic_only": "Great Axe",
+    "Weapon_TwoHanded_Stance_Great_Axe_rarity_normal_only": "Great Axe",
+    "Weapon_TwoHanded_Stance_Great_Sword_Base": "Great Axe",
+    "Weapon_TwoHanded_Stance_Great_Sword_Base_SHRINE": "Giant Axe",
+    "Weapon_TwoHanded_Stance_Sword_of_the_Crusader": "Axe of the Crusader",
+    "Weapon_TwoHanded_Stance_Sword_of_the_forest": "Axe of the Forest",
+    "Weapon_TwoHanded_Stance_Tribal_Axe_Base": "Tribal Axe",
+    "Weapon_TwoHanded_Stance_Unique_2H_Axe_Desert_Harvester_of_Sorrow": "Harvester of Sorrow",
+    "Weapon_TwoHanded_Stance_Unique_2H_Axe_Snow_7_Axe_of_the_Frozen_Throne": "Axe of the Frozen Throne",
+    "Weapon_TwoHanded_Stance_Unique_2H_Sword_Reaper_of_Souls": "Reaper of Souls",
+    "Weapon_TwoHanded_Stance_Wasp_Sword_Zone_10": "Wasp Axe",
+    "Weapon_Two_Handed_GM5": "Hellfire Blades",
+    "Weapon_Two_Handed_GM6": "Soulrender’s Grasp",
+    "Weapon_Wand_Campaign_rarity_magic_only": "Wand",
+    "Weapon_Wand_Campaign_rarity_normal_only": "Wand",
+    "Weapon_Wand_Magery_8_Epic_GM2_Elven": "Moonlight, Core of Secrecy",
+    "Weapon_Wand_Magery_8_Epic_GM2_Elven_0": "Ferallity, Heirloom of Honor",
+    "Weapon_Wand_Magery_8_Epic_GM2_Elven_1": "Crystal of Trembling Hands",
+    "Weapon_Wand_Magery_8_Epic_GM3": "Bloodkeeper",
+    "Weapon_Wand_Magery_8_Epic_GM4": "Token of Regret",
+    "Weapon_Wand_Magery_Campaign_1": "Wand",
+    "Weapon_Wand_Magery_Campaign_2": "Skull Cane",
+    "Weapon_Wand_Magery_Campaign_2_Epic_Warrior": "Fireweaver",
+    "Weapon_Wand_Magery_Campaign_3": "Scepter",
+    "Weapon_Wand_Magery_Campaign_3_Epic_Knights": "Covergence",
+    "Weapon_Wand_Magery_Campaign_4": "Myrh Wand",
+    "Weapon_Wand_Magery_Campaign_4_Epic_Lords": "Bond of Agony",
+    "Weapon_Wand_Magery_Campaign_5": "Harmoniyan Rod",
+    "Weapon_Wand_Magery_Campaign_5_Epic_Kings": "Shadowfeather",
+    "Weapon_Wand_Magery_Campaign_6": "Wand",
+    "Weapon_Wand_Magery_Campaign_6_Epic_Masters": "Edge of Truth",
+    "Weapon_Wand_Magery_Campaign_7": "Light ",
+    "Weapon_Wand_Magery_Campaign_7_Epic_GrandMasters": "Core of Blood",
+    "Weapon_Wand_Magery_Campaign_7_Epic_GrandMasters_0": "Oblivion",
+    "________________________ELVEN________________________": "Mythical Greaves of the Forgotten Templar"
+  },
+  "oaths": {
+    "axe-berserker": "Berserker",
+    "axe-skyblade": "Skyblade",
+    "axe-templar": "Templar",
+    "bow-phantom-ranger": "Phantom Ranger",
+    "bow-void-archer": "Void Archer",
+    "bow-windrunner": "Windrunner",
+    "fists-juggernaut": "Juggernaut",
+    "fists-soul-fist": "Soul Fist",
+    "fists-zen-master": "Zen Master",
+    "magery-dark-mage": "Dark Mage",
+    "magery-pyromancer": "Pyromancer",
+    "magery-starcaller": "Starcaller",
+    "mauls-earthbreaker": "Earthbreaker",
+    "mauls-guardian": "Guardian",
+    "mauls-stormcaller": "Stormcaller",
+    "scythe-abomination-master": "Abomination Master",
+    "scythe-bonecaller": "Bonecaller",
+    "scythe-lich-lord": "Lich Lord",
+    "spear-phalanx": "Phalanx",
+    "spear-skirmisher": "Skirmisher",
+    "spear-tempest": "Tempest",
+    "sword-blademaster": "Blademaster",
+    "sword-bloodblade": "Bloodblade",
+    "sword-shadowblade": "Shadowblade"
+  },
+  "races": {
+    "Dwarf": "Dwarf",
+    "Human": "Human",
+    "Orc": "Orc",
+    "Undead": "Graveborn"
+  },
+  "sigilModifiers": {
+    "EasyRPG.Attributes.Abilities.ArcaneApocalypse.Modifier.AdditionalExplosions": "Arcane Apocalypse: Each explosion leaves a black hole that damages enemies over time.",
+    "EasyRPG.Attributes.Abilities.ArcaneApocalypse.Modifier.AftermathExplosion": "Arcane Apocalypse: 15% chance to explode a second time, and 5% chance to explode a third time.",
+    "EasyRPG.Attributes.Abilities.ArcaneApocalypse.Modifier.BuffStack": "Arcane Apocalypse: Explosions are 30% larger, and each hit has a 10% chance to grant +2% arcane damage, stacking up to 75.",
+    "EasyRPG.Attributes.Abilities.ArcaneCrackedSeed.Modifier.Darts": "Kraken Seed: The seed shoots 3 tentacle darts.",
+    "EasyRPG.Attributes.Abilities.ArcaneCrackedSeed.Modifier.ExtraTime": "Kraken Seed: Tentacles strike one more time.",
+    "EasyRPG.Attributes.Abilities.ArcaneCrackedSeed.Modifier.Flowers": "Kraken Seed: Stepping on a seed turns it into a Dark Kraken flower that strikes 8 times.",
+    "EasyRPG.Attributes.Abilities.ArcaneCrackedSeed.Modifier.TentacleExplosion": "Kraken Seed: Stepping on a seed hurls a tentacle that explodes on impact for 20% damage.",
+    "EasyRPG.Attributes.Abilities.ArcaneOrb.Modifier.AdditionalOrbs": "Arcane Orb: One more orb for each level. The nova hits 20% harder for each level.",
+    "EasyRPG.Attributes.Abilities.ArcaneOrb.Modifier.ChaosOrb": "Arcane Orb: Your orbs and the nova hit 10% harder for each level.",
+    "EasyRPG.Attributes.Abilities.ArcaneOrb.Modifier.SpawnOnHit": "Arcane Orb: When your orbs come home they meet in one arcane nova around you: 9 hits of 100% damage, 40% more for each level. Every orb you catch makes it wider.",
+    "EasyRPG.Attributes.Abilities.ArcaneTotem.Modifier.AdditionalFlames": "Arcane Totems: Totems fire an additional arcane flame.",
+    "EasyRPG.Attributes.Abilities.ArcaneTotem.Modifier.ArcaneExplosion": "Arcane Totems: Totems have a 10% chance to explode, dealing 140% damage.",
+    "EasyRPG.Attributes.Abilities.ArcaneTotem.Modifier.ExtraTotem": "Arcane Totems: Summon an additional totem.",
+    "EasyRPG.Attributes.Abilities.BloodDragons.Modifier.BonusSizeDamage": "Blood Dragons: The first dragon grows 25% larger.",
+    "EasyRPG.Attributes.Abilities.BloodDragons.Modifier.ExplosionChance": "Blood Dragons: Dragons have a 25% chance to explode in a Dragon Burst.",
+    "EasyRPG.Attributes.Abilities.BloodDragons.Modifier.SpawnOnHit": "Blood Dragons: Dragons turn toward you and deal up to 25% more damage to enemies near you.",
+    "EasyRPG.Attributes.Abilities.BurningShield.Modifier.BruningDragonsRadius": "Burning Shield: Fire swords surround your shield, making it 33% larger and 10% stronger.",
+    "EasyRPG.Attributes.Abilities.BurningShield.Modifier.LegendaryShield": "Burning Shield: Grants a Blessing of +1% fire damage and +1% armor, stacking up to 75.",
+    "EasyRPG.Attributes.Abilities.BurningShield.Modifier.StackBuff": "Burning Shield: When the shield fades, it leaves burning ground that explodes for 40% damage.",
+    "EasyRPG.Attributes.Abilities.CarnageOfFire.Modifier.LavaSpike": "Carnage of Fire: Strikes fall on nearby enemies and deal 25% more damage.",
+    "EasyRPG.Attributes.Abilities.CarnageOfFire.Modifier.Radius": "Carnage of Fire: Strikes are 33% larger, and the scorching fire burns longer.",
+    "EasyRPG.Attributes.Abilities.CarnageOfFire.Modifier.Scortch": "Carnage of Fire: The last strike leaves scorching fire that burns enemies for 40% damage.",
+    "EasyRPG.Attributes.Abilities.CarnageOfFire.Modifier.SpawnOnTargets": "Carnage of Fire: Now spawns on enemies.",
+    "EasyRPG.Attributes.Abilities.ChainLightning.Modifier.AdditionalJumps": "Chain Lightning: The lightning jumps to 2 more enemies.",
+    "EasyRPG.Attributes.Abilities.ChainLightning.Modifier.BonusDamage": "Chain Lightning: Each jump deals 5% more damage than the last.",
+    "EasyRPG.Attributes.Abilities.ChainLightning.Modifier.Overload": "Chain Lightning: Each jump also calls a lightning bolt from the sky for 35% damage.",
+    "EasyRPG.Attributes.Abilities.DelusionOfZelkors.Modifier.AdditionalCasts": "Delusion of Zelkors: Each mage casts one more time.",
+    "EasyRPG.Attributes.Abilities.DelusionOfZelkors.Modifier.AdditionalMages": "Delusion of Zelkors: Summon an additional mage.",
+    "EasyRPG.Attributes.Abilities.DelusionOfZelkors.Modifier.FireSpikeTicks": "Delusion of Zelkors: Mage strikes raise fire spikes that deal 50% damage, more for every mage on the field.",
+    "EasyRPG.Attributes.Abilities.DragonFlame.Modifier.AdditionalFlame": "Dragon Flame: The dragon breathes more flames, dealing 25% more damage.",
+    "EasyRPG.Attributes.Abilities.DragonFlame.Modifier.BonusRadius": "Dragon Flame: The breath covers 40% more ground and has a 33% chance to deal 40% more damage.",
+    "EasyRPG.Attributes.Abilities.DragonFlame.Modifier.BonusTickTime": "Dragon Flame: The dragon breathes fire for 1 second longer.",
+    "EasyRPG.Attributes.Abilities.ElectricDragons.Modifier.AdditionalDragons": "Electric Dragons: Summon an additional dragon, and every dragon strikes a 50% larger area.",
+    "EasyRPG.Attributes.Abilities.ElectricDragons.Modifier.BonusDamage": "Electric Dragons: Each dragon makes the others deal 5% more damage.",
+    "EasyRPG.Attributes.Abilities.ElectricDragons.Modifier.ElectricMeteors": "Electric Dragons: Dragons have a 30% chance to hurl a burst of electric meteors for 15% damage.",
+    "EasyRPG.Attributes.Abilities.EnemyDeath.Modifier.ArcaneSpikeTicks": "Death Blade: When the blade fades, it hurls an arcane spike that grows stronger the longer the blade lasted.",
+    "EasyRPG.Attributes.Abilities.EnemyDeath.Modifier.LifetimeBuff": "Death Blade: The blade lasts 1 second longer.",
+    "EasyRPG.Attributes.Abilities.EnemyDeath.Modifier.VesselBuff": "Death Blade: A smaller blade circles the Death Blade, dealing 30% damage.",
+    "EasyRPG.Attributes.Abilities.EyeOfTheStorm.Modifier.Cloud": "Eye of the Storm: The storm sends out a wandering cloud that deals 25% damage.",
+    "EasyRPG.Attributes.Abilities.EyeOfTheStorm.Modifier.Radius": "Eye of the Storm: The storm grows 57% larger.",
+    "EasyRPG.Attributes.Abilities.EyeOfTheStorm.Modifier.Ticks": "Eye of the Storm: The storm strikes one more time and deals 10% more damage.",
+    "EasyRPG.Attributes.Abilities.FerocityOfWolves.Modifier.AdditionalWolves": "Ferocity of Wolves: Your wolves leap one more time.",
+    "EasyRPG.Attributes.Abilities.FerocityOfWolves.Modifier.Bats": "Ferocity of Wolves: One of your wolves becomes an Electric Bat that leaps twice as often.",
+    "EasyRPG.Attributes.Abilities.FerocityOfWolves.Modifier.BearsDamageBonus": "Ferocity of Wolves: Your wolves deal 10% more damage with each leap.",
+    "EasyRPG.Attributes.Abilities.FieryTotem.Modifier.DamageBonus": "Fiery Totems: Totems you set off deal 25% more damage for each Fiery Totem on the battlefield.",
+    "EasyRPG.Attributes.Abilities.FieryTotem.Modifier.ExplodeOnOverlap": "Fiery Totems: Walking into a totem sets off all your totems, and blasts that hit nothing release Ember Ghosts that hunt enemies.",
+    "EasyRPG.Attributes.Abilities.FieryTotem.Modifier.FireVortex": "Fiery Totems: Totems you set off leave a fire vortex that deals 15% damage.",
+    "EasyRPG.Attributes.Abilities.FieryTotem.Modifier.FireWall": "Fiery Totems: A ring of fire follows you, burning nearby enemies for 5% damage.",
+    "EasyRPG.Attributes.Abilities.FireAtom.Modifier.ChargeLonger": "Fire Orbs: Orbs charge longer, hitting more often and growing stronger with every hit.",
+    "EasyRPG.Attributes.Abilities.FireAtom.Modifier.Explode": "Fire Orbs: When an orb finishes, it explodes for 10% of the damage it dealt, more the longer it charged.",
+    "EasyRPG.Attributes.Abilities.FireAtom.Modifier.MiniOrbs": "Fire Orbs: Each orb launches 2 mini orbs at enemies for 15% damage.",
+    "EasyRPG.Attributes.Abilities.FireBeam.Modifier.AdditionalBeam": "Fire Beam: Fire an additional beam.",
+    "EasyRPG.Attributes.Abilities.FireBeam.Modifier.ExpandedBeam": "Fire Beam: Beams widen at the end, hitting more often and dealing 15% more damage.",
+    "EasyRPG.Attributes.Abilities.FireBeam.Modifier.Ring": "Fire Beam: Each beam sends out a ring of fire that deals 15% damage.",
+    "EasyRPG.Attributes.Abilities.FlameShowerMeteor.Modifier.Damage": "Rain of Flames: Meteors deal 10% more damage.",
+    "EasyRPG.Attributes.Abilities.FlameShowerMeteor.Modifier.LavaRainTicks": "Rain of Flames: Call down an additional meteor.",
+    "EasyRPG.Attributes.Abilities.FlameShowerMeteor.Modifier.Ticks": "Rain of Flames: Meteors leave pools of lava that keep burning enemies.",
+    "EasyRPG.Attributes.Abilities.LightningPlasma.Modifier.AdditionalBeam": "Lightning Plasma: Fire an additional beam.",
+    "EasyRPG.Attributes.Abilities.LightningPlasma.Modifier.GrowLarger": "Lightning Plasma: The beam reaches 20% farther, attacks 13% faster and strikes one more time.",
+    "EasyRPG.Attributes.Abilities.LightningPlasma.Modifier.Ticks": "Lightning Plasma: The beam strikes one more time and deals 10% more damage.",
+    "EasyRPG.Attributes.Abilities.LightningTotem.Modifier.AdditionalStrike": "Lightning Totems: Totems call an additional lightning bolt.",
+    "EasyRPG.Attributes.Abilities.LightningTotem.Modifier.LargerRadius": "Lightning Totems: Totems reach 40% farther.",
+    "EasyRPG.Attributes.Abilities.LightningTotem.Modifier.TimedExplosions": "Lightning Totems: Totems strike 2 more times and have a 50% chance to pulse with electricity for 150% damage.",
+    "EasyRPG.Attributes.Abilities.PoisonCloud.Modifier.Lifetime": "Toxicity: Pools last 1 second longer.",
+    "EasyRPG.Attributes.Abilities.PoisonCloud.Modifier.Radius": "Toxicity: Pools grow 25% larger and deal 25% more damage.",
+    "EasyRPG.Attributes.Abilities.PoisonCloud.Modifier.ToxicProjectile": "Toxicity: Pools have a 25% chance to hurl a toxic projectile that makes another pool.",
+    "EasyRPG.Attributes.Abilities.Spark.Modifier.AdditionalJumps": "Spark: Each spark jumps one more time.",
+    "EasyRPG.Attributes.Abilities.Spark.Modifier.PlasmaSphere": "Spark: Sparks have a 33% chance to leave a plasma sphere that explodes after 2 seconds for 25% damage.",
+    "EasyRPG.Attributes.Abilities.Spark.Modifier.Split": "Spark: Sparks have a 50% chance to split into another spark.",
+    "EasyRPG.Attributes.Abilities.SpinningBlade.Modifier.DamageBonus": "Spinning Blade: Spawn an additional axe; your blades cover more ground and deal 5% more damage.",
+    "EasyRPG.Attributes.Abilities.SpinningBlade.Modifier.ElementalDamage": "Spinning Blade: Another blade spins elsewhere on the battlefield, dealing 10% damage.",
+    "EasyRPG.Attributes.Abilities.SpinningBlade.Modifier.Shurikans": "Spinning Blade: Throw a shuriken for 5% damage. Each shuriken makes your blades 5% stronger.",
+    "EasyRPG.Attributes.Abilities.StarBlades.Modifier.AdditionalBlades": "Starblades: An additional blade falls on an enemy for 25% damage.",
+    "EasyRPG.Attributes.Abilities.StarBlades.Modifier.DamageBonusFirst": "Starblades: All blades deal 15% more damage for each extra blade.",
+    "EasyRPG.Attributes.Abilities.StarBlades.Modifier.KunamiDaggers": "Starblades: Each blade has a 15% chance to fall twice.",
+    "EasyRPG.Attributes.Abilities.StaticCharge.Modifier.AdditionalCharges": "Static Charge: Strikes one more time, dealing 1% more damage for every enemy in range.",
+    "EasyRPG.Attributes.Abilities.StaticCharge.Modifier.ExplodeChargeBuff": "Static Charge: Each shock grants +1% lightning damage, up to 100. At 100, every shock calls down a thunder strike.",
+    "EasyRPG.Attributes.Abilities.StaticCharge.Modifier.Radius": "Static Charge: The charge reaches 30% farther.",
+    "EasyRPG.Attributes.Abilities.Vortex.Modifier.MiniTornados": "Vortex: Each vortex spawns 2 small vortexes that deal 10% damage.",
+    "EasyRPG.Attributes.Abilities.Vortex.Modifier.StackBuff": "Vortex: Each vortex gives you 5% more damage, and colliding vortexes grant +4% lightning damage.",
+    "EasyRPG.Attributes.Abilities.Vortex.Modifier.Tornados": "Vortex: Colliding vortexes call a thunderstorm that deals 15% damage."
+  },
+  "sigils": {
+    "ArcaneApocalypse": "Arcane Apocalypse",
+    "ArcaneOrb": "Arcane Orb",
+    "ArcaneSeed": "Kraken Seed",
+    "ArcaneTotem": "Arcane Totem",
+    "BloodDragons": "Blood Dragons",
+    "BurningShield": "Burning Shield",
+    "CarnageOfFire": "Carnage Of Fire damage",
+    "ChainLightning": "Chain Lightning",
+    "DeathBlades": "Death Blade",
+    "DelusionOfZelkors": "Delusion of Zelkors",
+    "DragonFlame": "Dragon Flame",
+    "ElectricDragons": "Electric Dragons",
+    "EyeOfTheStorm": "Eye of the Storm",
+    "FerocityOfWolves": "Ferocity of Wolves",
+    "FieryTotem": "Fiery Totem damage",
+    "FireAtom": "Fire Orb",
+    "FireBeam": "Fire Beam",
+    "LightningPlasma": "Lightning Plasma",
+    "LightningTotem": "Lightning Totem",
+    "RainOfFlames": "Rain of Flames damage",
+    "Spark": "Spark",
+    "SpinnigBlade": "Spinning Blade",
+    "StarBlades": "Starblades",
+    "StaticCharge": "Static Charge",
+    "Toxicity": "Toxicity",
+    "Vortex": "Vortex"
+  }
+}

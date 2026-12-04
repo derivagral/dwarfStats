@@ -231,6 +231,7 @@ export function readCurrentSave(bytes) {
   return {
     name: readString(data.get('playerName')),
     level: readInt(data.get('Level')) ?? readInt(data.get('level')),
+    investedAttributes: list(data.get('Attributes'), attribute),
     race: customization && enumName(fields(customization.value).get('Race')),
     oaths: stanceOaths(session.get('StanceOaths')),
     cards: list(data.get('CharacterSkills'), ruptureCard, 10000).filter(Boolean),

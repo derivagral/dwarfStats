@@ -3,14 +3,15 @@ import { decodeCompactBuild, encodeCompactBuild } from './compactBuild.js';
 const MAX_TOKEN_LENGTH = 20000;
 const MAX_BUILD_BYTES = 128 * 1024;
 const HASH_PREFIX = '#build=';
-const COMPACT_PREFIX = '2.';
+const LEGACY_COMPACT_PREFIX = '2.';
+const COMPACT_PREFIX = '3.';
 
 const isString = (value) => typeof value === 'string' && value.length <= 300;
 const isCount = (value) => Number.isSafeInteger(value) && value >= 0;
 const isList = (value, check) => Array.isArray(value) && value.length <= 64 && value.every(check);
 const isRoll = (value) => Array.isArray(value) && value.length === 2 &&
   isString(value[0]) && Number.isFinite(value[1]);
-const isFossilBar = (entry) => isRoll(entry) && entry[1] >= 0 && entry[1] <= Number.MAX_SAFE_INTEGER;
+const isNonnegativeRoll = (entry) => isRoll(entry) && entry[1] >= 0 && entry[1] <= Number.MAX_SAFE_INTEGER;
 const isCard = (entry) => Array.isArray(entry) && entry.length === 2 &&
   isString(entry[0]) && isCount(entry[1]) && entry[1] > 0 && entry[1] <= 0x7fffffff;
 
@@ -24,7 +25,7 @@ function isItem(item) {
   return item && isString(item.slot) && isString(item.row) && isString(item.name) &&
     isString(item.rarity) && isCount(item.tier) && isList(item.rolls, isRoll) &&
     isList(item.anvil, isRoll) && isList(item.lucky, isString) && isList(item.sockets, isString) &&
-    (item.fossilXp === undefined || isList(item.fossilXp, isFossilBar)) &&
+    (item.fossilXp === undefined || isList(item.fossilXp, isNonnegativeRoll)) &&
     (item.forged === undefined || (item.forged && isString(item.forged.stat) &&
       Number.isFinite(item.forged.amount) && isCount(item.forged.level)));
 }
@@ -32,6 +33,7 @@ function isItem(item) {
 function assertBuild(build) {
   if (build?.v !== 1 || !isString(build.name) || !isCount(build.level) || !isList(build.gear, isItem) ||
       [build.race, build.weapon, build.oath, build.wildCard].some((value) => value !== undefined && !isString(value)) ||
+      (build.investedAttributes !== undefined && !isList(build.investedAttributes, isNonnegativeRoll)) ||
       (build.cards !== undefined && !isList(build.cards, isCard)) ||
       (build.sigils !== undefined && (!build.sigils || typeof build.sigils !== 'object' ||
         Array.isArray(build.sigils) || !isSigil(build.sigils.primary) || !isSigil(build.sigils.secondary)))) {
@@ -53,8 +55,9 @@ export async function buildHash(build) {
 
 export async function buildFromHash(hash) {
   const token = hash.slice(HASH_PREFIX.length);
-  const compact = token.startsWith(COMPACT_PREFIX);
-  const payload = compact ? token.slice(COMPACT_PREFIX.length) : token;
+  const withCatalog = token.startsWith(COMPACT_PREFIX);
+  const compact = withCatalog || token.startsWith(LEGACY_COMPACT_PREFIX);
+  const payload = token.slice(withCatalog ? COMPACT_PREFIX.length : compact ? LEGACY_COMPACT_PREFIX.length : 0);
   if (!hash.startsWith(HASH_PREFIX) || token.length > MAX_TOKEN_LENGTH || !/^[A-Za-z0-9_-]+$/.test(payload)) {
     throw new Error('This build link is invalid or uses an unsupported version.');
   }
@@ -76,7 +79,7 @@ export async function buildFromHash(hash) {
     stream.releaseLock();
   }
   const decoded = JSON.parse(json + decoder.decode());
-  const build = compact ? decodeCompactBuild(decoded) : decoded;
+  const build = compact ? decodeCompactBuild(decoded, withCatalog) : decoded;
   assertBuild(build);
   return build;
 }

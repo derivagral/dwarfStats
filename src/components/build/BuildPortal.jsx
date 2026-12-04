@@ -5,6 +5,7 @@ import { buildFromHash, buildHash } from '../../utils/buildLink.js';
 import { readCurrentSave } from '../../utils/currentSave.js';
 import { parseShareFromHash } from '../../utils/shareUrl.js';
 import { GearCard } from './GearCard.jsx';
+import { InvestedAttributes } from './InvestedAttributes.jsx';
 import { RuptureCards } from './RuptureCards.jsx';
 import { SigilCards } from './SigilCards.jsx';
 
@@ -141,6 +142,7 @@ export default function BuildPortal() {
             </section>
             {share.message && <p className="share-feedback" role="status">{share.message}</p>}
             {share.url && <input className="share-url" aria-label="Build URL" value={share.url} readOnly autoFocus onFocus={(event) => event.target.select()} />}
+            {build.investedAttributes && <InvestedAttributes attributes={build.investedAttributes} />}
             {build.sigils && <SigilCards sigils={build.sigils} />}
             <section className="equipment-section" aria-labelledby="equipment-title">
               <h2 id="equipment-title">Equipment</h2>
@@ -174,7 +176,7 @@ export default function BuildPortal() {
               <span className="muted">or drop a .sav file here</span>
             </div>
             <p className="save-location">Windows save folder <code>{SAVE_FOLDER}</code></p>
-            <p className="privacy-note">Saves are read in your browser. Build links include your gear, sigils, and learned cards.</p>
+            <p className="privacy-note">Saves are read in your browser. Build links include your invested attributes, gear, sigils, and learned cards.</p>
           </section>
         )}
       </main>

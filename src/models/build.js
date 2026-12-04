@@ -69,6 +69,8 @@ export function createBuild(save) {
     v: 1,
     name: save.name || '',
     level: save.level ?? 0,
+    investedAttributes: savedRolls(save.investedAttributes ?? [])
+      .filter(([, points]) => points > 0 && points <= Number.MAX_SAFE_INTEGER),
     ...(save.race && save.race !== 'None' && { race: save.race }),
     ...(family && { weapon: family[2] }),
     ...(oath && { oath: oath.id }),

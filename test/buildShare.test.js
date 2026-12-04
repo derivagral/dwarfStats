@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { gzipSync } from 'node:zlib';
+import { deflateSync, gzipSync, inflateSync } from 'node:zlib';
 import { createBuild } from '../src/models/build.js';
 import { fossilProgress } from '../src/models/fossil.js';
 import { deepRuneEffects } from '../src/models/runeEffects.js';
@@ -99,6 +99,11 @@ function fixture(saveClass = '/Game/DwarvenRealms/Core/Save/BP_GameSave_Session.
     string('++UE5+Release-5.8'), number(3), number(0), string(saveClass), Buffer.alloc(1),
     props(property('PlayerData', struct('_DR_SaveData_Player', 'DwarvenRealms'), props(
       str('playerName', 'Förja ⛏', true), int('Level', 99),
+      collection('Attributes', attributeType,
+        attribute('EasyRPG.Attributes.Characteristics.Luck', 538),
+        attribute('EasyRPG.Attributes.Characteristics.Stamina', 4),
+        attribute('EasyRPG.Attributes.Characteristics.Strength', 0),
+      ),
       property('CustomizationData', struct('_DR_CharacterCustomizationSettings', 'DwarvenRealms'),
         props(enumeration('Race', 'E_DR_CharacterRace', 'E_DR_CharacterRace::Dwarf'))),
       collection('InventoryItems', itemType, item('Private_Inventory_Item')),
@@ -155,7 +160,14 @@ describe('current character build sharing', () => {
       sockets: ['Rune_Iron', ''],
     });
     const hash = await buildHash(build);
-    expect(hash).toMatch(/^#build=2\.[A-Za-z0-9_-]+$/);
+    expect(hash).toMatch(/^#build=3\.[A-Za-z0-9_-]+$/);
+    const [name, , race, weapon, oath, gear, sigils, cards, wildCard] = JSON.parse(
+      inflateSync(Buffer.from(hash.slice('#build=3.'.length), 'base64url')).toString('utf8'),
+    );
+    expect(name).toBe(build.name);
+    expect([race, weapon, oath, gear[0][1], gear[1][3], gear[1][8][0],
+      sigils[0][0], sigils[0][1], cards[0][0], wildCard]).toEqual(Array(10).fill(expect.any(Number)));
+    expect(gear[1][1]).toBe('Jewelry_Ring_Test');
     const decoded = await buildFromHash(hash);
     expect(decoded).toEqual(build);
     expect(JSON.stringify(decoded)).not.toContain('Private_Inventory_Item');
@@ -175,6 +187,23 @@ describe('current character build sharing', () => {
     expect(bars.at(-1)).toMatchObject({ xpIntoLevel: 25, xpForNextLevel: 101 });
     expect(fossilProgress([['Attributes.Base.Damage%', 6]]).bars[0]).toMatchObject({ level: 3, xpIntoLevel: 0 });
     expect(fossilProgress([])).toEqual({ totalLevel: 0, bars: [] });
+  });
+
+  it('shares invested attribute points, preserving the distinction between zero and older links', async () => {
+    const build = createBuild(readCurrentSave(fixture()));
+    expect(build.investedAttributes).toEqual([
+      ['Attributes.Characteristics.Luck', 538],
+      ['Attributes.Characteristics.Stamina', 4],
+    ]);
+    const hash = await buildHash(build);
+    const compact = JSON.parse(inflateSync(Buffer.from(hash.slice('#build=3.'.length), 'base64url')).toString('utf8'));
+    expect(compact.pop()).toEqual([[expect.any(Number), 538], [expect.any(Number), 4]]);
+    await expect(buildFromHash(hash)).resolves.toEqual(build);
+
+    const earlierLink = '#build=3.' + deflateSync(JSON.stringify(compact)).toString('base64url');
+    expect(await buildFromHash(earlierLink)).not.toHaveProperty('investedAttributes');
+    const noInvestment = { ...build, investedAttributes: [] };
+    await expect(buildFromHash(await buildHash(noInvestment))).resolves.toEqual(noInvestment);
   });
 
   it('shares learned Rupture Cards and applies Wild Card only to its held Rare', async () => {
@@ -204,6 +233,7 @@ describe('current character build sharing', () => {
 
   it('still reads earlier build links without sigil data', async () => {
     const build = createBuild(readCurrentSave(fixture()));
+    delete build.investedAttributes;
     delete build.sigils;
     delete build.cards;
     delete build.wildCard;
@@ -214,6 +244,24 @@ describe('current character build sharing', () => {
     const shorter = await buildHash(decoded);
     expect(shorter.length).toBeLessThan(oldLink.length);
     await expect(buildFromHash(shorter)).resolves.toEqual(build);
+  });
+
+  it('opens the previous compact format and copies it with catalog IDs', async () => {
+    const compact = [
+      'Förja ⛏', 99, 'Dwarf', 'Spear', 'spear-phalanx',
+      [[7, 'Jewelry_Ring_Test', 'Twinned Ring', 'Flawless', 18, [[0, 25], ['2:Armor', 10]],
+        [[0, 4]], [0], ['Rune_Iron', '']]],
+      [['ElectricDragons', additionalDragons, 3]], [['L-WILD', 1], ['R-PREY', 2]], 'R-PREY',
+    ];
+    const oldLink = '#build=2.' + deflateSync(JSON.stringify(compact)).toString('base64url');
+    const build = await buildFromHash(oldLink);
+    expect(build.gear[0]).toMatchObject({
+      slot: 'ring-1', rolls: [['Attributes.Base.Armor', 25], ['Attributes.Base.Armor', 10]], sockets: ['Rune_Iron', ''],
+    });
+    expect(build.sigils.primary).toEqual({ id: 'ElectricDragons', modifier: additionalDragons, rank: 3 });
+    const link = await buildHash(build);
+    expect(link).toMatch(/^#build=3\./);
+    await expect(buildFromHash(link)).resolves.toEqual(build);
   });
 
   it('round-trips exact rolls and unmapped item identifiers in compact links', async () => {
@@ -235,6 +283,8 @@ describe('current character build sharing', () => {
     expect(() => readCurrentSave(fixture('/Game/DwarvenRealms/WorldSave'))).toThrow(/character save/);
     await expect(buildFromHash('#build=garbage')).rejects.toThrow();
     await expect(buildFromHash('#build=' + 'x'.repeat(20001))).rejects.toThrow();
+    const badCatalogId = deflateSync(JSON.stringify(['Test', 1, 999999, null, null, []])).toString('base64url');
+    await expect(buildFromHash('#build=3.' + badCatalogId)).rejects.toThrow(/unknown build catalog ID/i);
     await expect(buildHash({ v: 2 })).rejects.toThrow(/unsupported version/);
   });
 });

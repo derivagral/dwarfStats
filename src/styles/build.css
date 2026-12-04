@@ -81,8 +81,12 @@ h3 { font-size: 1.36rem; line-height: 1.16; overflow-wrap: anywhere; }
 .build-meta { margin-top: .7rem; color: var(--quiet); display: flex; flex-wrap: wrap; gap: .7rem; }
 .build-meta span + span::before { content: '·'; margin-right: .7rem; }
 .section-jump { padding: 0; border: 0; background: none; color: var(--gold); text-decoration: underline; text-underline-offset: .15em; cursor: pointer; }
-.equipment-section, .sigils-section, .cards-section { margin-top: 2rem; }
-.equipment-section h2, .sigils-section h2, .cards-section h2 { margin-bottom: .9rem; }
+.equipment-section, .sigils-section, .cards-section, .attributes-section { margin-top: 2rem; }
+.equipment-section h2, .sigils-section h2, .cards-section h2, .attributes-section h2 { margin-bottom: .9rem; }
+.attribute-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 10rem), 1fr)); gap: .55rem; margin: 0; }
+.attribute-grid > div { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .3rem .75rem; border: 1px solid var(--line); border-radius: 7px; padding: .55rem .75rem; background: #24241e; }
+.attribute-grid dt { overflow-wrap: anywhere; }
+.attribute-grid dd { margin: 0; color: var(--gold); font-variant-numeric: tabular-nums; }
 .cards-summary { display: flex; flex-wrap: wrap; gap: .35rem 1rem; margin-bottom: .9rem; }
 .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20.5rem), 1fr)); align-items: start; gap: .9rem; }
 .rupture-card { border: 1px solid var(--line); border-top: 2px solid var(--line); border-radius: 7px; background: #24241e; padding: .85rem 1rem; }

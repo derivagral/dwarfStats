@@ -1,6 +1,7 @@
 """Build the portal's English labels from the current game's extracted files.
 
 Usage: python extraction/generate-build-catalog.py <unpacked Content directory> <game shipping executable>
+       python extraction/generate-build-catalog.py --share-ids
 """
 import json
 import re
@@ -202,7 +203,27 @@ def catalog(content, game_exe):
             "sigils": sigils, "sigilModifiers": modifiers, "deepRuneUpgrades": rune_upgrades}
 
 
+def update_share_ids(data, output):
+    # Existing positions are part of published links, including retired keys.
+    ids = json.loads(output.read_text(encoding="utf-8")) if output.exists() else []
+    known = set(ids)
+    groups = ("attributes", "sigilModifiers", "cards", "sigils", "races", "oaths", "items")
+    enums = ("Axe", "Bow", "Fists", "Maul", "Scythe", "Spear", "Sword", "Wand",
+             "Normal", "Legendary", "Flawless", "Unique")
+    for entries in (enums, *(sorted(data[group]) for group in groups)):
+        for key in entries:
+            if key not in known:
+                known.add(key)
+                ids.append(key)
+    output.write_text(json.dumps(ids, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
 if __name__ == "__main__":
-    output = Path(__file__).resolve().parents[1] / "src/data/buildCatalog.generated.json"
-    output.write_text(json.dumps(catalog(Path(sys.argv[1]), Path(sys.argv[2])), ensure_ascii=False, indent=2, sort_keys=True) + "\n",
-                      encoding="utf-8")
+    data_dir = Path(__file__).resolve().parents[1] / "src/data"
+    output = data_dir / "buildCatalog.generated.json"
+    if sys.argv[1:] == ["--share-ids"]:
+        data = json.loads(output.read_text(encoding="utf-8"))
+    else:
+        data = catalog(Path(sys.argv[1]), Path(sys.argv[2]))
+        output.write_text(json.dumps(data, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    update_share_ids(data, data_dir / "buildShareIds.generated.json")

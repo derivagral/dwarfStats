@@ -1,9 +1,9 @@
 # Dwarf Stats
 
 Dwarf Stats is a build sharer for Dwarven Realms. Open a current character save
-to see race, weapon, oath, both selected sigils and their modifiers, equipped
-gear, affixes, anvil gains, and socketed runes. **Copy build link** gives you
-a URL that opens the same build on the static site.
+to see race, weapon, oath, invested attributes, both selected sigils and their
+modifiers, equipped gear, affixes, anvil gains, and socketed runes.
+**Copy build link** gives you a URL that opens the same build on the static site.
 
 Equipped fossils show their total level, each leveled stat's bonus, and progress
 toward the next level. The link carries the fossil's saved XP by stat.
@@ -20,15 +20,18 @@ selections alongside the equipped gear.
    on Windows.
 2. Review the build and select **Copy build link**.
 
-**Copy build link** uses the compact format when opened from an older link too.
+**Copy build link** uses the latest compact format when opened from an older
+link too. Known game identifiers use catalog IDs. Identifiers from newer game
+updates can still be shared as text.
 
 The importer reads saves in the browser. The link stores the character name,
 level, race, equipped weapon type, its oath and sigil picks, and an equipment
 snapshot in a compressed URL fragment. The recipient only needs the link. Character IDs,
 inventory, stash contents, and world data are excluded. The importer targets
-the reworked Dwarven Realms save format. Reimport the save to add sigils to
-an older build link. Deep-only socket setups show the marked upgrade on the
-main sigil and Hearth's contribution to the chosen modifier.
+the reworked Dwarven Realms save format. Reimport the save to add invested
+attributes or sigils to a build link created before those features. Deep-only
+socket setups show the marked upgrade on the main sigil and Hearth's
+contribution to the chosen modifier.
 
 ## Run locally
 
@@ -68,5 +71,8 @@ ProjectAlpha/Content directory and the matching shipping executable.
 python extraction/generate-build-catalog.py "path/to/extracted/ProjectAlpha/Content" "path/to/ProjectAlpha/Binaries/Win64/ProjectAlpha-Win64-Shipping.exe"
 ~~~
 
-Commit the generated src/data/buildCatalog.generated.json. Keep raw saves and
-extracted game packages outside the repository.
+Commit `src/data/buildCatalog.generated.json` and `src/data/buildShareIds.generated.json`.
+The share ID list is append-only because existing links use its positions.
+The generator preserves retired IDs and appends new ones. To update the IDs
+from the checked-in catalog, run `python extraction/generate-build-catalog.py --share-ids`.
+Keep raw saves and extracted game packages outside the repository.

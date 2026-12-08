@@ -102,12 +102,12 @@ function rowHandle(itemFields) {
   };
 }
 
-function ruptureCard(skill) {
+function learnedSkill(skill) {
   const handle = skill.get('Handle');
   if (!handle) return undefined;
   const { table, row } = rowHandle(fields(handle.value));
   const level = readInt(skill.get('Level'));
-  if (table === RUPTURE_CARDS_TABLE && row && row !== 'None' && level > 0) return [row, level];
+  if (row && row !== 'None' && level > 0) return { table, row, level };
 }
 
 function attribute(itemFields) {
@@ -182,11 +182,60 @@ function stanceOaths(property) {
   }).filter(({ id }) => id && id !== 'None');
 }
 
+function lodeRing(session) {
+  const stones = session.get('LodeLastStones');
+  if (!stones) return undefined;
+  const { type, value } = stones;
+  const count = value.int();
+  if (type.name !== 'ArrayProperty' || type.parameters[0]?.name !== 'IntProperty' ||
+      count < 0 || count > 64 || value.view.byteLength !== 4 + count * 4) {
+    throw new Error('Invalid Lode Ring preset.');
+  }
+  const ranks = Array.from({ length: count }, () => value.int());
+  if (ranks.some((rank) => rank < 0)) throw new Error('Invalid Lode Ring rank.');
+  return { ranks, keep: Boolean(session.get('bLodeKeepStones')?.flags & 16) };
+}
+
+function sigilTrees(property) {
+  const trees = readMap(property, 'NameProperty', 'StructProperty', fields);
+  return Array.from(trees, ([id, record]) => {
+    const answers = readMap(record.get('Answers'), 'NameProperty', 'NameProperty', (entry) => entry.string());
+    const order = record.get('Order');
+    const count = order?.value.int() ?? 0;
+    if (count < 0 || count > MAX_COLLECTION || (order && order.type.parameters[0]?.name !== 'NameProperty')) {
+      throw new Error('Invalid sigil tree order.');
+    }
+    const nodes = Array.from({ length: count }, () => order.value.string());
+    const kills = record.get('Kills')?.value.view.getBigInt64(0, true) ?? 0n;
+    return [id, kills.toString(), [...answers], nodes];
+  });
+}
+
+function dragonTraining(record) {
+  return {
+    scales: readNumber(record.get('ScalesFed')) ?? readInt(record.get('ScalesFed')) ?? 0,
+    picks: ['HuntPick', 'CallPick', 'TemperPick'].map(key => enumName(record.get(key)) ?? 'Closed'),
+  };
+}
+
+function restingLords(property) {
+  if (!property) return [];
+  const count = property.value.int();
+  if (property.type.parameters[0]?.name !== 'NameProperty' || count < 0 || count > MAX_COLLECTION) {
+    throw new Error('Invalid resting Lords list.');
+  }
+  return Array.from({ length: count }, () => property.value.string());
+}
+
 function item(itemFields) {
   const handle = itemFields.get('ItemHandle');
+  const pet = itemFields.get('Dragonling');
+  const dragon = pet && fields(pet.value);
+  const brood = dragon && enumName(dragon.get('Brood'));
   const forgedStat = enumName(itemFields.get('ForgedStat'));
   const forgedAmount = readNumber(itemFields.get('ForgedAmount'));
   return {
+    ...(brood && brood !== 'None' && { dragonling: { brood, ...dragonTraining(dragon) } }),
     ...(handle && rowHandle(fields(handle.value))),
     name: readString(itemFields.get('GeneratedName')),
     rarity: enumName(itemFields.get('Rarity')),
@@ -227,6 +276,13 @@ export function readCurrentSave(bytes) {
   if (!data.has('EquipmentItems') || !data.has('HotbarItems')) {
     throw new Error('Equipment data is missing from this character save.');
   }
+  const skills = list(data.get('CharacterSkills'), learnedSkill, 10000).filter(Boolean);
+  const tree = skills.filter(skill => skill.table === '/Game/DwarvenRealms/UI/Data/DT_ElvenTreeNodes.DT_ElvenTreeNodes');
+  const bond = session.get('Dragonbond');
+  const equipment = list(data.get('EquipmentItems'), item);
+  const pet = equipment.find(entry => entry.dragonling)?.dragonling;
+  const crown = tree.find(skill => skill.row === 'Roots_Crown')?.level ?? 0;
+  const best = Math.max(0, readInt(session.get('LadderBest')) ?? readInt(data.get('EndZoneLevel')) ?? 0);
   const customization = data.get('CustomizationData');
   return {
     name: readString(data.get('playerName')),
@@ -234,9 +290,16 @@ export function readCurrentSave(bytes) {
     investedAttributes: list(data.get('Attributes'), attribute),
     race: customization && enumName(fields(customization.value).get('Race')),
     oaths: stanceOaths(session.get('StanceOaths')),
-    cards: list(data.get('CharacterSkills'), ruptureCard, 10000).filter(Boolean),
+    sigilTrees: sigilTrees(session.get('SigilTrees')),
+    lodeRing: lodeRing(session),
+    cards: skills.filter(skill => skill.table === RUPTURE_CARDS_TABLE).map(skill => [skill.row, skill.level]),
+    greatTree: tree.length || session.get('bElvenTreeWoken')?.flags & 16
+      ? [tree.reduce((sum, skill) => sum + skill.level, 0), crown, Math.min(2147483647, 250 + 3 * (best + crown))]
+      : undefined,
     wildCard: readString(session.get('RuptureWildCardPick')),
-    equipment: list(data.get('EquipmentItems'), item),
+    equipment,
+    restingLords: restingLords(session.get('RestingLords')),
+    dragonling: bond || pet ? { brood: pet?.brood ?? 'Unknown', ...(bond ? dragonTraining(fields(bond.value)) : pet) } : undefined,
     hotbar: list(data.get('HotbarItems'), item),
   };
 }

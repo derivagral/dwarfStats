@@ -18,13 +18,19 @@ export function modifierName(tag) {
 
 const SLOTS = [['primary', 'Primary'], ['secondary', 'Secondary']];
 
-export function SigilCards({ sigils }) {
+export function SigilCards({ sigils = {}, trees = [] }) {
+  const slots = SLOTS.map(([key, label]) => [key, label, sigils[key]]);
+  for (const [id] of trees) {
+    if (!Object.values(sigils).some(selection => selection?.id === id)) {
+      slots.push(['tree-' + id, 'Unequipped', { id }]);
+    }
+  }
   return (
     <section className="sigils-section" aria-labelledby="sigils-title">
       <h2 id="sigils-title">Sigils</h2>
       <div className="sigil-grid">
-        {SLOTS.map(([key, label]) => {
-          const selection = sigils[key];
+        {slots.map(([key, label, selection]) => {
+          const tree = trees.find(([id]) => id === selection?.id);
           const modifier = selection?.modifier;
           const description = modifier && Object.hasOwn(catalog.sigilModifiers, modifier)
             ? catalog.sigilModifiers[modifier] : undefined;
@@ -32,12 +38,19 @@ export function SigilCards({ sigils }) {
             <article className="sigil-card" key={key}>
               <p className="slot-label">{label}</p>
               <h3>{selection ? sigilName(selection.id) : 'No sigil selected'}</h3>
-              {selection && (modifier ? (
+              {selection && label !== 'Unequipped' && (modifier ? (
                 <div className="sigil-modifier" title={modifier}>
                   <p><strong>{modifierName(modifier)}</strong> <span className="muted">· Rank {selection.rank}</span></p>
                   {description && <p className="sigil-description">{description}</p>}
                 </div>
               ) : <p className="sigil-modifier muted">No modifier selected</p>)}
+              {tree && <div className="sigil-modifier">
+                <p className="muted">{BigInt(tree[1]).toLocaleString('en')} kills</p>
+                {tree[2].map(([branch, choice]) => <p className="roll-row" key={branch}>
+                  <span>{branch}</span><strong>{humanizeId(choice)}</strong>
+                </p>)}
+                {tree[3].length > 0 && <p><strong>Allocation order</strong><br />{tree[3].join(' → ')}</p>}
+              </div>}
             </article>
           );
         })}

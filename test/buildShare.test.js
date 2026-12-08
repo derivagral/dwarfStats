@@ -197,7 +197,7 @@ describe('current character build sharing', () => {
     ]);
     const hash = await buildHash(build);
     const compact = JSON.parse(inflateSync(Buffer.from(hash.slice('#build=3.'.length), 'base64url')).toString('utf8'));
-    expect(compact.pop()).toEqual([[expect.any(Number), 538], [expect.any(Number), 4]]);
+    expect(compact.splice(9)[0]).toEqual([[expect.any(Number), 538], [expect.any(Number), 4]]);
     await expect(buildFromHash(hash)).resolves.toEqual(build);
 
     const earlierLink = '#build=3.' + deflateSync(JSON.stringify(compact)).toString('base64url');

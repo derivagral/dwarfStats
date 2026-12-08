@@ -34,11 +34,26 @@ function assertBuild(build) {
   if (build?.v !== 1 || !isString(build.name) || !isCount(build.level) || !isList(build.gear, isItem) ||
       [build.race, build.weapon, build.oath, build.wildCard].some((value) => value !== undefined && !isString(value)) ||
       (build.investedAttributes !== undefined && !isList(build.investedAttributes, isNonnegativeRoll)) ||
+      (build.greatTree !== undefined && (!Array.isArray(build.greatTree) || ![2, 3].includes(build.greatTree.length) || !build.greatTree.every(isCount))) ||
+      (build.restingLords !== undefined && !isList(build.restingLords, isString)) ||
+      (build.dragonling !== undefined && (!isString(build.dragonling?.brood) || !Number.isFinite(build.dragonling.scales) ||
+        !isList(build.dragonling.picks, isString) || build.dragonling.picks.length !== 3)) ||
       (build.cards !== undefined && !isList(build.cards, isCard)) ||
+      (build.sigilTrees !== undefined && !isList(build.sigilTrees, isSigilTree)) ||
+      (build.lodeRing !== undefined && (typeof build.lodeRing?.keep !== 'boolean' ||
+        !isList(build.lodeRing.ranks, (rank) => isCount(rank) && rank <= 0x7fffffff))) ||
       (build.sigils !== undefined && (!build.sigils || typeof build.sigils !== 'object' ||
         Array.isArray(build.sigils) || !isSigil(build.sigils.primary) || !isSigil(build.sigils.secondary)))) {
     throw new Error('This build link is invalid or uses an unsupported version.');
   }
+}
+
+function isSigilTree(tree) {
+  if (!Array.isArray(tree) || tree.length !== 4) return false;
+  const [id, kills, answers, nodes] = tree;
+  return isString(id) && isString(kills) && /^\d{1,19}$/.test(kills) &&
+    isList(answers, (pair) => Array.isArray(pair) && pair.length === 2 && pair.every(isString)) &&
+    Array.isArray(nodes) && nodes.length <= 1024 && nodes.every(isString);
 }
 
 export async function buildHash(build) {

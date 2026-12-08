@@ -130,6 +130,7 @@ export function encodeCompactBuild(build) {
     sigils && compactTail([encodeSigil(sigils.primary), encodeSigil(sigils.secondary)]),
     cards?.map(([id, count]) => [encodeId(id), count]), encodeId(wildCard),
     investedAttributes && encodeRolls(investedAttributes),
+    build.sigilTrees?.map(([id, kills, answers, nodes]) => [encodeId(id), kills, answers, nodes]),
   ]);
 }
 
@@ -139,6 +140,9 @@ export function decodeCompactBuild(values, useCatalogIds) {
   const readTag = (tag) => decodeTag(tag, readId);
   return {
     v: 1, name, level,
+    ...(useCatalogIds && values[10] != null && {
+      sigilTrees: values[10].map(([id, kills, answers, nodes]) => [readId(id), kills, answers, nodes]),
+    }),
     ...(race != null && { race: readId(race) }),
     ...(weapon != null && { weapon: readId(weapon) }),
     ...(oath != null && { oath: readId(oath) }),

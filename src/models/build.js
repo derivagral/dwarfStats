@@ -67,6 +67,7 @@ export function createBuild(save) {
   const wildCard = activeWildCard(cards, save.wildCard);
   return {
     v: 1,
+    ...(save.sigilTrees?.length && { sigilTrees: save.sigilTrees }),
     name: save.name || '',
     level: save.level ?? 0,
     investedAttributes: savedRolls(save.investedAttributes ?? [])

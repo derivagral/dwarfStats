@@ -6,6 +6,7 @@ import { modifierName, sigilName } from './SigilCards.jsx';
 import { FossilStats } from './FossilStats.jsx';
 
 const numberFormat = new Intl.NumberFormat('en', { maximumFractionDigits: 2, signDisplay: 'exceptZero' });
+const forgePercent = new Intl.NumberFormat('en', { style: 'percent', maximumFractionDigits: 2, signDisplay: 'exceptZero' });
 
 function humanize(value) {
   return value.replace(/[_-]+/g, ' ').replace(/([a-z0-9])([A-Z])/g, '$1 $2')
@@ -70,8 +71,8 @@ export function GearCard({ item, primarySigil }) {
         </section>}
         {item.forged && (
           <section className="item-details">
-            <h4>Forged {item.forged.level > 0 && `· Level ${item.forged.level}`}</h4>
-            <p className="roll-row"><span>{humanize(item.forged.stat)}</span><span className="roll-value">{numberFormat.format(item.forged.amount)}</span></p>
+            <h4>Forge bonus {item.forged.level > 0 && `· Level ${item.forged.level}`}</h4>
+            <p className="roll-row"><span>{humanize(item.forged.stat)}</span><span className="roll-value">{forgePercent.format(item.forged.amount)}</span></p>
           </section>
         )}
         {item.sockets.length > 0 && (

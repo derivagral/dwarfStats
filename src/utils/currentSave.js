@@ -182,6 +182,21 @@ function stanceOaths(property) {
   }).filter(({ id }) => id && id !== 'None');
 }
 
+function sigilTrees(property) {
+  const trees = readMap(property, 'NameProperty', 'StructProperty', fields);
+  return Array.from(trees, ([id, record]) => {
+    const answers = readMap(record.get('Answers'), 'NameProperty', 'NameProperty', (entry) => entry.string());
+    const order = record.get('Order');
+    const count = order?.value.int() ?? 0;
+    if (count < 0 || count > MAX_COLLECTION || (order && order.type.parameters[0]?.name !== 'NameProperty')) {
+      throw new Error('Invalid sigil tree order.');
+    }
+    const nodes = Array.from({ length: count }, () => order.value.string());
+    const kills = record.get('Kills')?.value.view.getBigInt64(0, true) ?? 0n;
+    return [id, kills.toString(), [...answers], nodes];
+  });
+}
+
 function item(itemFields) {
   const handle = itemFields.get('ItemHandle');
   const forgedStat = enumName(itemFields.get('ForgedStat'));
@@ -234,6 +249,7 @@ export function readCurrentSave(bytes) {
     investedAttributes: list(data.get('Attributes'), attribute),
     race: customization && enumName(fields(customization.value).get('Race')),
     oaths: stanceOaths(session.get('StanceOaths')),
+    sigilTrees: sigilTrees(session.get('SigilTrees')),
     cards: list(data.get('CharacterSkills'), ruptureCard, 10000).filter(Boolean),
     wildCard: readString(session.get('RuptureWildCardPick')),
     equipment: list(data.get('EquipmentItems'), item),

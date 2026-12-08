@@ -7,7 +7,7 @@ import { parseShareFromHash } from '../../utils/shareUrl.js';
 import { GearCard } from './GearCard.jsx';
 import { InvestedAttributes } from './InvestedAttributes.jsx';
 import { RuptureCards } from './RuptureCards.jsx';
-import { SigilCards } from './SigilCards.jsx';
+import { SigilCards, sigilName } from './SigilCards.jsx';
 
 const MAX_SAVE_SIZE = 32 * 1024 * 1024;
 const SAVE_FOLDER = '%LOCALAPPDATA%\\ProjectAlpha\\Saved\\SaveGames';
@@ -144,6 +144,21 @@ export default function BuildPortal() {
             {share.url && <input className="share-url" aria-label="Build URL" value={share.url} readOnly autoFocus onFocus={(event) => event.target.select()} />}
             {build.investedAttributes && <InvestedAttributes attributes={build.investedAttributes} />}
             {build.sigils && <SigilCards sigils={build.sigils} />}
+            {build.sigilTrees?.length > 0 && <section className="sigils-section" aria-labelledby="tree-title">
+              <h2 id="tree-title">Sigil trees</h2>
+              <div className="sigil-grid">
+                {build.sigilTrees.map(([id, kills, answers, nodes]) => (
+                  <article className="sigil-card" key={id}>
+                    <h3>{sigilName(id)}</h3>
+                    <p className="muted">{BigInt(kills).toLocaleString('en')} kills</p>
+                    {answers.map(([branch, choice]) => <p className="roll-row" key={branch}>
+                      <span>{branch}</span><strong>{choice.replace(/([a-z])([A-Z])/g, '$1 $2')}</strong>
+                    </p>)}
+                    {nodes.length > 0 && <p className="sigil-modifier"><strong>Allocation order</strong><br />{nodes.join(' → ')}</p>}
+                  </article>
+                ))}
+              </div>
+            </section>}
             <section className="equipment-section" aria-labelledby="equipment-title">
               <h2 id="equipment-title">Equipment</h2>
               {build.gear.length ? (

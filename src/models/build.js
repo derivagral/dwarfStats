@@ -64,9 +64,13 @@ export function createBuild(save) {
     ['secondary', oath.secondary],
   ].filter(([, selection]) => selection));
   const cards = save.cards ?? [];
-  const wildCard = activeWildCard(cards, save.wildCard);
+  const wildCard = activeWildCard(cards, save.wildCard, save.restingLords);
   return {
     v: 1,
+    ...(save.restingLords && { restingLords: save.restingLords }),
+    ...(save.dragonling && { dragonling: save.dragonling }),
+    ...(save.greatTree && { greatTree: save.greatTree }),
+    ...(save.lodeRing && { lodeRing: save.lodeRing }),
     ...(save.sigilTrees?.length && { sigilTrees: save.sigilTrees }),
     name: save.name || '',
     level: save.level ?? 0,

@@ -2,8 +2,10 @@ import React from 'react';
 import catalog from '../../data/buildCatalog.generated.json';
 import { describeRuptureCards } from '../../models/ruptureCards.js';
 
-export function RuptureCards({ cards, wildCard, headingRef }) {
-  const rows = describeRuptureCards(cards, wildCard, catalog.cards);
+export function RuptureCards({ cards, wildCard, resting, headingRef }) {
+  const held = new Set(cards.map(([id]) => id));
+  const restingOnly = [...new Set(resting)].filter(id => !held.has(id)).map(id => [id, 1]);
+  const rows = describeRuptureCards([...cards, ...restingOnly], wildCard, catalog.cards, resting);
   const lords = rows.filter(({ rarity }) => rarity === 'Lord').length;
   const wildTarget = rows.find(({ wildTarget }) => wildTarget);
   return (
@@ -12,7 +14,7 @@ export function RuptureCards({ cards, wildCard, headingRef }) {
       {rows.length === 0 ? <p className="muted">No Rupture cards learned yet.</p> : (
         <>
           <p className="cards-summary muted">
-            <span>{lords} / 3 Lord slots</span>
+            <span>{lords} Lords learned{resting && ` · ${rows.filter(card => card.rarity === 'Lord' && !resting.includes(card.id)).length} active`}</span>
             {wildTarget && <span>Wild Card doubles {wildTarget.name}</span>}
           </p>
           <div className="card-grid">
@@ -20,6 +22,7 @@ export function RuptureCards({ cards, wildCard, headingRef }) {
               <article className="rupture-card" key={card.id} data-rarity={card.rarity.toLowerCase()}>
                 <div className="card-kicker">
                   <span className="slot-label">{card.rarity}</span>
+                  {card.rarity === 'Lord' && resting && <span>{resting.includes(card.id) ? 'Resting' : 'Active'}</span>}
                   {card.rarity !== 'Lord' && <span>{card.copies} held</span>}
                 </div>
                 <h3>{card.name}</h3>

@@ -5,9 +5,16 @@ import { buildFromHash, buildHash } from '../../utils/buildLink.js';
 import { readCurrentSave } from '../../utils/currentSave.js';
 import { parseShareFromHash } from '../../utils/shareUrl.js';
 import { GearCard } from './GearCard.jsx';
+import { LodeRing } from './LodeRing.jsx';
 import { InvestedAttributes } from './InvestedAttributes.jsx';
 import { RuptureCards } from './RuptureCards.jsx';
-import { SigilCards, sigilName } from './SigilCards.jsx';
+import { SigilCards } from './SigilCards.jsx';
+
+const DRAGON_LESSONS = [
+  ['Hunt', 'Hunt the Many', 'Hunt the Mighty'],
+  ['Call', 'Answer the Sigil', 'Answer the Dash'],
+  ['Temper', 'Fierce', 'Giving'],
+];
 
 const MAX_SAVE_SIZE = 32 * 1024 * 1024;
 const SAVE_FOLDER = '%LOCALAPPDATA%\\ProjectAlpha\\Saved\\SaveGames';
@@ -23,6 +30,7 @@ function identity(build) {
 
 export default function BuildPortal() {
   const fileInput = useRef(null);
+  const [selectedSection, setSection] = useState('Items');
   const cardsHeading = useRef(null);
   const revision = useRef(0);
   const [view, setView] = useState(EMPTY_VIEW);
@@ -103,6 +111,9 @@ export default function BuildPortal() {
   }
 
   const { build, shared, busy, error } = view;
+  const sections = ['Items', (build?.sigils || build?.sigilTrees?.length) && 'Sigils',
+    build?.cards && 'Cards', build?.lodeRing && 'Lode Ring', build?.greatTree && 'Great Tree', build?.dragonling && 'Dragonling'].filter(Boolean);
+  const section = sections.includes(selectedSection) ? selectedSection : 'Items';
   const chooseSave = () => fileInput.current.click();
 
   return (
@@ -133,8 +144,8 @@ export default function BuildPortal() {
                 <p className="build-meta">
                   {build.level > 0 && <span>Level {build.level}</span>}
                   <span>{build.gear.length} equipped {build.gear.length === 1 ? 'item' : 'items'}</span>
-                  {build.cards?.length > 0 && <button className="section-jump" type="button" onClick={() => cardsHeading.current?.focus()}>
-                    {build.cards.length} cards ↓
+                  {build.cards?.length > 0 && <button className="section-jump" type="button" onClick={() => setSection('Cards')}>
+                    {build.cards.length} cards
                   </button>}
                 </p>
               </div>
@@ -142,23 +153,32 @@ export default function BuildPortal() {
             </section>
             {share.message && <p className="share-feedback" role="status">{share.message}</p>}
             {share.url && <input className="share-url" aria-label="Build URL" value={share.url} readOnly autoFocus onFocus={(event) => event.target.select()} />}
-            {build.investedAttributes && <InvestedAttributes attributes={build.investedAttributes} />}
-            {build.sigils && <SigilCards sigils={build.sigils} />}
-            {build.sigilTrees?.length > 0 && <section className="sigils-section" aria-labelledby="tree-title">
-              <h2 id="tree-title">Sigil trees</h2>
-              <div className="sigil-grid">
-                {build.sigilTrees.map(([id, kills, answers, nodes]) => (
-                  <article className="sigil-card" key={id}>
-                    <h3>{sigilName(id)}</h3>
-                    <p className="muted">{BigInt(kills).toLocaleString('en')} kills</p>
-                    {answers.map(([branch, choice]) => <p className="roll-row" key={branch}>
-                      <span>{branch}</span><strong>{choice.replace(/([a-z])([A-Z])/g, '$1 $2')}</strong>
-                    </p>)}
-                    {nodes.length > 0 && <p className="sigil-modifier"><strong>Allocation order</strong><br />{nodes.join(' → ')}</p>}
-                  </article>
-                ))}
-              </div>
+            <nav className="build-sections" aria-label="Build sections">
+              {sections.map(name => <button key={name} type="button" className="button button-secondary"
+                aria-pressed={section === name} onClick={() => setSection(name)}>{name}</button>)}
+            </nav>
+            {section === 'Sigils' && <SigilCards sigils={build.sigils} trees={build.sigilTrees} />}
+            {section === 'Lode Ring' && <LodeRing ring={build.lodeRing} />}
+            {section === 'Dragonling' && <section className="attributes-section">
+              <h2>Dragonling</h2>
+              <dl className="attribute-grid">
+                <div><dt>Brood</dt><dd>{build.dragonling.brood}</dd></div>
+                <div><dt>Dragonbond</dt><dd>{Math.floor(build.dragonling.scales)}</dd></div>
+                {DRAGON_LESSONS.map(([label, first, second], i) => <div key={label}>
+                  <dt>{label}</dt><dd>{new Map([['First', first], ['Second', second], ['Closed', 'Locked']]).get(build.dragonling.picks[i]) ?? build.dragonling.picks[i]}</dd>
+                </div>)}
+              </dl>
             </section>}
+            {section === 'Great Tree' && <section className="attributes-section">
+              <h2>Great Tree</h2>
+              <dl className="attribute-grid">
+                {build.greatTree[2] != null && <div><dt>Elven Capital level</dt><dd>{build.greatTree[2]}</dd></div>}
+                <div><dt>Total learned ranks</dt><dd>{build.greatTree[0]}</dd></div>
+                <div><dt>Digging Deeper</dt><dd>{build.greatTree[1]}</dd></div>
+              </dl>
+            </section>}
+            {section === 'Items' && <>
+            {build.investedAttributes && <InvestedAttributes attributes={build.investedAttributes} />}
             <section className="equipment-section" aria-labelledby="equipment-title">
               <h2 id="equipment-title">Equipment</h2>
               {build.gear.length ? (
@@ -169,7 +189,8 @@ export default function BuildPortal() {
                 </div>
               ) : <p className="muted">This character has no equipped items.</p>}
             </section>
-            {build.cards && <RuptureCards cards={build.cards} wildCard={build.wildCard} headingRef={cardsHeading} />}
+            </>}
+            {section === 'Cards' && <RuptureCards cards={build.cards} wildCard={build.wildCard} resting={build.restingLords} headingRef={cardsHeading} />}
           </>
         ) : (
           <section className="import-pane" aria-labelledby="portal-title">

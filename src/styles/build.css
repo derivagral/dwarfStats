@@ -150,3 +150,6 @@ h3 { font-size: 1.36rem; line-height: 1.16; overflow-wrap: anywhere; }
   .portal-header-inner, .portal-main { width: calc(100% - 2rem); }
   .build-heading { align-items: flex-start; flex-direction: column; }
 }
+
+.build-sections { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
+.build-sections [aria-pressed="true"] { color: var(--gold); border-color: var(--gold); }

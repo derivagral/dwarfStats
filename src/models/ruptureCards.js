@@ -6,14 +6,14 @@ export function cardRarity(id) {
   return RARITIES.get(id.split('-', 1)[0]) ?? 'Card';
 }
 
-export function activeWildCard(cards, pick) {
-  if (!pick || cardRarity(pick) !== 'Rare') return undefined;
+export function activeWildCard(cards, pick, resting = []) {
+  if (resting.includes('L-WILD') || !pick || cardRarity(pick) !== 'Rare') return undefined;
   const held = new Map(cards);
   return held.get('L-WILD') > 0 && held.get(pick) > 0 ? pick : undefined;
 }
 
-export function describeRuptureCards(cards, pick, catalog) {
-  const wild = activeWildCard(cards, pick);
+export function describeRuptureCards(cards, pick, catalog, resting) {
+  const wild = activeWildCard(cards, pick, resting);
   const order = ['Lord', 'Rare', 'Common', 'Mark', 'Card'];
   return cards.map(([id, copies]) => {
     const known = Object.hasOwn(catalog, id) ? catalog[id] : {};

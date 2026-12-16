@@ -1,3 +1,4 @@
+import { estimateMastery } from '../../models/oath.js';
 import React, { useEffect, useRef, useState } from 'react';
 import catalog from '../../data/buildCatalog.generated.json';
 import { createBuild } from '../../models/build.js';
@@ -20,12 +21,27 @@ const MAX_SAVE_SIZE = 32 * 1024 * 1024;
 const SAVE_FOLDER = '%LOCALAPPDATA%\\ProjectAlpha\\Saved\\SaveGames';
 const EMPTY_VIEW = { build: null, shared: false, error: '', busy: false };
 
-function identity(build) {
-  const race = Object.hasOwn(catalog.races, build.race) ? catalog.races[build.race] : build.race;
-  const oath = Object.hasOwn(catalog.oaths, build.oath)
+function OathMastery({ xp }) {
+  if (xp == null) return <p className="muted">Import a current save to see Oath Mastery.</p>;
+  const mastery = estimateMastery(xp);
+  const format = value => value.toLocaleString('en-US');
+  if (!mastery) return <p>Stance XP {format(xp)} - Mastery not yet reached (estimated)</p>;
+  return <>
+    <h3>Oath Mastery {format(mastery.level)} (estimated)</h3>
+    <p>{format(mastery.progress)} / {format(mastery.next)} oath XP to the next level</p>
+    <progress aria-label="Oath mastery progress" value={mastery.progress} max={mastery.next} />
+  </>;
+}
+
+function oathName(build) {
+  return Object.hasOwn(catalog.oaths, build.oath)
     ? catalog.oaths[build.oath]
     : build.oath?.replace(/^[^-]+-/, '').replace(/-/g, ' ');
-  return [race, build.weapon, oath].filter(Boolean).join(' · ');
+}
+
+function identity(build) {
+  const race = Object.hasOwn(catalog.races, build.race) ? catalog.races[build.race] : build.race;
+  return [race, build.weapon, oathName(build)].filter(Boolean).join(' · ');
 }
 
 export default function BuildPortal() {
@@ -56,8 +72,15 @@ export default function BuildPortal() {
       }
       setView({ ...EMPTY_VIEW, busy: true });
       try {
-        const build = await buildFromHash(hash);
-        if (request === revision.current) setView({ ...EMPTY_VIEW, build, shared: true });
+        const latest = hash === '#latest';
+        let token = hash;
+        if (latest) {
+          const response = await fetch('./latest.txt', { cache: 'no-cache' });
+          if (!response.ok) throw new Error('Snapshot unavailable');
+          token = (await response.text()).trim();
+        }
+        const build = await buildFromHash(token);
+        if (request === revision.current) setView({ ...EMPTY_VIEW, build, shared: true, latest });
       } catch {
         if (request === revision.current) {
           setView({ ...EMPTY_VIEW, error: 'This build link could not be opened. Check the full URL or open a current character save.' });
@@ -96,7 +119,7 @@ export default function BuildPortal() {
     const request = revision.current;
     setShare({ url: '', message: 'Creating link…' });
     try {
-      const hash = await buildHash(view.build);
+      const hash = view.latest ? '#latest' : await buildHash(view.build);
       if (request !== revision.current) return;
       const url = new URL(hash, window.location.href).href;
       try {
@@ -111,7 +134,7 @@ export default function BuildPortal() {
   }
 
   const { build, shared, busy, error } = view;
-  const sections = ['Items', (build?.sigils || build?.sigilTrees?.length) && 'Sigils',
+  const sections = ['Items', build?.oath && 'Oath', (build?.sigils || build?.sigilTrees?.length) && 'Sigils',
     build?.cards && 'Cards', build?.lodeRing && 'Lode Ring', build?.greatTree && 'Great Tree', build?.dragonling && 'Dragonling'].filter(Boolean);
   const section = sections.includes(selectedSection) ? selectedSection : 'Items';
   const chooseSave = () => fileInput.current.click();
@@ -149,7 +172,9 @@ export default function BuildPortal() {
                   </button>}
                 </p>
               </div>
-              <button type="button" className="button button-primary" disabled={busy || share.message === 'Creating link…'} onClick={copyBuild}>Copy build link</button>
+              <button type="button" className="button button-primary" disabled={busy || share.message === 'Creating link…'} onClick={copyBuild}>
+                {view.latest ? 'Copy latest link' : 'Copy build link'}
+              </button>
             </section>
             {share.message && <p className="share-feedback" role="status">{share.message}</p>}
             {share.url && <input className="share-url" aria-label="Build URL" value={share.url} readOnly autoFocus onFocus={(event) => event.target.select()} />}
@@ -157,6 +182,11 @@ export default function BuildPortal() {
               {sections.map(name => <button key={name} type="button" className="button button-secondary"
                 aria-pressed={section === name} onClick={() => setSection(name)}>{name}</button>)}
             </nav>
+            {section === 'Oath' && <section className="attributes-section">
+              <h2>{oathName(build)}</h2>
+              <p className="muted">{build.weapon}</p>
+              <OathMastery xp={build.oathXp} />
+            </section>}
             {section === 'Sigils' && <SigilCards sigils={build.sigils} trees={build.sigilTrees} />}
             {section === 'Lode Ring' && <LodeRing ring={build.lodeRing} />}
             {section === 'Dragonling' && <section className="attributes-section">

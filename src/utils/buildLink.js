@@ -34,6 +34,7 @@ function assertBuild(build) {
   if (build?.v !== 1 || !isString(build.name) || !isCount(build.level) || !isList(build.gear, isItem) ||
       [build.race, build.weapon, build.oath, build.wildCard].some((value) => value !== undefined && !isString(value)) ||
       (build.investedAttributes !== undefined && !isList(build.investedAttributes, isNonnegativeRoll)) ||
+      (build.oathXp !== undefined && !isCount(build.oathXp)) ||
       (build.greatTree !== undefined && (!Array.isArray(build.greatTree) || ![2, 3].includes(build.greatTree.length) || !build.greatTree.every(isCount))) ||
       (build.restingLords !== undefined && !isList(build.restingLords, isString)) ||
       (build.dragonling !== undefined && (!isString(build.dragonling?.brood) || !Number.isFinite(build.dragonling.scales) ||

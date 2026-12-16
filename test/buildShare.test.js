@@ -1,3 +1,4 @@
+import { estimateMastery } from '../src/models/oath.js';
 import { describe, expect, it } from 'vitest';
 import { deflateSync, gzipSync, inflateSync } from 'node:zlib';
 import { createBuild } from '../src/models/build.js';
@@ -104,6 +105,8 @@ function fixture(saveClass = '/Game/DwarvenRealms/Core/Save/BP_GameSave_Session.
         attribute('EasyRPG.Attributes.Characteristics.Stamina', 4),
         attribute('EasyRPG.Attributes.Characteristics.Strength', 0),
       ),
+      property('SpearSkill', type('Int64Property'), Buffer.concat([number(8605552), number(0)])),
+      property('MagerySkill', type('Int64Property'), Buffer.concat([number(123), number(0)])),
       property('CustomizationData', struct('_DR_CharacterCustomizationSettings', 'DwarvenRealms'),
         props(enumeration('Race', 'E_DR_CharacterRace', 'E_DR_CharacterRace::Dwarf'))),
       collection('InventoryItems', itemType, item('Private_Inventory_Item')),
@@ -140,11 +143,25 @@ function fixture(saveClass = '/Game/DwarvenRealms/Core/Save/BP_GameSave_Session.
 }
 
 describe('current character build sharing', () => {
+  it('omits catalog item names while preserving custom names and sigil tree allocations', async () => {
+    const build = createBuild(readCurrentSave(fixture()));
+    const weapon = build.gear[0];
+    weapon.name = catalog.items[weapon.row];
+    expect(weapon.name).toBeTruthy();
+    build.sigilTrees = [['ElectricDragons', '1234', [['Shape', 'GreatWyrm']], ['Shape', 'Shape.leaf']]];
+
+    const decoded = await buildFromHash(await buildHash(build));
+    expect(decoded).toEqual({
+      ...build,
+      gear: [{ ...weapon, name: '' }, ...build.gear.slice(1)],
+    });
+  });
+
   it('keeps equipped slots, duplicate rolls, anvil gains, and socket order in the URL', async () => {
     const build = createBuild(readCurrentSave(fixture()));
     expect(build.name).toBe('Förja ⛏');
     expect(build.level).toBe(99);
-    expect(build).toMatchObject({ race: 'Dwarf', weapon: 'Spear', oath: 'spear-phalanx' });
+    expect(build).toMatchObject({ race: 'Dwarf', weapon: 'Spear', oath: 'spear-phalanx', oathXp: 8605552 });
     expect(build.sigils).toEqual({
       primary: { id: 'ElectricDragons', modifier: additionalDragons, rank: 3 },
       secondary: { id: 'BurningShield' },
@@ -287,4 +304,11 @@ describe('current character build sharing', () => {
     await expect(buildFromHash('#build=3.' + badCatalogId)).rejects.toThrow(/unknown build catalog ID/i);
     await expect(buildHash({ v: 2 })).rejects.toThrow(/unsupported version/);
   });
+});
+
+it('estimates oath levels and rolls over at the next threshold', () => {
+  expect(estimateMastery(8605552)).toEqual({ level: 4449, progress: 1089, next: 3025 });
+  expect(estimateMastery(8607488)).toMatchObject({ level: 4450, progress: 0 });
+  expect(estimateMastery(1045224)).toMatchObject({ level: 921, next: 1261 });
+  expect(estimateMastery(0)).toBeNull();
 });

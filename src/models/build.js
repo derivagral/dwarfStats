@@ -79,6 +79,7 @@ export function createBuild(save) {
     ...(save.race && save.race !== 'None' && { race: save.race }),
     ...(family && { weapon: family[2] }),
     ...(oath && { oath: oath.id }),
+    ...(oath?.xp != null && { oathXp: oath.xp }),
     ...(sigils && Object.keys(sigils).length > 0 && { sigils }),
     cards,
     ...(wildCard && { wildCard }),

@@ -170,6 +170,18 @@ function sigilChoice(choices, ranks, sigilKey, modifierKey) {
   return { id, modifier, rank };
 }
 
+const oathSkills = {
+  spear: 'SpearSkill', magery: 'MagerySkill', mauls: 'MaulsSkill', bow: 'BowSkill',
+  fists: 'UnarmedSkill', scythe: 'ScytheSkill', axe: 'TwoHandSkill', sword: 'OneHandSkill',
+};
+
+function withOathXp(oath, data) {
+  const skill = data.get(oathSkills[oath.id.split('-')[0]]);
+  if (skill?.type.name !== 'Int64Property' || skill.value.view.byteLength !== 8) return oath;
+  const xp = Number(skill.value.view.getBigInt64(0, true));
+  return Number.isSafeInteger(xp) && xp >= 0 ? { ...oath, xp } : oath;
+}
+
 function stanceOaths(property) {
   const records = readMap(property, 'EnumProperty', 'StructProperty', fields);
   return Array.from(records.values(), (record) => {
@@ -289,7 +301,7 @@ export function readCurrentSave(bytes) {
     level: readInt(data.get('Level')) ?? readInt(data.get('level')),
     investedAttributes: list(data.get('Attributes'), attribute),
     race: customization && enumName(fields(customization.value).get('Race')),
-    oaths: stanceOaths(session.get('StanceOaths')),
+    oaths: stanceOaths(session.get('StanceOaths')).map(oath => withOathXp(oath, data)),
     sigilTrees: sigilTrees(session.get('SigilTrees')),
     lodeRing: lodeRing(session),
     cards: skills.filter(skill => skill.table === RUPTURE_CARDS_TABLE).map(skill => [skill.row, skill.level]),

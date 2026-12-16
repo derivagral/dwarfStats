@@ -35,6 +35,16 @@ contribution to the chosen modifier.
 
 ## Run locally
 
+### Refresh the latest build
+
+Run `npm run snapshot -- "path/to/character.sav"` from the repository root.
+You can also supply a quoted full build URL. Review and commit `public/latest.txt`
+to publish the shareable character snapshot, including its name, in Git history.
+After Pages deploys, [the latest build](https://derivagral.github.io/dwarfStats/#latest)
+opens the updated snapshot. Regular build links still carry their own build data.
+
+### Development
+
 Use Node.js 20 or newer.
 
 ~~~sh

@@ -1,4 +1,5 @@
 import shareIds from '../data/buildShareIds.generated.json' with { type: 'json' };
+import catalog from '../data/buildCatalog.generated.json' with { type: 'json' };
 
 // These indexes are part of the link format. Keep their order stable across game updates.
 const SLOTS = ['weapon', 'head', 'chest', 'legs', 'hands', 'feet', 'relic', 'ring-1', 'ring-2', 'neck', 'bracers', 'fossil', 'dragonling'];
@@ -92,8 +93,10 @@ const decodeRolls = (rolls, readTag) => (rolls ?? []).map(([tag, value]) => [rea
 
 function encodeGear(item) {
   const slot = SLOTS.indexOf(item.slot);
+  // The viewer already uses the catalog name when the shared name is empty.
+  const name = item.name === catalog.items[item.row] ? '' : item.name;
   return compactTail([
-    slot < 0 ? item.slot : slot, encodeId(item.row), item.name, encodeId(item.rarity), item.tier,
+    slot < 0 ? item.slot : slot, encodeId(item.row), name, encodeId(item.rarity), item.tier,
     item.rolls.length ? encodeRolls(item.rolls) : undefined,
     item.anvil.length ? encodeRolls(item.anvil) : undefined,
     item.lucky.length ? item.lucky.map(encodeTag) : undefined,
@@ -135,6 +138,7 @@ export function encodeCompactBuild(build) {
     build.greatTree,
     build.restingLords?.map(encodeId),
     build.dragonling && [build.dragonling.brood, build.dragonling.scales, ...build.dragonling.picks],
+    build.oathXp,
   ]);
 }
 
@@ -144,6 +148,7 @@ export function decodeCompactBuild(values, useCatalogIds) {
   const readTag = (tag) => decodeTag(tag, readId);
   return {
     v: 1, name, level,
+    ...(useCatalogIds && values[15] != null && { oathXp: values[15] }),
     ...(useCatalogIds && values[13] != null && { restingLords: values[13].map(readId) }),
     ...(useCatalogIds && values[14] != null && { dragonling: { brood: values[14][0], scales: values[14][1], picks: values[14].slice(2) } }),
     ...(useCatalogIds && values[12] != null && { greatTree: values[12] }),

@@ -1,3 +1,4 @@
+import { lazy, Suspense } from 'react';
 import { estimateMastery } from '../../models/oath.js';
 import React, { useEffect, useRef, useState } from 'react';
 import catalog from '../../data/buildCatalog.generated.json';
@@ -20,6 +21,8 @@ const DRAGON_LESSONS = [
 const MAX_SAVE_SIZE = 32 * 1024 * 1024;
 const SAVE_FOLDER = '%LOCALAPPDATA%\\ProjectAlpha\\Saved\\SaveGames';
 const EMPTY_VIEW = { build: null, shared: false, error: '', busy: false };
+
+const SkillTree = lazy(() => import('./SkillTree.jsx'));
 
 function OathMastery({ xp }) {
   if (xp == null) return <p className="muted">Import a current save to see Oath Mastery.</p>;
@@ -134,7 +137,7 @@ export default function BuildPortal() {
   }
 
   const { build, shared, busy, error } = view;
-  const sections = ['Items', build?.oath && 'Oath', (build?.sigils || build?.sigilTrees?.length) && 'Sigils',
+  const sections = ['Items', build?.skillTree?.length && 'Skill Tree', build?.oath && 'Oath', (build?.sigils || build?.sigilTrees?.length) && 'Sigils',
     build?.cards && 'Cards', build?.lodeRing && 'Lode Ring', build?.greatTree && 'Great Tree', build?.dragonling && 'Dragonling'].filter(Boolean);
   const section = sections.includes(selectedSection) ? selectedSection : 'Items';
   const chooseSave = () => fileInput.current.click();
@@ -182,6 +185,9 @@ export default function BuildPortal() {
               {sections.map(name => <button key={name} type="button" className="button button-secondary"
                 aria-pressed={section === name} onClick={() => setSection(name)}>{name}</button>)}
             </nav>
+            {section === 'Skill Tree' && <Suspense fallback={<p>Loading skill tree…</p>}>
+              <SkillTree allocations={build.skillTree} />
+            </Suspense>}
             {section === 'Oath' && <section className="attributes-section">
               <h2>{oathName(build)}</h2>
               <p className="muted">{build.weapon}</p>

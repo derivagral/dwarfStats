@@ -78,6 +78,7 @@ export function createBuild(save) {
       .filter(([, points]) => points > 0 && points <= Number.MAX_SAFE_INTEGER),
     ...(save.race && save.race !== 'None' && { race: save.race }),
     ...(family && { weapon: family[2] }),
+    ...(save.skillTree?.length && { skillTree: save.skillTree }),
     ...(oath && { oath: oath.id }),
     ...(oath?.xp != null && { oathXp: oath.xp }),
     ...(sigils && Object.keys(sigils).length > 0 && { sigils }),

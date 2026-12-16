@@ -304,6 +304,8 @@ export function readCurrentSave(bytes) {
     oaths: stanceOaths(session.get('StanceOaths')).map(oath => withOathXp(oath, data)),
     sigilTrees: sigilTrees(session.get('SigilTrees')),
     lodeRing: lodeRing(session),
+    skillTree: skills.filter(skill => skill.table === '/Game/DwarvenRealms/UI/SkillTree_S3/SkillDataTables/DT_GENERATED_SkillTree_Main.DT_GENERATED_SkillTree_Main')
+      .map(skill => [skill.row.replace(/^UI_SkillTreeNode_/, ''), skill.level]),
     cards: skills.filter(skill => skill.table === RUPTURE_CARDS_TABLE).map(skill => [skill.row, skill.level]),
     greatTree: tree.length || session.get('bElvenTreeWoken')?.flags & 16
       ? [tree.reduce((sum, skill) => sum + skill.level, 0), crown, Math.min(2147483647, 250 + 3 * (best + crown))]

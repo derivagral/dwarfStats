@@ -1,0 +1,17 @@
+.passives { display:grid; grid-template-columns:minmax(0,1fr) minmax(19rem,32%); gap:1rem; margin-top:1.25rem; }
+.passives > * { border:1px solid var(--line); background:#191914; min-width:0; }
+.tree-map { display:block; width:100%; aspect-ratio:1; touch-action:none; cursor:grab; background:radial-gradient(#25221a,#100f0c 75%); }
+.tree-map:active { cursor:grabbing; }
+.tree-tools { display:flex; align-items:center; gap:.4rem; padding:.65rem; justify-content:space-between; }
+.tree-tools input { flex:1; min-width:0; background:#12120f; color:inherit; border:1px solid var(--line); padding:.4rem; }
+.passives button { background:transparent; border:1px solid #645637; padding:.4rem .65rem; color:var(--gold); cursor:pointer; }
+.passives button:hover, .passives button[aria-pressed=true] { background:#393121; color:#fff0bc; }
+.tree-detail { padding:1rem; color:var(--quiet); min-height:5rem; }
+.tree-detail button { float:right; }
+.tree-detail strong, .passives h3 { color:var(--gold); }
+.passives aside { padding:1rem; overflow:auto; max-height:min(85vh,54rem); }
+.passives h3 { display:flex; justify-content:space-between; align-items:baseline; border-top:1px solid var(--line); margin:1rem 0 .45rem; padding-top:.8rem; }
+.passives small { font:normal .85rem system-ui; color:var(--quiet); }
+.passives aside button { display:flex; justify-content:space-between; gap:.5rem; width:100%; border:0; text-align:left; padding:.3rem; font-size:.92rem; color:inherit; }
+.passives aside span { color:var(--gold); font-variant-numeric:tabular-nums; }
+@media (max-width:850px) { .passives { grid-template-columns:1fr; } .passives aside { max-height:none; } }

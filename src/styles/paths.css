@@ -1,0 +1,48 @@
+.attributes-section:has(.oath-layout) { max-width: 960px; margin-inline:auto; }
+.attributes-section:has(.oath-layout) progress { width:100%; height:.5rem; accent-color:var(--gold); }
+.oath-layout { display:grid; grid-template-columns:1.2fr 1fr; border:1px solid #82683d; margin-top:1rem; background:#161511; }
+.oath-board { display:grid; position:relative; isolation:isolate; grid-template:repeat(8,1fr)/repeat(4,1fr); place-items:center; min-height:670px;
+ background: radial-gradient(1px 1px at 20% 33%,#ffffff72,transparent) 0 0/41px 47px,
+ radial-gradient(1px 1px at 65% 81%,#ffd88b80,transparent) 0 0/61px 79px,
+ radial-gradient(ellipse at 38% 50%,#60463459,transparent 60%), linear-gradient(155deg,#111019,#292236 48%,#120f12); }
+.oath-board svg { position:absolute; inset:0; width:100%; height:100%; z-index:-1; stroke:#695539; stroke-width:.015; fill:none; }
+.oath-board path.lit { stroke:#edc879; }
+.oath-board button,.oath-seal { display:grid; place-items:center; position:relative; width:clamp(2.6rem,7vw,3.4rem); aspect-ratio:1; border:2px solid #625b50;
+ background:#121114; color:#817a72; font:1.85rem Georgia,serif; cursor:pointer; }
+.oath-board .learned,.oath-seal { color:var(--ink,var(--gold)); background:radial-gradient(closest-side,color-mix(in srgb,currentColor 26%,#171324),#100e15); border-color:#bd9753; box-shadow:0 0 16px #0009,inset 0 0 10px #000; text-shadow:0 0 10px currentColor; }
+.oath-seal { grid-column:4; grid-row:8; border-radius:50%; cursor:default; }
+.oath-board button:is(:hover,[aria-pressed=true]) { outline:1px solid #ffefc0; outline-offset:4px; box-shadow:0 0 20px #edc87966; }
+.oath-board small { position:absolute; bottom:-.55rem; right:-.55rem; padding:0 .3rem; background:#100f0e; color:#afa798; font:bold .82rem/1.5 system-ui; text-shadow:none; }
+.oath-board .learned small,.oath-seal small,.path-label,.oath-guide span { color:var(--gold); }
+.oath-guide { padding:clamp(1rem,3vw,2rem); display:flex; flex-direction:column; gap:1rem; }
+.path-label { font-size:.77rem; text-transform:uppercase; letter-spacing:.12em; }
+.oath-guide > div { flex:1; text-align:center; padding:2rem 0; }
+.oath-guide h3 { font: bold 1.7rem Georgia,serif; }
+.oath-guide .path-label { margin:.5rem 0 1rem; }
+.rune-mark { font:4rem Georgia,serif; color:#dfceff; text-shadow:0 0 24px #ae8dff; }
+.oath-guide button { background:#24211c; border:1px solid #514533; text-align:left; padding:.8rem; color:inherit; cursor:pointer; }
+.oath-guide small { display:block; color:var(--quiet); }
+.sigils-section .sigil-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.sigils-section .sigil-card { background:radial-gradient(ellipse at 50% 35%,#252b3c,#171719 73%); border-color:#584a35; }
+.wheel { max-width:580px; margin:auto; }
+.wheel svg { display:block; width:100%; margin:.5rem 0; }
+.wheel [role=button],.wheel summary { cursor:pointer; }
+.wheel .petal,.wheel circle { fill:#191919; stroke:#705e44; stroke-width:1.3; }
+.wheel .awakened .petal { stroke:var(--aura); fill:#20212a; }
+.wheel [role=button]:is(:hover,:focus,[aria-pressed=true]) .petal { fill:#363241; stroke:#ffdb90; stroke-width:2; }
+.wheel .charged,.wheel .thread { stroke:var(--aura); stroke-width:2; filter:drop-shadow(0 0 4px var(--aura)); fill:none; }
+.wheel circle.charged { fill:#142032; }
+.wheel text { font:14px Georgia,serif; fill:#968872; text-anchor:middle; dominant-baseline:central; }
+.wheel .bright,.wheel .branch-pick,.wheel .wheel-total { fill:var(--aura); }
+.wheel .branch-name,.wheel .branch-pick { font:bold 10px Georgia,serif; paint-order:stroke; stroke:#181819; stroke-width:3; }
+.wheel .branch-name { fill:#f3dfb6; }
+.wheel .wheel-total { font:bold 26px Georgia,serif; }
+.branch-detail { text-align:center; border-block:1px solid #534d42; padding:.75rem; min-height:6rem; }
+.branch-detail strong { color:var(--aura); font-family:Georgia,serif; }
+.wheel details { color:var(--quiet); margin-top:.75rem; font-size:.86rem; }
+@media(max-width:800px) {
+  .oath-layout,.sigils-section .sigil-grid { grid-template-columns:1fr; }
+  .oath-board { min-height:570px; }
+  .oath-guide > div { padding:0; }
+  .oath-guide { gap:.5rem; }
+}

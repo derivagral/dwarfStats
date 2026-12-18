@@ -1,3 +1,4 @@
+import { SigilWheel } from './SigilWheel.jsx';
 import React from 'react';
 import catalog from '../../data/buildCatalog.generated.json';
 
@@ -18,7 +19,7 @@ export function modifierName(tag) {
 
 const SLOTS = [['primary', 'Primary'], ['secondary', 'Secondary']];
 
-export function SigilCards({ sigils = {}, trees = [] }) {
+export function SigilCards({ sigils = {}, trees = [], path }) {
   const slots = SLOTS.map(([key, label]) => [key, label, sigils[key]]);
   for (const [id] of trees) {
     if (!Object.values(sigils).some(selection => selection?.id === id)) {
@@ -43,14 +44,8 @@ export function SigilCards({ sigils = {}, trees = [] }) {
                   <p><strong>{modifierName(modifier)}</strong> <span className="muted">· Rank {selection.rank}</span></p>
                   {description && <p className="sigil-description">{description}</p>}
                 </div>
-              ) : <p className="sigil-modifier muted">No modifier selected</p>)}
-              {tree && <div className="sigil-modifier">
-                <p className="muted">{BigInt(tree[1]).toLocaleString('en')} kills</p>
-                {tree[2].map(([branch, choice]) => <p className="roll-row" key={branch}>
-                  <span>{branch}</span><strong>{humanizeId(choice)}</strong>
-                </p>)}
-                {tree[3].length > 0 && <p><strong>Allocation order</strong><br />{tree[3].join(' → ')}</p>}
-              </div>}
+              ) : <p className="sigil-modifier muted">{path?.[0][key === 'primary' ? 10 : 18] ? 'Modifier rank ' + path[0][key === 'primary' ? 10 : 18] : 'No modifier selected'}</p>)}
+              {tree && <SigilWheel tree={tree} secondary={key === 'secondary'} />}
             </article>
           );
         })}

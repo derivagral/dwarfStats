@@ -131,11 +131,11 @@ function fixture(saveClass = '/Game/DwarvenRealms/Core/Save/BP_GameSave_Session.
         string('E_DR_Stance::Spear'), props(
           named('Subclass', 'spear-phalanx'),
           namedMap('Choices', 'NameProperty', [
-            ['qspell', string('ElectricDragons')], ['qmod', string(additionalDragons)],
+            ['Q', string('Spear_Strike')], ['qspell', string('ElectricDragons')], ['qmod', string(additionalDragons)],
             ['rspell', string('BurningShield')], ['rmod', string('Refunded_Modifier')],
           ]),
           namedMap('Ranks', 'IntProperty', [
-            ['qspell', number(1)], ['qmod', number(3)], ['rspell', number(1)], ['rmod', number(0)],
+            ['Might', number(2)], ['qspell', number(1)], ['qmod', number(3)], ['rspell', number(1)], ['rmod', number(0)],
           ]),
         ),
       ]))),
@@ -145,6 +145,11 @@ function fixture(saveClass = '/Game/DwarvenRealms/Core/Save/BP_GameSave_Session.
 describe('current character build sharing', () => {
   it('omits catalog item names while preserving custom names and sigil tree allocations', async () => {
     const build = createBuild(readCurrentSave(fixture()));
+    expect(build.oathPath[0]).toHaveLength(22);
+    expect(build.oathPath[0][0]).toBe(2);
+    expect(build.oathPath[0][10]).toBe(3);
+    expect(build.oathPath[1]).toBe('Spear_Strike');
+    expect((await buildFromHash(await buildHash(build))).oathPath).toEqual(build.oathPath);
     const weapon = build.gear[0];
     weapon.name = catalog.items[weapon.row];
     expect(weapon.name).toBeTruthy();

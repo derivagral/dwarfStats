@@ -1,3 +1,5 @@
+import { oathKeys } from '../models/oath.js';
+
 // Dwarven Realms stores character equipment in Unreal's tagged SaveGame format.
 // Property lengths let us skip unrelated data without deserializing the entire save.
 const utf8 = new TextDecoder();
@@ -190,7 +192,11 @@ function stanceOaths(property) {
     const ranks = readMap(record.get('Ranks'), 'NameProperty', 'IntProperty', (entry) => entry.int());
     const primary = sigilChoice(choices, ranks, 'qspell', 'qmod');
     const secondary = sigilChoice(choices, ranks, 'rspell', 'rmod');
-    return { id, primary, secondary };
+    const byKey = new Map(Array.from(ranks, ([key, rank]) => [key.toLowerCase(), rank]));
+    const attacks = new Map(Array.from(choices, ([key, choice]) => [key.toLowerCase(), choice]));
+    return { id, primary, secondary, ...(ranks.size && {
+      path: [oathKeys.map(key => byKey.get(key) ?? 0), attacks.get('q') ?? '', attacks.get('r') ?? ''],
+    }) };
   }).filter(({ id }) => id && id !== 'None');
 }
 

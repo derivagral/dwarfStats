@@ -140,6 +140,7 @@ export function encodeCompactBuild(build) {
     build.dragonling && [build.dragonling.brood, build.dragonling.scales, ...build.dragonling.picks],
     build.oathXp,
     build.skillTree?.map(([key, rank]) => rank === 1 ? key : [key, rank]),
+    build.oathPath,
   ]);
 }
 
@@ -149,6 +150,7 @@ export function decodeCompactBuild(values, useCatalogIds) {
   const readTag = (tag) => decodeTag(tag, readId);
   return {
     v: 1, name, level,
+    ...(useCatalogIds && values[17] != null && { oathPath: values[17] }),
     ...(useCatalogIds && values[16] != null && {
       skillTree: values[16].map(entry => typeof entry === 'string' ? [entry, 1] : entry),
     }),

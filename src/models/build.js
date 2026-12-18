@@ -80,6 +80,7 @@ export function createBuild(save) {
     ...(family && { weapon: family[2] }),
     ...(save.skillTree?.length && { skillTree: save.skillTree }),
     ...(oath && { oath: oath.id }),
+    ...(oath?.path && { oathPath: oath.path }),
     ...(oath?.xp != null && { oathXp: oath.xp }),
     ...(sigils && Object.keys(sigils).length > 0 && { sigils }),
     cards,

@@ -36,6 +36,9 @@ function assertBuild(build) {
       (build.investedAttributes !== undefined && !isList(build.investedAttributes, isNonnegativeRoll)) ||
       (build.skillTree !== undefined && (!Array.isArray(build.skillTree) || build.skillTree.length > 2048 ||
         !build.skillTree.every(isCard) || new Set(build.skillTree.map(([key]) => key)).size !== build.skillTree.length)) ||
+      (build.oathPath !== undefined && (!Array.isArray(build.oathPath) || build.oathPath.length !== 3 ||
+        !isList(build.oathPath[0], isCount) || build.oathPath[0].length !== 22 ||
+        !build.oathPath.slice(1).every(isString))) ||
       (build.oathXp !== undefined && !isCount(build.oathXp)) ||
       (build.greatTree !== undefined && (!Array.isArray(build.greatTree) || ![2, 3].includes(build.greatTree.length) || !build.greatTree.every(isCount))) ||
       (build.restingLords !== undefined && !isList(build.restingLords, isString)) ||

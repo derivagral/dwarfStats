@@ -10,6 +10,7 @@ import { GearCard } from './GearCard.jsx';
 import { LodeRing } from './LodeRing.jsx';
 import { InvestedAttributes } from './InvestedAttributes.jsx';
 import { RuptureCards } from './RuptureCards.jsx';
+import { OathPath } from './OathPath.jsx';
 import { SigilCards } from './SigilCards.jsx';
 
 const DRAGON_LESSONS = [
@@ -192,8 +193,9 @@ export default function BuildPortal() {
               <h2>{oathName(build)}</h2>
               <p className="muted">{build.weapon}</p>
               <OathMastery xp={build.oathXp} />
+              {build.oathPath && <OathPath build={build} name={oathName(build)} />}
             </section>}
-            {section === 'Sigils' && <SigilCards sigils={build.sigils} trees={build.sigilTrees} />}
+            {section === 'Sigils' && <SigilCards path={build.oathPath} sigils={build.sigils} trees={build.sigilTrees} />}
             {section === 'Lode Ring' && <LodeRing ring={build.lodeRing} />}
             {section === 'Dragonling' && <section className="attributes-section">
               <h2>Dragonling</h2>
@@ -248,7 +250,7 @@ export default function BuildPortal() {
               <span className="muted">or drop a .sav file here</span>
             </div>
             <p className="save-location">Windows save folder <code>{SAVE_FOLDER}</code></p>
-            <p className="privacy-note">Saves are read in your browser. Build links include your invested attributes, gear, sigils, and learned cards.</p>
+            <p className="privacy-note">Saves are read in your browser. Build links include your invested attributes, gear, oath, sigils, skill trees, and learned cards.</p>
           </section>
         )}
       </main>
